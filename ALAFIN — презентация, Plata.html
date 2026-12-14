@@ -3682,4 +3682,36 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
     });
   }
 })();
-</script></body></html>
+</script><script>
+(() => {
+  if (window.self === window.top) return;
+  const isExternal = element => {
+    const href = element.getAttribute(element.localName === 'form' ? 'action' : 'href');
+    return href && /^(https?:)?\/\//i.test(href) && new URL(href, document.baseURI).origin !== location.origin;
+  };
+  function prepare(element) {
+    if (!isExternal(element)) return;
+    element.target = '_blank';
+    element.relList.add('noopener');
+  }
+  function prepareTree(element) {
+    if (element.nodeType !== Node.ELEMENT_NODE) return;
+    if (element.matches('a[href],form[action]')) prepare(element);
+    element.querySelectorAll('a[href],form[action]').forEach(prepare);
+  }
+  prepareTree(document.documentElement);
+  const observer = new MutationObserver(records => {
+    records.forEach(record => record.addedNodes.forEach(prepareTree));
+  });
+  observer.observe(document.documentElement, {childList: true, subtree: true});
+  document.addEventListener('click', event => {
+    const anchor = event.target.closest('a[href]');
+    if (anchor) prepare(anchor);
+  }, true);
+  document.addEventListener('submit', event => {
+    if (event.target instanceof HTMLFormElement) prepare(event.target);
+  }, true);
+})();
+
+</script>
+</body></html>

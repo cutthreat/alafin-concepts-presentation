@@ -22,23 +22,72 @@ iframe{position:absolute;border:0;display:block;transform-origin:top left;inset:
 <nav aria-label="Размер экрана"><button data-width="1440">ПК</button><button data-width="859">Планшет</button><button data-width="390">Телефон</button></nav></header>
 <main><section><iframe title="Главная ALAFIN"></iframe></section></main>
 <script>
-const choice=document.querySelector('select'), view=document.querySelector('main'), box=document.querySelector('section'), frame=document.querySelector('iframe'),buttons=[...document.querySelectorAll('button')];
-const query=new URLSearchParams(location.search);
-choice.selectedIndex=Math.min(choice.length-1,Math.max(0,parseInt(query.get('v'))||0));
-let width=Number(query.get('w'));
-if(!buttons.some(b=>Number(b.dataset.width)===width))width=innerWidth<600?390:innerWidth<1150?859:1440;
-function resize(){
- const scale=Math.min(1,view.clientWidth/width);
- const height=Math.floor(view.clientHeight/scale);
- frame.width=width;frame.height=height;frame.style.transform='scale('+scale+')';
- box.style.width=Math.floor(width*scale)+'px';box.style.height=Math.floor(height*scale)+'px';
- for(const button of buttons)button.setAttribute('aria-pressed',String(Number(button.dataset.width)===width));
+const choice = document.querySelector('select');
+const view = document.querySelector('main');
+const box = document.querySelector('section');
+const frame = document.querySelector('iframe');
+const back = document.querySelector('header a');
+const buttons = [...document.querySelectorAll('button[data-width]')];
+const galleries = ['plata', 'aleasing', 'alfa', 'p1', 'mtb'];
+const gallery = 'ALAFIN — презентация пяти концепций.html';
+const query = new URLSearchParams(location.search);
+const selection = Number(query.get('v'));
+choice.selectedIndex = Number.isInteger(selection) && selection >= 0 && selection < choice.length ? selection : 0;
+let width = Number(query.get('w'));
+if (!buttons.some(button => Number(button.dataset.width) === width)) {
+  width = innerWidth < 600 ? 390 : innerWidth < 1150 ? 859 : 1440;
 }
-function openPage(){
- document.title='ALAFIN · '+choice.value;
- frame.src='ALAFIN — презентация, '+choice.value+'.html';
+
+function syncAddress() {
+  const url = new URL(location.href);
+  url.searchParams.set('v', choice.selectedIndex);
+  url.searchParams.set('w', width);
+  if (url.href !== location.href) {
+    try {
+      history.replaceState(null, '', url.href);
+    } catch (error) {
+      if (location.protocol !== 'file:' || error.name !== 'SecurityError') throw error;
+      location.replace(url.href);
+      return;
+    }
+  }
+  back.href = gallery + '#' + galleries[choice.selectedIndex];
 }
-choice.onchange=openPage;
-for(const button of buttons)button.onclick=()=>{width=Number(button.dataset.width);resize()};
-new ResizeObserver(resize).observe(view);resize();openPage();
+
+function resize() {
+  const scale = Math.min(1, view.clientWidth / width);
+  if (!scale) return;
+  const height = Math.floor(view.clientHeight / scale);
+  frame.width = width;
+  frame.height = height;
+  frame.style.transform = 'scale(' + scale + ')';
+  box.style.width = Math.floor(width * scale) + 'px';
+  box.style.height = Math.floor(height * scale) + 'px';
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed', String(Number(button.dataset.width) === width));
+  }
+}
+
+function openPage() {
+  document.title = 'ALAFIN · ' + choice.value;
+  frame.title = 'Главная ALAFIN · ' + choice.value;
+  frame.src = 'ALAFIN — презентация, ' + choice.value + '.html';
+}
+
+choice.addEventListener('change', () => {
+  syncAddress();
+  openPage();
+});
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    width = Number(button.dataset.width);
+    syncAddress();
+    resize();
+  });
+}
+new ResizeObserver(resize).observe(view);
+syncAddress();
+resize();
+openPage();
+
 </script></body></html>
