@@ -1,0 +1,331 @@
+/* ALAFIN. Banco Plata inspired editorial homepage. */
+body.plata-drive[data-layout="plata-v3"] {
+  --ink:#1B1C1E;--muted:#53575B;--line:#DFE2E5;--surface:#F4F5F6;
+  --gutters:clamp(34px,8vw,132px);--frame:1280px;
+  --drive-red:#C63C29;--drive-link:#A02F21;--drive-gold:#EDC226;--drive-dark:#202123;
+  --drive-paper:#FFF;--drive-silver:#F0F1F3;--drive-gap:clamp(65px,7vw,105px);
+  background:var(--drive-paper);
+}
+.plata-drive main {min-width:0}
+.plata-drive main :is(section,article,div)[id] {scroll-margin-top:88px}
+body.plata-drive[data-layout] .n-head {
+  position:sticky;inset:-34px 0 auto;top:-34px;color:#1e1e20;background:#fff;
+  box-shadow:0 1px 0 #17171714;
+}
+body.plata-drive[data-layout] .n-head .n-main {min-height:70px}
+body.plata-drive[data-layout] .n-head .n-inner {min-height:34px;color:#45474a;border-color:#19191918}
+body.plata-drive[data-layout] .n-head .n-brand {color:#282829;background:transparent}
+body.plata-drive[data-layout] .n-head .n-brand .brand-wordmark {color:#282829}
+body.plata-drive[data-layout] .n-head .n-actions .n-cta {
+  background:var(--drive-red);border-color:var(--drive-red);color:white!important;
+}
+body.plata-drive[data-layout] .n-head .n-actions .n-cta:hover {background:#AA3324}
+body.plata-drive[data-layout] .n-head .n-navbtn:hover,
+body.plata-drive[data-layout] .n-head :is(.n-tool,.n-lang):hover {background:#f7efec;color:#922d20}
+body.plata-drive[data-layout] .n-head :is(a,button):focus-visible {outline-color:#A02F21}
+body.plata-drive[data-layout] .n-head .n-navbtn[aria-expanded=true] {color:#922d20;background:#f7efec}
+.plata-drive :is(.drive-center-head,.drive-choice,.drive-company-row,.drive-news,.drive-finale) h2 {
+  color:inherit;font-size:clamp(38px,5vw,70px);line-height:1.015;font-weight:710;
+  letter-spacing:-.06em;margin:0;
+}
+.plata-drive .drive-actions {display:flex;align-items:center;flex-wrap:wrap;gap:9px 15px;min-width:0}
+.plata-drive .drive-btn {
+  min-height:48px;padding:11px 16px;display:inline-flex;justify-content:center;align-items:center;gap:7px;
+  border:1px solid transparent;border-radius:12px;text-align:center;text-decoration:none;
+  font:inherit;font-size:14px;font-weight:730;line-height:1.2;cursor:pointer;
+}
+.plata-drive .drive-btn-gold {background:var(--drive-gold);color:#211c14}
+.plata-drive .drive-btn-gold:hover {background:#F4D255;color:#211c14}
+.plata-drive .drive-btn-solid {background:var(--drive-red);color:#fff}
+.plata-drive .drive-btn-solid:hover {background:#A83222;color:#fff}
+.plata-drive .drive-btn-outline {border-color:#CBCDD0;background:transparent;color:var(--ink)}
+.plata-drive .drive-btn-outline:hover {border-color:var(--drive-link);color:var(--drive-link)}
+.plata-drive .drive-text-link,.plata-drive .drive-inline-btn {
+  min-height:44px;padding:0;display:inline-flex;align-items:center;gap:6px;
+  font:inherit;font-size:14px;font-weight:690;color:var(--drive-link);text-decoration:none;
+}
+.plata-drive .drive-inline-btn {border:0;background:none;cursor:pointer}
+.plata-drive :is(.drive-text-link,.drive-inline-btn):hover {text-decoration:underline;text-underline-offset:.2em}
+.plata-drive .drive-arrow {font-size:1.05em;line-height:1}
+
+body.plata-drive[data-layout] #banner {background:var(--drive-paper);color:#fff}
+.plata-drive .drive-hero {
+  position:relative;min-height:clamp(510px,47vw,695px);display:grid;align-items:center;
+  isolation:isolate;background:#232326;overflow:hidden;border-radius:0 0 26px 26px;
+}
+.plata-drive .drive-hero-picture {position:absolute;inset:0;z-index:-1}
+.plata-drive .drive-hero-picture img {display:block;width:100%;height:100%;object-fit:cover;object-position:center 24%}
+.plata-drive .drive-hero-picture::after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,#1c1c1ef5 0%,#1c1c1ed9 23%,#1c1c1e34 53%,transparent 72%);
+}
+.plata-drive .drive-hero-wrap {min-width:0}
+.plata-drive .drive-hero-copy {padding:35px 0;max-width:min(54%,620px);color:#fff}
+body.plata-drive[data-layout] #banner .drive-hero-copy h1 {
+  margin:0;max-width:none;font-size:clamp(54px,6.2vw,96px);font-weight:750;
+  line-height:.98;letter-spacing:-.064em;text-wrap:initial;color:#fff;
+}
+.plata-drive .drive-hero-copy p {margin:18px 0 23px;max-width:36ch;font-size:clamp(17px,1.58vw,22px);line-height:1.42;color:#F4F2F0}
+.plata-drive .drive-hero-copy .drive-btn {min-height:52px;padding-inline:20px}
+.plata-drive .drive-hero-quiet {min-height:45px;display:inline-flex;align-items:center;color:#fff!important;text-decoration:underline;text-underline-offset:.23em;font-size:14px;font-weight:700}
+.plata-drive .drive-hero :is(a,button):focus-visible {outline-color:#fff}
+
+body.plata-drive[data-layout] #steps .front_tizers {padding:var(--drive-gap) 0 max(45px,calc(var(--drive-gap) * .69));background:#fff}
+.plata-drive .drive-center-head {text-align:center;margin-bottom:25px}
+.plata-drive .drive-steps {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0}
+.plata-drive .drive-step {text-align:center;min-width:0;margin:0}
+.plata-drive .drive-step-art {
+  width:clamp(108px,13vw,166px);aspect-ratio:1;margin:0 auto 5px;background-image:url("steps.webp");
+  background-repeat:no-repeat;background-size:200% 200%;mix-blend-mode:multiply;
+  mask-image:radial-gradient(ellipse at center,#000 47%,#000 55%,transparent 76%);
+}
+.plata-drive .drive-step-art-1 {background-image:url("onix.webp");background-size:100% auto;background-position:center;mask-image:radial-gradient(ellipse at center,#000 48%,#000 56%,transparent 79%)}
+.plata-drive .drive-step-art-2 {background-position:right top}
+.plata-drive .drive-step-art-3 {background-position:left bottom}
+.plata-drive .drive-step-art-4 {background-position:right bottom}
+.plata-drive .drive-step-count {margin:0 0 3px;font-size:12px;font-weight:700;color:var(--drive-link)}
+.plata-drive .drive-step h3 {margin:0 0 6px;font-size:clamp(18px,1.65vw,25px);line-height:1.14;letter-spacing:-.03em}
+.plata-drive .drive-step-details {margin:0 auto;color:var(--muted);font-size:15px;line-height:1.42;max-width:25ch}
+.plata-drive .drive-step-links {display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin-top:20px}
+
+body.plata-drive[data-layout] #company {background:var(--drive-silver)}
+body.plata-drive[data-layout] #company .company.front {padding:var(--drive-gap) 0}
+.plata-drive .drive-choice {display:grid;grid-template-columns:1.1fr minmax(0,.9fr);gap:12px;align-items:stretch}
+.plata-drive .drive-choice-visual {margin:0;border-radius:20px;overflow:hidden;min-width:0;background:#e8e8e9}
+.plata-drive .drive-choice-visual img {display:block;width:100%;height:100%;min-height:330px;object-fit:cover;object-position:center}
+.plata-drive .drive-choice-copy {
+  min-width:0;padding:clamp(26px,4.3vw,68px);display:flex;flex-direction:column;justify-content:center;
+  background:#fff;border-radius:20px;
+}
+.plata-drive .drive-choice-copy h2 {font-size:clamp(32px,4.1vw,61px)}
+.plata-drive .drive-choice-copy p {max-width:43ch;margin:13px 0 19px;color:var(--muted);line-height:1.45}
+.plata-drive .drive-company-row {display:grid;grid-template-columns:1.1fr minmax(0,.9fr);gap:12px;margin-top:12px}
+.plata-drive .drive-about,.plata-drive .drive-report {
+  position:relative;isolation:isolate;min-height:176px;padding:clamp(20px,3vw,38px);
+  border-radius:18px;min-width:0;background:#fff;overflow:hidden;
+}
+.plata-drive .drive-about h2 {font-size:clamp(31px,3.5vw,45px)}
+.plata-drive .drive-about p {max-width:42ch;margin:6px 0 0;color:var(--muted)}
+.plata-drive .drive-about .drive-legal {color:var(--drive-link);font-size:11px;font-weight:740;letter-spacing:.06em}
+.plata-drive .drive-report {
+  display:flex;align-items:end;justify-content:space-between;gap:8px;text-decoration:none;
+  background:linear-gradient(140deg,#E3E5E9,#F8F8F9 60%);color:var(--ink);
+}
+.plata-drive .drive-report:hover {background:linear-gradient(140deg,#DCDEE2,#F4F4F5 60%)}
+.plata-drive .drive-report img {position:absolute;top:0;right:0;z-index:-1;width:43%;max-width:215px;height:100%;object-fit:contain;object-position:right center}
+.plata-drive .drive-report .report-copy {display:grid;max-width:68%;min-width:0;gap:3px}
+.plata-drive .drive-report .report-copy strong {font-size:clamp(21px,2.7vw,39px);line-height:1.04;letter-spacing:-.045em}
+.plata-drive .drive-report .report-copy > span {color:#4E5257}
+
+body.plata-drive[data-layout] #catalog {background:#fff;padding:var(--drive-gap) 0}
+body.plata-drive[data-layout] #catalog > .catalog {padding:0;margin:0}
+body.plata-drive[data-layout] #catalog .tabs_ajax__top-block {display:block;margin:0 0 19px;padding:0}
+.plata-drive .catalog-heading {display:flex;align-items:end;justify-content:space-between;gap:7px 18px}
+body.plata-drive[data-layout] #catalog .catalog-heading h2 {font-size:clamp(38px,5vw,70px);line-height:1.015;letter-spacing:-.06em}
+.plata-drive .catalog-heading .drive-text-link {flex:none}
+.plata-drive .drive-feature {
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  border-radius:25px;border:1px solid #e5e5e7;overflow:hidden;background:#F3F4F6;
+}
+.plata-drive .drive-feature:focus-visible {outline:2px solid var(--drive-link);outline-offset:4px}
+.plata-drive .drive-feature-image {
+  display:grid;align-content:center;position:relative;min-width:0;min-height:320px;
+  background:radial-gradient(ellipse at 45% 41%,#fff 0%,#eff0f2 61%,#e0e3e8 100%);
+}
+.plata-drive .drive-feature-image img {display:block;width:100%;height:auto;object-fit:contain;mix-blend-mode:multiply}
+.plata-drive .drive-feature-image span {
+  position:absolute;bottom:11px;left:13px;font-size:11px;background:#fff;border-radius:4px;padding:3px 6px;color:#514D49;
+}
+.plata-drive .drive-feature-copy {min-width:0;align-self:center;padding:clamp(24px,4vw,62px)}
+.plata-drive .drive-onix-type {margin:0 0 8px;color:var(--drive-link);font-size:13px;font-weight:690}
+.plata-drive .drive-feature-copy h3 {
+  margin:0;font-size:clamp(39px,5.5vw,81px);line-height:.93;letter-spacing:-.065em;font-weight:750;
+}
+.plata-drive .drive-model {margin:7px 0 16px;color:var(--muted);font-size:clamp(17px,2vw,28px);line-height:1.16}
+.plata-drive .drive-feature-facts {display:grid;grid-template-columns:1fr .77fr;gap:11px;border-block:1px solid #d6d9dd;margin:0 0 17px;padding:11px 0}
+.plata-drive .drive-feature-facts div + div {border-left:1px solid #d6d9dd;padding-left:13px}
+.plata-drive .drive-feature-facts dt {font-size:13px;color:var(--muted);margin:0}
+.plata-drive .drive-feature-facts dd {margin:2px 0 0;font-size:14px;line-height:1.09}
+.plata-drive .drive-feature-facts strong {font-size:clamp(27px,3.7vw,55px);font-weight:740;letter-spacing:-.06em}
+.plata-drive .drive-other-head {margin:35px 0 9px}
+.plata-drive .drive-other-head h3 {margin:0;color:var(--ink);font-size:clamp(26px,3vw,43px);line-height:1.05;letter-spacing:-.04em}
+.plata-drive .drive-other-head p {margin:4px 0;color:var(--muted);font-size:14px}
+body.plata-drive[data-layout] #catalog .tabs_ajax__head-block {margin:0 0 16px;overflow:visible}
+body.plata-drive[data-layout] #catalog .catalog.tarifs .product-grid:not([data-pages]) {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;grid-auto-flow:row}
+body.plata-drive[data-layout] #catalog .product-grid > .item-wrap {min-width:0;width:auto;padding:0;margin:0;float:none;grid-column:auto}
+body.plata-drive[data-layout] #catalog .product-grid[data-pages] > .item-wrap {grid-row:1}
+body.plata-drive[data-layout] #catalog .flexslider {margin:0;padding:0;overflow:visible}
+body.plata-drive[data-layout] #catalog .catalog.tarifs .row {margin:0;padding:0}
+body.plata-drive[data-layout] #catalog #items-0 .product-grid:not([data-pages]) {grid-template-columns:repeat(3,minmax(0,1fr))}
+.plata-drive .drive-offer {
+  display:flex;flex-direction:column;min-width:0;height:100%;overflow:hidden;
+  border:1px solid #e5e5e8;border-radius:14px;background:#fff;
+}
+.plata-drive .drive-offer-art {position:relative;aspect-ratio:1.58;background:#eff0f1;overflow:hidden}
+.plata-drive .drive-offer-art img {width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.plata-drive .drive-offer-art span {position:absolute;bottom:5px;left:8px;background:#fff;padding:2px 5px;border-radius:4px;font-size:10px}
+.plata-drive .drive-offer-info {display:flex;flex-direction:column;flex:1;padding:12px;min-width:0}
+.plata-drive .drive-offer h4 {margin:0 0 8px;font-size:clamp(16px,1.55vw,22px);line-height:1.14;letter-spacing:-.025em;overflow-wrap:anywhere}
+.plata-drive .drive-offer dl {margin:auto 0 2px;padding:0}
+.plata-drive .drive-offer dl div {display:flex;justify-content:space-between;gap:5px;border-top:1px solid var(--line);padding:5px 0;font-size:13px}
+.plata-drive .drive-offer dt {color:var(--muted);font-weight:400}
+.plata-drive .drive-offer dd {margin:0;text-align:right;font-weight:680}
+
+body.plata-drive[data-layout] #news .news-block {padding:var(--drive-gap) 0;background:#F1F2F4}
+.plata-drive .drive-news {display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:22px 7%;align-items:start}
+.plata-drive .drive-news-links {display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:11px}
+.plata-drive .drive-stories {border-top:1px solid #d2d5d9}
+.plata-drive .drive-story {border-bottom:1px solid #d2d5d9}
+.plata-drive .drive-story a {display:grid;align-items:center;grid-template-columns:120px minmax(0,1fr) 17px;min-height:69px;gap:5px 10px;padding:9px 4px;color:var(--ink);text-decoration:none}
+.plata-drive .drive-story a:hover {color:var(--drive-link);background:#e9eaed}
+.plata-drive .drive-story time {font-size:12px;color:var(--muted)}
+.plata-drive .drive-story h3 {margin:0;font-size:clamp(17px,1.85vw,25px);line-height:1.16;letter-spacing:-.022em}
+.plata-drive .drive-story .drive-arrow {color:var(--drive-link)}
+
+body.plata-drive[data-layout] #suppliers .partners.front {padding:var(--drive-gap) 0;background:#fff}
+body.plata-drive[data-layout] #suppliers .partners.front h2 {font-size:clamp(34px,4.4vw,60px);line-height:1.05;margin:0}
+.plata-drive .drive-supplier-guide {display:flex;gap:4px 21px;align-items:baseline;flex-wrap:wrap;margin-top:6px}
+.plata-drive .drive-supplier-guide p {margin:0;color:var(--muted);max-width:58ch}
+body.plata-drive[data-layout] #suppliers .partners.front .flexslider {margin-top:13px}
+body.plata-drive[data-layout] #suppliers ul > li .image a {height:75px;background:#F5F6F7;border-radius:11px;border-color:#ebedef}
+body.plata-drive[data-layout] #suppliers ul > li .image img {max-height:45px;max-width:80%}
+body.plata-drive[data-layout] #consultation .main_info {padding:0;background:#222325;color:#fff}
+.plata-drive .drive-finale {display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}
+.plata-drive .drive-finale-visual {grid-column:2;grid-row:1;margin:0;position:relative;min-width:0;overflow:hidden}
+.plata-drive .drive-finale-visual img {width:100%;height:100%;min-height:380px;display:block;object-fit:cover;object-position:52% 50%}
+.plata-drive .drive-finale-visual::after {
+  content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#222325 0%,transparent 24%);
+}
+.plata-drive .drive-finale-copy {grid-column:1;grid-row:1;align-self:center;z-index:1;min-width:0;padding:36px 18px 36px 0}
+body.plata-drive[data-layout] #consultation .drive-finale-copy h2 {color:#fff;max-width:none;font-size:clamp(38px,4.7vw,66px)}
+.plata-drive .drive-finale-copy h2 span {display:block;white-space:nowrap}
+.plata-drive .drive-finale-copy p {color:#EDEEEF;margin:11px 0 19px;max-width:38ch}
+.plata-drive .drive-finale-copy .drive-btn-outline {color:white;border-color:#fafafa80}
+.plata-drive .drive-finale-copy .drive-btn-outline:hover {background:#ffffff16}
+.plata-drive .drive-final-phone {display:inline-flex;align-items:center;min-height:44px;margin-top:11px;color:white!important;font-weight:650;text-underline-offset:.17em}
+.plata-drive .drive-finale :is(a,button):focus-visible {outline-color:#EDC226}
+
+body.plata-drive[data-layout] footer {background:#fff}
+body.plata-drive[data-layout] footer .footer_top {padding:42px 0 24px}
+body.plata-drive[data-layout] footer .footer_top > .maxwidth-theme > .row {
+  display:grid;grid-template-columns:1.27fr 1fr .88fr .95fr;gap:18px 24px;
+}
+body.plata-drive[data-layout] footer .footer_top > .maxwidth-theme > .row > div {width:auto;min-width:0;float:none}
+body.plata-drive[data-layout] footer .drive-footer-lead {padding:0;border:0;grid-column:auto}
+body.plata-drive[data-layout] footer .footer-contact-panel {border:0;background:transparent;padding:0}
+body.plata-drive[data-layout] footer .footer_bottom .row {margin-inline:0}
+.plata-drive footer button[data-print] {border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0}
+.plata-drive .drive-item-fields {display:grid;gap:7px}
+.plata-drive .drive-item-fields label {display:block}
+.plata-drive #apply small {font-size:12px;color:#5b5b5b}
+.plata-drive #apply [readonly] {background:#f1f1f2;color:#262729}
+.plata-drive #apply input {font-size:16px}
+.plata-drive #apply [hidden] {display:none!important}
+
+@media(max-width:1080px) {
+  .plata-drive .drive-hero-copy {max-width:56%}
+  body.plata-drive[data-layout] #banner .drive-hero-copy h1 {font-size:clamp(47px,6.55vw,76px)}
+  body.plata-drive[data-layout] #catalog .catalog.tarifs .product-grid:not([data-pages]) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .plata-drive .drive-feature-image {min-height:0}
+  .plata-drive .drive-feature-copy {padding:23px}
+}
+@media(max-width:900px) {
+  body.plata-drive[data-layout] .n-head {top:0}
+  body.plata-drive[data-layout] .n-head .n-main {min-height:62px}
+  .plata-drive .drive-hero {min-height:474px}
+  .plata-drive .drive-hero-copy p {font-size:16px}
+  .plata-drive .drive-choice-copy {padding:22px}
+  .plata-drive .drive-choice-visual img {min-height:265px}
+  .plata-drive .drive-news {gap:12px 4.5%}
+  .plata-drive main :is(section,article,div)[id] {scroll-margin-top:73px}
+  body.plata-drive[data-layout] footer .footer_top > .maxwidth-theme > .row {grid-template-columns:1fr 1fr}
+  body.plata-drive[data-layout] footer .drive-footer-lead {grid-column:auto}
+}
+@media(max-width:720px) {
+  body.plata-drive[data-layout] {--drive-gap:49px;--gutters:32px}
+  body.plata-drive[data-layout] .n-head .n-main {min-height:59px}
+  .plata-drive .drive-hero {display:block;min-height:0;border-radius:0 0 19px 19px}
+  .plata-drive .drive-hero-picture {display:block;position:relative;inset:auto;aspect-ratio:1.15;overflow:hidden}
+  .plata-drive .drive-hero-picture img {object-position:50% 24%}
+  .plata-drive .drive-hero-picture::after {background:linear-gradient(0deg,#232326 0%,transparent 24%)}
+  .plata-drive .drive-hero-copy {padding:0 0 20px;margin-top:-3px;max-width:100%}
+  body.plata-drive[data-layout] #banner .drive-hero-copy h1 {font-size:clamp(37px,10vw,62px);line-height:.99}
+  .plata-drive .drive-hero-copy p {font-size:15px;margin:9px 0 12px;line-height:1.35}
+  .plata-drive .drive-hero-copy .drive-btn {min-height:45px;padding-inline:11px}
+  .plata-drive .drive-hero-quiet {min-height:37px;font-size:13px}
+  .plata-drive .drive-hero-copy .drive-actions {gap:1px 12px}
+  .plata-drive :is(.drive-center-head,.drive-choice,.drive-company-row,.drive-news,.drive-finale) h2 {
+    font-size:clamp(33px,8.7vw,53px);
+  }
+  .plata-drive .drive-center-head {text-align:left;margin-bottom:11px}
+  .plata-drive .drive-steps {grid-template-columns:1fr;gap:0;border-top:1px solid #E7E8EA}
+  .plata-drive .drive-step {display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:10px;text-align:left;border-bottom:1px solid #E7E8EA;padding:8px 0}
+  .plata-drive .drive-step-art {width:76px;margin:0}
+  .plata-drive .drive-step-count {font-size:11px}
+  .plata-drive .drive-step h3 {font-size:18px;margin-bottom:3px}
+  .plata-drive .drive-step-details {font-size:13px;margin:0;max-width:none}
+  .plata-drive .drive-step-links {gap:0 13px;justify-content:start;margin-top:8px}
+  .plata-drive .drive-step-links :is(a,button) {font-size:12.5px}
+  .plata-drive .drive-choice {grid-template-columns:1fr;gap:0}
+  .plata-drive .drive-choice-visual {border-radius:14px 14px 0 0}
+  .plata-drive .drive-choice-visual img {min-height:0;aspect-ratio:1.65}
+  .plata-drive .drive-choice-copy {border-radius:0 0 14px 14px;padding:18px}
+  .plata-drive .drive-choice-copy p {margin:8px 0 12px;font-size:15px;line-height:1.4}
+  .plata-drive .drive-choice-copy br {display:none}
+  .plata-drive .drive-choice-copy .drive-actions {gap:1px 11px}
+  .plata-drive .drive-company-row {grid-template-columns:1fr;gap:8px;margin-top:8px}
+  .plata-drive .drive-about,.plata-drive .drive-report {min-height:0;padding:17px;border-radius:14px}
+  .plata-drive .drive-report {min-height:111px}
+  .plata-drive .drive-report img {height:100%;max-width:42%;opacity:.84}
+  .plata-drive .drive-about p {font-size:14px}
+  .plata-drive .drive-about .drive-legal {font-size:11px}
+  .plata-drive .catalog-heading {align-items:baseline;flex-wrap:wrap}
+  body.plata-drive[data-layout] #catalog .catalog-heading h2 {font-size:clamp(32px,9vw,52px)}
+  body.plata-drive[data-layout] #catalog .tabs_ajax__top-block {margin-bottom:8px}
+  .plata-drive .drive-feature {grid-template-columns:1fr;border-radius:16px}
+  .plata-drive .drive-feature-image {min-height:0}
+  .plata-drive .drive-feature-image img {aspect-ratio:1.68;object-fit:contain}
+  .plata-drive .drive-feature-copy {padding:15px}
+  .plata-drive .drive-feature-copy h3 {font-size:clamp(39px,11vw,57px)}
+  .plata-drive .drive-feature-copy .drive-btn {flex:1 1 125px;padding-inline:8px;font-size:12.5px}
+  .plata-drive .drive-feature-facts {margin-bottom:13px;padding:7px 0}
+  .plata-drive .drive-other-head {margin-top:23px}
+  .plata-drive .drive-news {grid-template-columns:1fr;gap:3px}
+  .plata-drive .drive-news-links {margin-top:1px}
+  .plata-drive .drive-story a {grid-template-columns:minmax(0,1fr) 17px;gap:3px 7px;padding:9px 1px;min-height:0}
+  .plata-drive .drive-story time,.plata-drive .drive-story h3 {grid-column:1}
+  .plata-drive .drive-story .drive-arrow {grid-column:2;grid-row:1/3}
+  body.plata-drive[data-layout] #suppliers .partners.front h2 {font-size:clamp(29px,7.5vw,42px)}
+  .plata-drive .drive-supplier-guide p {font-size:14px}
+  .plata-drive .drive-finale {grid-template-columns:1fr}
+  .plata-drive .drive-finale-visual {grid-column:1;grid-row:1;margin:0 calc(-1 * var(--gutters) / 2)}
+  .plata-drive .drive-finale-visual img {min-height:0;aspect-ratio:1.55}
+  .plata-drive .drive-finale-visual::after {background:linear-gradient(0deg,#222325 0%,transparent 35%)}
+  .plata-drive .drive-finale-copy {grid-row:2;padding:0 0 21px}
+  body.plata-drive[data-layout] #consultation .drive-finale-copy h2 {font-size:clamp(34px,8.7vw,53px)}
+  .plata-drive .drive-finale-copy p {margin:6px 0 14px;font-size:14px}
+  .plata-drive .drive-finale-copy .drive-actions .drive-btn {width:100%;min-height:44px}
+  .plata-drive .drive-final-phone {margin-top:3px}
+  body.plata-drive[data-layout] footer .footer_top > .maxwidth-theme > .row {grid-template-columns:1fr;gap:6px}
+  body.plata-drive[data-layout] footer .drive-footer-lead {margin-bottom:9px;padding:0 0 10px;border-bottom:1px solid #E4E5E6}
+}
+@media(min-width:621px) and (max-width:720px) {
+  .plata-drive .drive-hero {display:grid;min-height:480px}
+  .plata-drive .drive-hero-picture {position:absolute;inset:0;aspect-ratio:auto}
+  .plata-drive .drive-hero-picture img {object-position:59% 30%}
+  .plata-drive .drive-hero-picture::after {background:linear-gradient(90deg,#1c1c1efa, #1c1c1e75 47%,transparent 68%)}
+  .plata-drive .drive-hero-copy {padding:26px 0;max-width:63%;margin:0}
+  body.plata-drive[data-layout] #banner .drive-hero-copy h1 {font-size:clamp(40px,7.75vw,55px)}
+}
+@media(max-width:650px) {
+  body.plata-drive[data-layout] #catalog .catalog.tarifs .product-grid:not([data-pages]) {grid-template-columns:1fr}
+  body.plata-drive[data-layout] #catalog #items-0 .product-grid:not([data-pages]) {grid-template-columns:1fr}
+  .plata-drive .drive-offer {display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+  .plata-drive .drive-offer-art {aspect-ratio:auto;height:100%}
+  .plata-drive .drive-offer-info {padding:9px}
+  .plata-drive .drive-offer dl div {font-size:12px}
+  .plata-drive .drive-offer .drive-text-link {font-size:13px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .plata-drive * {scroll-behavior:auto!important}
+}
