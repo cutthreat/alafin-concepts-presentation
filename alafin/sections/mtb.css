@@ -1,47 +1,82 @@
 /* MTBank. A continuous route runs from the paperwork to a vehicle in use. */
 .mtb-route.inside-home #steps .inside-heading { align-items: end; }
 .transport-route {
-  overflow: hidden;
+  --road-gutter: clamp(22px,4vw,56px);
+  --road-edge: var(--al-gray);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: clamp(24px,3vw,38px) var(--road-gutter);
   border-radius: 19px;
   color: var(--al-white);
-  background: var(--al-ink);
+  background-color: var(--al-ink);
+  background-image: linear-gradient(rgb(0 0 0 / .17), rgb(0 0 0 / .17)), url("mtb-asphalt.webp");
+  background-position: center;
+  background-size: cover;
 }
-.route-sheet {
-  height: clamp(160px,19vw,287px);
-  background: var(--al-ink) url("mtb-steps.webp") center 51% / 100% auto no-repeat;
+.transport-route::before,
+.transport-route::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  height: 2px;
+  background: var(--road-edge);
+  opacity: .72;
+  pointer-events: none;
 }
+.transport-route::before { inset-block-start: 13px; }
+.transport-route::after { inset-block-end: 13px; }
 .road-stops {
   position: relative;
   display: grid;
   grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: clamp(13px,2.6vw,35px);
   margin: 0;
-  padding: 0 clamp(15px,3.2vw,45px) 24px;
+  padding: 0;
   list-style: none;
 }
 .road-stops::before {
   content: "";
   position: absolute;
-  left: clamp(15px,3.2vw,45px);
-  right: clamp(15px,3.2vw,45px);
-  top: 17px;
-  height: 1px;
-  background: repeating-linear-gradient(90deg, var(--al-gray) 0 10px, transparent 10px 20px);
+  inset-inline: calc(-1 * var(--road-gutter));
+  inset-block-start: 50%;
+  height: 4px;
+  transform: translateY(-50%);
+  background: repeating-linear-gradient(90deg, #ECECEC 0 32px, transparent 32px 57px);
 }
-.road-stops li { min-width: 0; position: relative; padding-right: 17px; }
-.road-stops li:last-child { padding-right: 0; }
+.road-stops li {
+  display: grid;
+  grid-template-rows: 1fr 38px 1fr;
+  min-width: 0;
+  min-height: clamp(310px,31vw,385px);
+}
 .road-marker {
   position: relative;
+  grid-row: 2;
+  align-self: center;
+  justify-self: start;
   display: grid;
   place-items: center;
-  width: 36px;
-  height: 36px;
-  font-size: 13px;
-  font-weight: 750;
+  width: 38px;
+  height: 38px;
+  font-size: 14px;
+  font-weight: 760;
   color: var(--al-white);
   background: var(--al-red);
   border-radius: 7px;
+  box-shadow: 0 0 0 4px var(--al-ink);
 }
-.road-stops li h3 { font-size: clamp(19px,2.2vw,31px); letter-spacing: -.039em; line-height: 1.09; margin: 10px 0 5px; }
+.road-stop-copy {
+  grid-row: 1;
+  align-self: end;
+  margin-block-end: 13px;
+}
+.road-stops li:nth-child(even) .road-stop-copy {
+  grid-row: 3;
+  align-self: start;
+  margin-block: 13px 0;
+}
+.road-stops li h3 { font-size: clamp(19px,2.15vw,30px); letter-spacing: -.039em; line-height: 1.1; margin: 0 0 6px; }
 .road-stops li p { margin: 0; max-width: 29ch; color: #EAEAEA; line-height: 1.42; }
 .road-stops .inside-link {
   color: var(--al-white);
@@ -64,35 +99,23 @@
   align-self: center;
   padding: clamp(17px,4.3vw,54px);
 }
-.mtb-route .mtb-inspection {
+.mtb-route.alafin-review .mtb-inspection {
   grid-area: truck;
   min-width: 0;
+  min-height: clamp(320px,35vw,500px);
   display: grid;
   position: relative;
   place-items: center;
-  background: linear-gradient(150deg, var(--al-white) 15%, var(--al-wash) 72%, var(--al-line));
+  background: color-mix(in srgb, var(--al-gray) 20%, var(--al-white));
   border-left: 1px solid var(--al-line);
 }
-.mtb-route .mtb-inspection::after {
-  content: "";
-  inset: auto 0 13%;
-  position: absolute;
-  height: 2px;
-  border-bottom: 1px solid var(--al-red);
-  background: repeating-linear-gradient(90deg,var(--al-gray) 0 12px,transparent 12px 25px);
-  opacity: .55;
-  pointer-events: none;
-}
 .mtb-route .mtb-inspection img {
-  position: relative;
-  z-index: 1;
-  height: min(49vw,390px);
+  height: auto;
   width: 100%;
+  max-height: 480px;
+  aspect-ratio: auto;
   object-fit: contain;
-  mix-blend-mode: multiply;
-  mask-image: linear-gradient(90deg,transparent,#000 12%,#000 89%,transparent), linear-gradient(0deg,transparent,#000 10%,#000 90%,transparent);
 }
-.mtb-route .mtb-inspection small { z-index: 2; }
 .mtb-route .mtb-vehicle .route-label { color: var(--al-red); margin: 0 0 5px; }
 .mtb-route .mtb-vehicle .route-spec {
   display: flex;
@@ -174,6 +197,7 @@
   order: 0;
   background: var(--al-wash);
   border-radius: 7px;
+  filter: grayscale(1);
 }
 .mtb-route-tile h3 { line-height: 1.05; font-size: clamp(17px, 2.2vw, 27px); letter-spacing: -.035em; }
 .mtb-route-tile p { margin: 3px 0 0; font-size: 13px; line-height: 1.3; color: var(--al-muted); }
@@ -252,34 +276,88 @@
 }
 .mtb-directory { margin-top: 15px; }
 
+.mtb-route.alafin-review #contacts {
+  --muted: var(--al-muted);
+  --line: var(--al-line);
+  background: var(--al-wash);
+  color: var(--al-ink);
+}
+.mtb-route.alafin-review #contacts .brand-wordmark { color: var(--al-ink); }
+.mtb-route.alafin-review #contacts .footer-contacts address {
+  color: var(--al-muted);
+  font-size: 14px;
+  margin-block: 8px 10px;
+}
+.mtb-route.alafin-review #contacts .footer-group summary { color: var(--al-ink); }
+.mtb-route.alafin-review #contacts .footer-contacts button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--al-red);
+  border-radius: 7px;
+  background: var(--al-white);
+  color: var(--al-red);
+  text-align: start;
+}
+.mtb-route.alafin-review #contacts .footer-contacts button:hover {
+  background: var(--al-red);
+  color: var(--al-white);
+}
+.mtb-route.alafin-review #contacts :focus-visible { outline-color: var(--al-ink); }
+
+@media(max-width: 800px) {
+  .transport-route {
+    --road-gutter: 22px;
+    border-radius: 15px;
+    padding-block: 17px 19px;
+  }
+  .transport-route::before,
+  .transport-route::after {
+    inset-block: 0;
+    width: 2px;
+    height: auto;
+  }
+  .transport-route::before { inset-inline: 8px auto; }
+  .transport-route::after { inset-inline: auto 8px; }
+  .road-stops {
+    grid-template-columns: minmax(0,1fr);
+    gap: 15px;
+  }
+  .road-stops::before {
+    inset: -17px auto -19px 15px;
+    height: auto;
+    width: 3px;
+    transform: none;
+    background: repeating-linear-gradient(180deg, #ECECEC 0 22px, transparent 22px 41px);
+  }
+  .road-stops li {
+    grid-template: auto / 34px minmax(0,1fr);
+    gap: 10px;
+    min-height: 0;
+  }
+  .road-marker { grid-area: 1 / 1; align-self: start; width: 33px; height: 33px; }
+  .road-stop-copy,
+  .road-stops li:nth-child(even) .road-stop-copy {
+    grid-area: 1 / 2;
+    align-self: start;
+    margin-block: 0;
+  }
+  .road-stops li h3 { margin: 0 0 4px; font-size: 19px; }
+  .road-stops p { font-size: 14px; }
+  .road-stops .inside-link { min-height: 44px; font-size: 13px; }
+}
+
 @media(max-width: 760px) {
   .mtb-route.alafin-review #catalog .mtb-vehicle {
     grid-template-columns: minmax(0,1fr);
     grid-template-areas: "truck" "copy";
   }
-  .mtb-route .mtb-inspection { border: 0; }
+  .mtb-route.alafin-review .mtb-inspection { min-height: 0; border: 0; }
   .mtb-route .mtb-vehicle .route-feature-copy { padding: 15px; }
 }
 @media(max-width: 620px) {
-  .transport-route { border-radius: 15px; }
-  .route-sheet { height: clamp(95px,29vw,165px); }
-  .road-stops {
-    padding: 8px 12px 14px;
-    grid-template-columns: minmax(0,1fr);
-    gap: 12px;
-  }
-  .road-stops::before {
-    height: auto;
-    width: 1px;
-    inset: 23px auto 55px 27px;
-    background: repeating-linear-gradient(0deg,var(--al-gray) 0 7px,transparent 7px 14px);
-  }
-  .road-stops li, .road-stops li:last-child { padding: 0 0 0 40px; }
-  .road-marker { position: absolute; left: 0; top: 0; width: 30px; height: 30px; }
-  .road-stops li h3 { margin: 0 0 4px; font-size: 18px; }
-  .road-stops p { font-size: 14px; }
-  .road-stops .inside-link { min-height: 40px; font-size: 13px; }
-  .mtb-route .mtb-inspection img { height: clamp(160px,53vw,230px); }
   .mtb-route-forks > * { padding-inline: 8px; gap: 4px; }
   .mtb-route-forks .mtb-road-sign { width: 21px; height: 24px; }
   .mtb-routes-grid { grid-template-columns: minmax(0,1fr); gap: 5px; }
