@@ -82,17 +82,19 @@
 }
 .r1-desk-intro { color: var(--al-muted); margin: 0 0 19px; }
 .r1-service-stock {
+  --r1-stock-gap: clamp(13px, 2.3vw, 31px);
   display: grid;
-  grid-template-columns: minmax(158px,.21fr) minmax(0,.79fr);
-  gap: 12px clamp(13px, 2.3vw, 31px);
-  align-items: start;
+  grid-template-columns: max(158px, calc((100% - var(--r1-stock-gap)) * .21)) minmax(0,1fr);
+  gap: 12px var(--r1-stock-gap);
 }
 .r1-stock-menu {
+  display: flex;
+  flex-direction: column;
   padding: clamp(8px,1.3vw,18px);
   border-radius: 12px;
   background: var(--al-wash);
 }
-.r1-stock-menu p { margin: 13px 0 0; color: var(--al-muted); font-size: 13px; }
+.r1-stock-menu p { margin: auto 0 0; padding-top: 13px; color: var(--al-muted); font-size: 13px; }
 .r1-concept.alafin-review #catalog .r1-stock-menu .catalog-toolbar { margin: 0; }
 .r1-concept #catalog .r1-stock-menu .audience { display: grid; width: 100%; gap: 4px; }
 .r1-concept #catalog .r1-stock-menu .audience button {
@@ -109,7 +111,10 @@
   color: var(--al-ink);
 }
 .r1-stock-models { min-width: 0; }
+.r1-desk-offers > li { display: flex; align-self: stretch; }
 .r1-concept.alafin-review #catalog .r1-desk-offers .product {
+  flex: 1;
+  min-width: 0;
   grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr);
   grid-template-areas: "picture status" "picture title" "details details";
   row-gap: 2px;
@@ -118,6 +123,8 @@
 }
 .r1-concept.alafin-review #catalog .r1-desk-offers .product-picture {
   grid-row: 1 / span 2;
+  align-self: start;
+  width: 100%;
   aspect-ratio: 1.45;
   height: auto;
   min-height: 0;
@@ -128,6 +135,10 @@
   object-fit: contain;
 }
 .r1-concept.alafin-review #catalog .r1-desk-offers .product-title { align-self: start; }
+.r1-concept.alafin-review #catalog .r1-desk-offers .product-details {
+  display: flex;
+  flex-direction: column;
+}
 .r1-concept.alafin-review #catalog .r1-desk-offers .product dl {
   display: grid;
   grid-template-columns: minmax(0,1fr) minmax(0,1.1fr) minmax(0,.45fr);
@@ -151,7 +162,6 @@
   display: grid;
   grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr);
   gap: clamp(12px,2.6vw,32px);
-  align-items: start;
 }
 .r1-directory-copy {
   display: grid;
@@ -167,6 +177,7 @@
 .r1-directory-copy :focus-visible { outline-color: var(--al-ink); }
 .r1-index {
   display: grid;
+  align-content: start;
   gap: 9px;
   padding: clamp(12px, 2.4vw, 28px);
   background: var(--al-white);
@@ -199,6 +210,23 @@
 .r1-index-list a { font-size: 15px; }
 .r1-index-empty { padding: 8px 10px; background: var(--al-wash); border-radius: 7px; }
 .r1-index-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+
+@supports (grid-template-rows: subgrid) {
+  @media (width > 740px) {
+    /* Keep the carousel controls in a row below the menu and cards. */
+    .r1-service-stock { grid-template-rows: auto auto; row-gap: 0; }
+    .r1-stock-menu { grid-column: 1; grid-row: 1; }
+    .r1-stock-models,
+    .r1-stock-models > .catalog-pane:not([hidden]) {
+      display: grid;
+      grid-row: 1 / -1;
+      grid-template-rows: subgrid;
+    }
+    .r1-stock-models { grid-column: 2; }
+    .r1-stock-models .r1-desk-offers { grid-row: 1; }
+    .r1-stock-models .al-pages { grid-row: 2; }
+  }
+}
 
 @media(max-width: 740px) {
   .r1-service-layout, .r1-service-stock, .r1-directory { grid-template-columns: minmax(0,1fr); }
