@@ -1,11 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ALAFIN — пять концепций главной</title>
-  <style>
-    :root{color-scheme:light;--ink:#211f1d;--muted:#615a55;--line:#e9e4de;--red:#a62e20;--canvas:#f5f3f0}
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>ALAFIN — пять концепций главной</title>
+<style>
+    :root{color-scheme:light;--ink:#1F1F1F;--muted:#515151;--line:#E5E5E5;--red:#C63C29;--canvas:#F3F3F3}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:26px}
     body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}
     h1,h2,p{margin:0}a{color:inherit;text-underline-offset:4px}
@@ -21,21 +22,21 @@
     h1{font-size:clamp(40px,5.2vw,68px);line-height:1.02;letter-spacing:-.055em}
     .intro p{margin-top:19px;color:var(--muted);font-size:clamp(17px,1.5vw,20px);max-width:67ch}
     .choices{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 36px}
-    .choices a{padding:9px 15px;min-height:44px;display:inline-flex;align-items:center;border:1px solid #d8d1ca;background:#fff;border-radius:999px;text-decoration:none;font-weight:650;font-size:14px}
+    .choices a{padding:9px 15px;min-height:44px;display:inline-flex;align-items:center;border:1px solid #D2D2D2;background:#fff;border-radius:999px;text-decoration:none;font-weight:650;font-size:14px}
     .choices a:hover{color:var(--red);border-color:var(--red)}
     .concept{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0 0 22px}
     .concept-main{display:grid;grid-template-columns:minmax(260px,.68fr) minmax(0,1.32fr);gap:38px;padding:clamp(22px,3vw,40px)}
     .description{align-self:center}.description h2{font-size:clamp(28px,3.2vw,39px);line-height:1.05;letter-spacing:-.045em}
     .description p{margin-top:14px;color:var(--muted);max-width:39ch}
     .open{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 17px;margin-top:22px;border-radius:9px;background:#c63c29;color:#fff;font-size:14px;font-weight:700;text-decoration:none}
-    .open:hover{background:#a62e20}
+    .open:hover{background:#C63C29}
     .preview{display:grid;grid-template-columns:minmax(0,1fr) 20%;gap:12px;align-items:start;min-width:0}
-    .preview a{display:block;overflow:hidden;border:1px solid #e3ded8;border-radius:9px;background:#eee}
+    .preview a{display:block;overflow:hidden;border:1px solid #DFDFDF;border-radius:9px;background:#eee}
     .preview img{display:block;width:100%;height:auto}
     .preview a:last-child{border-radius:12px}
     .concept-links{padding:14px clamp(22px,3vw,40px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
     .concept-links > div{display:flex;gap:10px 18px;flex-wrap:wrap}
-    .concept-links a{font-size:14px;font-weight:650;color:#8f2d20;text-decoration:none;min-height:30px;display:inline-flex;align-items:center}
+    .concept-links a{font-size:14px;font-weight:650;color:#C63C29;text-decoration:none;min-height:30px;display:inline-flex;align-items:center}
     .concept-links a:hover{text-decoration:underline}
     .concept-links span{font-size:13px;color:var(--muted);margin-right:3px}
     .closing{padding:26px 0 55px;color:var(--muted);font-size:14px}
@@ -43,73 +44,73 @@
     @media(max-width:520px){.shell{width:calc(100% - 28px)}.bar{min-height:68px}.bar p{font-size:12px;max-width:130px}.brand img:first-child{width:35px}.brand img:last-child{width:99px}.intro{padding:35px 0 25px}.intro p{margin-top:12px;font-size:16px}.choices{margin-bottom:25px;gap:6px}.choices a{min-height:40px;padding:7px 10px;font-size:13px}.concept{border-radius:13px}.concept-main{padding:19px;gap:17px}.description h2{font-size:29px}.description p{margin-top:9px;font-size:15px}.open{margin-top:15px}.preview{gap:7px;grid-template-columns:minmax(0,1fr) 24%}.concept-links{padding:12px 19px;gap:6px}.concept-links a{font-size:13px}.closing{padding-bottom:35px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
-</head>
+<meta content="2026-12-15-v2" name="alafin-preview-version"/></head>
 <body>
-  <header><div class="shell bar">
-    <a class="brand" href="#top" aria-label="ALAFIN, к началу презентации">
-      <img src="ALAFIN — металлический знак без надписи.svg" alt="">
-      <img src="ALAFIN — фирменная надпись.svg" alt="alafin.uz">
-    </a>
-    <p>Концепции главной страницы</p>
-  </div></header>
-  <main class="shell" id="top">
-    <div class="intro"><h1>Пять концепций главной ALAFIN</h1>
-      <p>Каждое направление по-своему показывает лизинг, сохраняя фирменный стиль, содержание и пути к имуществу и заявке. Выберите ПК, планшет или телефон, чтобы посмотреть страницу целиком и сравнить варианты на одном экране.</p>
-    </div>
-    <nav class="choices" aria-label="Выбрать концепцию">
-      <a href="#plata">Banco Plata</a><a href="#aleasing">А-Лизинг</a><a href="#alfa">Альфа Банк</a><a href="#p1">Р1 Лизинг</a><a href="#mtb">МТБанк</a>
-    </nav>
-    <article id="plata" class="concept">
-      <div class="concept-main">
-        <div class="description"><h2>Banco Plata</h2><p>Героиня у водительской двери Chevrolet ONIX. Та же модель появляется в витрине, сцене с ключом и заявке.</p><a class="open" href="ALAFIN — презентация, Plata.html">Открыть макет →</a></div>
-        <div class="preview">
-          <a href="ALAFIN — просмотр.html?v=0&amp;w=1440" aria-label="Banco Plata, полная главная на ПК"><img src="ALAFIN — презентация, изображения/Plata — ПК обложка.jpg" alt="Первый экран на ПК"></a>
-          <a href="ALAFIN — просмотр.html?v=0&amp;w=390" aria-label="Banco Plata, полная главная на телефоне"><img src="ALAFIN — презентация, изображения/Plata — телефон обложка.jpg" alt="Первый экран на телефоне"></a>
-        </div>
-      </div>
-      <div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=0&amp;w=1440">ПК ↗</a><a href="ALAFIN — просмотр.html?v=0&amp;w=859">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=0&amp;w=390">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/plata-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/plata-ref-phone.jpg">Телефон ↗</a></div></div>
-    </article>
-    <article id="aleasing" class="concept">
-      <div class="concept-main">
-        <div class="description"><h2>А-Лизинг</h2><p>Аванс от 20% относится к программе для легкового автомобиля по запросу. Баннер ведёт к её условиям и заявке с данными продавца.</p><a class="open" href="ALAFIN — презентация, А-Лизинг.html">Открыть макет →</a></div>
-        <div class="preview">
-          <a href="ALAFIN — просмотр.html?v=1&amp;w=1440" aria-label="А-Лизинг, полная главная на ПК"><img src="ALAFIN — презентация, изображения/А-Лизинг — ПК обложка.jpg" alt="Первый экран на ПК"></a>
-          <a href="ALAFIN — просмотр.html?v=1&amp;w=390" aria-label="А-Лизинг, полная главная на телефоне"><img src="ALAFIN — презентация, изображения/А-Лизинг — телефон обложка.jpg" alt="Первый экран на телефоне"></a>
-        </div>
-      </div>
-      <div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=1&amp;w=1440">ПК ↗</a><a href="ALAFIN — просмотр.html?v=1&amp;w=859">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=1&amp;w=390">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/a-leasing-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/a-leasing-ref-phone.jpg">Телефон ↗</a></div></div>
-    </article>
-    <article id="alfa" class="concept">
-      <div class="concept-main">
-        <div class="description"><h2>Альфа Банк</h2><p>Автомобили, спецтехника и оборудование. Каждый плакат ведёт в свою подборку с условиями и заявкой по выбранному предложению.</p><a class="open" href="ALAFIN — презентация, Альфа Банк.html">Открыть макет →</a></div>
-        <div class="preview">
-          <a href="ALAFIN — просмотр.html?v=2&amp;w=1440" aria-label="Альфа Банк, полная главная на ПК"><img src="ALAFIN — презентация, изображения/Альфа Банк — ПК обложка.jpg" alt="Первый экран на ПК"></a>
-          <a href="ALAFIN — просмотр.html?v=2&amp;w=390" aria-label="Альфа Банк, полная главная на телефоне"><img src="ALAFIN — презентация, изображения/Альфа Банк — телефон обложка.jpg" alt="Первый экран на телефоне"></a>
-        </div>
-      </div>
-      <div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=2&amp;w=1440">ПК ↗</a><a href="ALAFIN — просмотр.html?v=2&amp;w=859">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=2&amp;w=390">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/alfa-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/alfa-ref-phone.jpg">Телефон ↗</a></div></div>
-    </article>
-    <article id="p1" class="concept">
-      <div class="concept-main">
-        <div class="description"><h2>Р1 Лизинг</h2><p>Выбор имущества и консультация о конкретном предложении. Из карточки в форму переносится предмет лизинга.</p><a class="open" href="ALAFIN — презентация, Р1 Лизинг.html">Открыть макет →</a></div>
-        <div class="preview">
-          <a href="ALAFIN — просмотр.html?v=3&amp;w=1440" aria-label="Р1 Лизинг, полная главная на ПК"><img src="ALAFIN — презентация, изображения/Р1 Лизинг — ПК обложка.jpg" alt="Первый экран на ПК"></a>
-          <a href="ALAFIN — просмотр.html?v=3&amp;w=390" aria-label="Р1 Лизинг, полная главная на телефоне"><img src="ALAFIN — презентация, изображения/Р1 Лизинг — телефон обложка.jpg" alt="Первый экран на телефоне"></a>
-        </div>
-      </div>
-      <div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=3&amp;w=1440">ПК ↗</a><a href="ALAFIN — просмотр.html?v=3&amp;w=859">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=3&amp;w=390">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/p1-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/p1-ref-phone.jpg">Телефон ↗</a></div></div>
-    </article>
-    <article id="mtb" class="concept">
-      <div class="concept-main">
-        <div class="description"><h2>МТБанк</h2><p>От выбора JAC Sunray до передачи автомобиля и заявки с выбранной моделью.</p><a class="open" href="ALAFIN — презентация, МТБанк.html">Открыть макет →</a></div>
-        <div class="preview">
-          <a href="ALAFIN — просмотр.html?v=4&amp;w=1440" aria-label="МТБанк, полная главная на ПК"><img src="ALAFIN — презентация, изображения/МТБанк — ПК обложка.jpg" alt="Первый экран на ПК"></a>
-          <a href="ALAFIN — просмотр.html?v=4&amp;w=390" aria-label="МТБанк, полная главная на телефоне"><img src="ALAFIN — презентация, изображения/МТБанк — телефон обложка.jpg" alt="Первый экран на телефоне"></a>
-        </div>
-      </div>
-      <div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=4&amp;w=1440">ПК ↗</a><a href="ALAFIN — просмотр.html?v=4&amp;w=859">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=4&amp;w=390">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/mtb-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/mtb-ref-phone.jpg">Телефон ↗</a></div></div>
-    </article>
-    <p class="closing">Интерактивные макеты. Демонстрационные формы не отправляют заявки.</p>
-  </main>
+<header><div class="shell bar">
+<a aria-label="ALAFIN, к началу презентации" class="brand" href="#top">
+<img alt="" src="ALAFIN — металлический знак без надписи.svg"/>
+<img alt="alafin.uz" src="ALAFIN — фирменная надпись.svg"/>
+</a>
+<p>Концепции главной страницы</p>
+</div></header>
+<main class="shell" id="top">
+<div class="intro"><h1>Пять концепций главной ALAFIN</h1>
+<p>Каждое направление по-своему показывает лизинг, сохраняя фирменный стиль, содержание и пути к имуществу и заявке. Выберите ПК, планшет или телефон, чтобы посмотреть страницу целиком и сравнить варианты на одном экране.</p>
+</div>
+<nav aria-label="Выбрать концепцию" class="choices">
+<a href="#plata">Banco Plata</a><a href="#aleasing">А-Лизинг</a><a href="#alfa">Альфа Банк</a><a href="#p1">Р1 Лизинг</a><a href="#mtb">МТБанк</a>
+</nav>
+<article class="concept" id="plata">
+<div class="concept-main">
+<div class="description"><h2>Banco Plata</h2><p>Chevrolet ONIX в лизинг и второй путь для тех, кто уже выбрал автомобиль у своего продавца.</p><a class="open" href="ALAFIN — презентация, Plata.html?rev=2026-12-15-v2">Открыть макет →</a></div>
+<div class="preview">
+<a aria-label="Banco Plata, полная главная на ПК" href="ALAFIN — просмотр.html?v=0&amp;w=1440&amp;rev=2026-12-15-v2"><img alt="Первый экран на ПК" src="ALAFIN — презентация, изображения/Plata — ПК обложка.jpg?v=2026-12-15-v2"/></a>
+<a aria-label="Banco Plata, полная главная на телефоне" href="ALAFIN — просмотр.html?v=0&amp;w=390&amp;rev=2026-12-15-v2"><img alt="Первый экран на телефоне" src="ALAFIN — презентация, изображения/Plata — телефон обложка.jpg?v=2026-12-15-v2"/></a>
+</div>
+</div>
+<div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=0&amp;w=1440&amp;rev=2026-12-15-v2">ПК ↗</a><a href="ALAFIN — просмотр.html?v=0&amp;w=859&amp;rev=2026-12-15-v2">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=0&amp;w=390&amp;rev=2026-12-15-v2">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/plata-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/plata-ref-phone.jpg">Телефон ↗</a></div></div>
+</article>
+<article class="concept" id="aleasing">
+<div class="concept-main">
+<div class="description"><h2>А-Лизинг</h2><p>Стальной аванс от 20% для программы лизинга легкового автомобиля у своего продавца.</p><a class="open" href="ALAFIN — презентация, А-Лизинг.html?rev=2026-12-15-v2">Открыть макет →</a></div>
+<div class="preview">
+<a aria-label="А-Лизинг, полная главная на ПК" href="ALAFIN — просмотр.html?v=1&amp;w=1440&amp;rev=2026-12-15-v2"><img alt="Первый экран на ПК" src="ALAFIN — презентация, изображения/А-Лизинг — ПК обложка.jpg?v=2026-12-15-v2"/></a>
+<a aria-label="А-Лизинг, полная главная на телефоне" href="ALAFIN — просмотр.html?v=1&amp;w=390&amp;rev=2026-12-15-v2"><img alt="Первый экран на телефоне" src="ALAFIN — презентация, изображения/А-Лизинг — телефон обложка.jpg?v=2026-12-15-v2"/></a>
+</div>
+</div>
+<div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=1&amp;w=1440&amp;rev=2026-12-15-v2">ПК ↗</a><a href="ALAFIN — просмотр.html?v=1&amp;w=859&amp;rev=2026-12-15-v2">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=1&amp;w=390&amp;rev=2026-12-15-v2">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/a-leasing-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/a-leasing-ref-phone.jpg">Телефон ↗</a></div></div>
+</article>
+<article class="concept" id="alfa">
+<div class="concept-main">
+<div class="description"><h2>Альфа Банк</h2><p>Автомобили, строительная техника и оборудование. Каждый плакат ведёт в свою подборку.</p><a class="open" href="ALAFIN — презентация, Альфа Банк.html?rev=2026-12-15-v2">Открыть макет →</a></div>
+<div class="preview">
+<a aria-label="Альфа Банк, полная главная на ПК" href="ALAFIN — просмотр.html?v=2&amp;w=1440&amp;rev=2026-12-15-v2"><img alt="Первый экран на ПК" src="ALAFIN — презентация, изображения/Альфа Банк — ПК обложка.jpg?v=2026-12-15-v2"/></a>
+<a aria-label="Альфа Банк, полная главная на телефоне" href="ALAFIN — просмотр.html?v=2&amp;w=390&amp;rev=2026-12-15-v2"><img alt="Первый экран на телефоне" src="ALAFIN — презентация, изображения/Альфа Банк — телефон обложка.jpg?v=2026-12-15-v2"/></a>
+</div>
+</div>
+<div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=2&amp;w=1440&amp;rev=2026-12-15-v2">ПК ↗</a><a href="ALAFIN — просмотр.html?v=2&amp;w=859&amp;rev=2026-12-15-v2">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=2&amp;w=390&amp;rev=2026-12-15-v2">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/alfa-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/alfa-ref-phone.jpg">Телефон ↗</a></div></div>
+</article>
+<article class="concept" id="p1">
+<div class="concept-main">
+<div class="description"><h2>Р1 Лизинг</h2><p>Выбор по виду имущества и консультация с конкретной моделью в форме.</p><a class="open" href="ALAFIN — презентация, Р1 Лизинг.html?rev=2026-12-15-v2">Открыть макет →</a></div>
+<div class="preview">
+<a aria-label="Р1 Лизинг, полная главная на ПК" href="ALAFIN — просмотр.html?v=3&amp;w=1440&amp;rev=2026-12-15-v2"><img alt="Первый экран на ПК" src="ALAFIN — презентация, изображения/Р1 Лизинг — ПК обложка.jpg?v=2026-12-15-v2"/></a>
+<a aria-label="Р1 Лизинг, полная главная на телефоне" href="ALAFIN — просмотр.html?v=3&amp;w=390&amp;rev=2026-12-15-v2"><img alt="Первый экран на телефоне" src="ALAFIN — презентация, изображения/Р1 Лизинг — телефон обложка.jpg?v=2026-12-15-v2"/></a>
+</div>
+</div>
+<div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=3&amp;w=1440&amp;rev=2026-12-15-v2">ПК ↗</a><a href="ALAFIN — просмотр.html?v=3&amp;w=859&amp;rev=2026-12-15-v2">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=3&amp;w=390&amp;rev=2026-12-15-v2">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/p1-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/p1-ref-phone.jpg">Телефон ↗</a></div></div>
+</article>
+<article class="concept" id="mtb">
+<div class="concept-main">
+<div class="description"><h2>МТБанк</h2><p>Договор превращается в дорогу. От баннера можно перейти к JAC Sunray, условиям и другому коммерческому транспорту.</p><a class="open" href="ALAFIN — презентация, МТБанк.html?rev=2026-12-15-v2">Открыть макет →</a></div>
+<div class="preview">
+<a aria-label="МТБанк, полная главная на ПК" href="ALAFIN — просмотр.html?v=4&amp;w=1440&amp;rev=2026-12-15-v2"><img alt="Первый экран на ПК" src="ALAFIN — презентация, изображения/МТБанк — ПК обложка.jpg?v=2026-12-15-v2"/></a>
+<a aria-label="МТБанк, полная главная на телефоне" href="ALAFIN — просмотр.html?v=4&amp;w=390&amp;rev=2026-12-15-v2"><img alt="Первый экран на телефоне" src="ALAFIN — презентация, изображения/МТБанк — телефон обложка.jpg?v=2026-12-15-v2"/></a>
+</div>
+</div>
+<div class="concept-links"><div><a href="ALAFIN — просмотр.html?v=4&amp;w=1440&amp;rev=2026-12-15-v2">ПК ↗</a><a href="ALAFIN — просмотр.html?v=4&amp;w=859&amp;rev=2026-12-15-v2">Планшет ↗</a><a href="ALAFIN — просмотр.html?v=4&amp;w=390&amp;rev=2026-12-15-v2">Телефон ↗</a></div><div><span>Референс</span><a href="ALAFIN — пять концептов, снимки/mtb-ref-desktop.jpg">ПК ↗</a><a href="ALAFIN — пять концептов, снимки/mtb-ref-phone.jpg">Телефон ↗</a></div></div>
+</article>
+<p class="closing">Интерактивные макеты. Демонстрационные формы не отправляют заявки.</p>
+</main>
 </body>
 </html>

@@ -1,0 +1,320 @@
+:root {
+  --al-red: #C63C29;
+  --al-yellow: #EDC226;
+  --al-gray: #9C9C9C;
+  --al-ink: #1A1A1A;
+  --al-white: #FFFFFF;
+  --al-muted: #515151;
+  --al-wash: #F5F5F5;
+  --al-line: #DDDDDD;
+  --al-red-soft: #F9EBE9;
+  --al-red-hover: color-mix(in srgb, var(--al-red) 86%, var(--al-ink));
+  --al-anchor: 92px;
+  scroll-padding-block-start: var(--al-anchor);
+  scroll-behavior: smooth;
+}
+
+body.alafin-review main [id] {
+  scroll-margin-block-start: 0 !important;
+}
+
+body.alafin-review :is(.n-cta, .header-apply, .mobile-dock .mobile-apply, .n-dock .n-tab-apply),
+body.alafin-review :is(.header-apply, .mobile-dock .mobile-apply, .n-dock .n-tab-apply):hover {
+  background: var(--al-red);
+  color: var(--al-white);
+}
+
+body.alafin-review :is(.header-apply, .mobile-dock .mobile-apply, .n-dock .n-tab-apply):hover {
+  background: var(--al-red-hover);
+}
+
+.alafin-review .desktop-report {
+  font-weight: 700;
+  color: var(--al-red);
+}
+
+.alafin-review .desktop-report:focus-visible,
+.alafin-review .desktop-report:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.alafin-review :is(.button, .section-link, .action-button, .drive-btn, .r1-button, .advance-button),
+.alafin-review .footer-group summary {
+  touch-action: manipulation;
+}
+
+.alafin-review :is(header, main, footer, dialog) :focus-visible {
+  outline-offset: 3px;
+}
+
+.alafin-review [hidden] {
+  display: none !important;
+}
+
+.alafin-review .alafin-step-link {
+  display: inline-flex;
+  align-items: center;
+  margin-block-start: 4px;
+  min-height: 32px;
+  font: inherit;
+  font-size: .86rem;
+  font-weight: 680;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+  color: var(--al-red);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  text-align: start;
+}
+.alafin-review .alafin-step-link:hover {
+  color: var(--al-red-hover);
+}
+
+.alafin-review .footer-group details {
+  min-width: 0;
+}
+.alafin-review .footer-group summary {
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 740;
+  list-style: none;
+}
+.alafin-review .footer-group summary::-webkit-details-marker {
+  display: none;
+}
+.alafin-review .footer-group details > ul {
+  margin-block-start: 10px;
+}
+.alafin-review .footer-contacts :is(tel, a) {
+  overflow-wrap: anywhere;
+}
+.alafin-review .site-footer,
+.alafin-review .footer-v1 {
+  color: var(--al-ink);
+}
+.alafin-review .site-footer :is(a, button),
+.alafin-review .footer-v1 :is(a, button) {
+  text-underline-offset: .22em;
+}
+
+.alafin-review #apply {
+  box-sizing: border-box;
+  color: var(--al-ink);
+  background: var(--al-white);
+  width: min(510px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 1px solid var(--al-line);
+  border-radius: 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.alafin-review #apply > header {
+  position: sticky;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--al-white);
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--al-line);
+}
+.alafin-review #apply h2 {
+  margin: 0;
+  color: var(--al-ink);
+  font-size: clamp(21px, 5vw, 30px);
+  line-height: 1.09;
+  letter-spacing: -.035em;
+}
+.alafin-review #apply > header button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  flex: 0 0 auto;
+  border: 1px solid var(--al-line);
+  border-radius: 8px;
+  background: var(--al-wash);
+  color: var(--al-ink);
+  cursor: pointer;
+}
+.alafin-review #apply .n-apply-body {
+  padding: 14px 20px 20px;
+}
+.alafin-review #apply .demo-notice,
+.alafin-review #apply .lease-result {
+  color: var(--al-muted);
+  font-size: 13px;
+  line-height: 1.4;
+  margin-block: 0 12px;
+}
+.alafin-review #apply .lease-result {
+  padding: 9px 12px;
+  background: var(--al-wash);
+  border-inline-start: 3px solid var(--al-yellow);
+  margin-block: 4px 0;
+}
+.alafin-review #apply .lease-fields {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+.alafin-review #apply .lease-fields > div,
+.alafin-review #apply .lease-contact > div {
+  min-width: 0;
+}
+.alafin-review #apply .lease-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 12px;
+  background: var(--al-wash);
+  border-inline-start: 3px solid var(--al-yellow);
+  padding: 4px 10px;
+  margin: 0 0 12px;
+}
+.alafin-review #apply .lease-context strong {
+  flex: 1 1 140px;
+  font-size: 13px;
+  color: var(--al-ink);
+}
+.alafin-review #apply .lease-context button {
+  min-height: 40px;
+  padding: 0;
+  background: transparent;
+  color: var(--al-red);
+  font-weight: 680;
+  font-size: 13px;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.alafin-review #apply .lease-fields label {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--al-ink);
+}
+.alafin-review #apply .lease-fields label span {
+  color: var(--al-red);
+  white-space: nowrap;
+}
+.alafin-review #apply .lease-fields label small {
+  color: var(--al-muted);
+  font-size: inherit;
+  font-weight: 500;
+}
+.alafin-review #apply .lease-fields input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 8px 11px;
+  margin: 0;
+  font-size: 16px;
+  background: var(--al-white);
+  color: var(--al-ink);
+  border: 1px solid var(--al-gray);
+  border-radius: 8px;
+  scroll-margin-block: 76px 16px;
+}
+.alafin-review #apply .lease-fields input[aria-invalid="true"] {
+  border-color: var(--al-red);
+}
+.alafin-review #apply .lease-fields [readonly] {
+  background: var(--al-wash);
+}
+.alafin-review #apply .lease-fields .field-error {
+  display: block;
+  margin-block: 5px 0;
+  font-size: 13px;
+  color: var(--al-red);
+}
+.alafin-review #apply .lease-contact {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 550px) {
+  .alafin-review #apply .lease-contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.alafin-review #apply .lease-submit {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 46px;
+  background: var(--al-red);
+  color: var(--al-white);
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+.alafin-review #apply .lease-submit:hover {
+  background: var(--al-red-hover);
+}
+.alafin-review #apply .lease-site-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  margin-block: 4px -4px;
+  color: var(--al-red);
+  font-size: 13px;
+  font-weight: 660;
+  text-underline-offset: .22em;
+}
+.alafin-review #apply .lease-context + form {
+  margin-block-start: 0;
+}
+@media (max-width: 900px) {
+  :root { --al-anchor: 80px; scroll-padding-block-end: 77px; }
+  .alafin-review .alafin-step-link { min-height: 40px; }
+}
+@media (max-width: 620px) {
+  .alafin-review #apply > header { padding: 8px 14px; }
+  .alafin-review #apply .n-apply-body { padding-inline: 14px; }
+  .alafin-review .footer-group summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 46px;
+    gap: 12px;
+    cursor: pointer;
+  }
+  .alafin-review .footer-group summary::after {
+    content: "";
+    border-inline-end: 2px solid var(--al-red);
+    border-block-end: 2px solid var(--al-red);
+    width: 7px;
+    height: 7px;
+    flex: none;
+    margin-right: 7px;
+    transform: rotate(45deg);
+  }
+  .alafin-review .footer-group details[open] summary::after {
+    transform: rotate(225deg);
+  }
+  .alafin-review .footer-group details > ul {
+    margin-block-start: 0;
+    padding-bottom: 9px;
+  }
+  .alafin-review .footer-group {
+    border-block-end: 1px solid var(--al-line);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+}

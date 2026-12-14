@@ -1,11 +1,11 @@
 /* ALAFIN · концепция коммерческого транспорта */
 .mtb-route {
-  --route-charcoal:#211B19;
-  --route-white:#FFFDF9;
-  --route-stone:#F5F0EB;
-  --route-line:#DED4CC;
+  --route-charcoal:#1C1C1C;
+  --route-white:#FFFFFF;
+  --route-stone:#F1F1F1;
+  --route-line:#D6D6D6;
   --route-accent:#C63C29;
-  --route-link:#A12F21;
+  --route-link:#C63C29;
   --lift:clamp(57px,6vw,96px);
   --gutter:clamp(18px,3.4vw,52px);
   background:var(--route-white);
@@ -21,27 +21,27 @@
 .mtb-route .brand {min-width:0}
 .mtb-route .site-header {background:var(--route-white)}
 .mtb-route .button.primary {background:var(--route-accent);color:white;box-shadow:none}
-.mtb-route .button.primary:hover {background:#AC3526}
+.mtb-route .button.primary:hover {background:#C63C29}
 .mtb-route .button {min-height:48px}
-.mtb-route .mobile-dock {box-shadow:0 -5px 18px #211b190a}
+.mtb-route .mobile-dock {box-shadow:0 -5px 18px #1C1C1C0a}
 
 .mtb-route .leasing-hero {margin-top:18px}
 .mtb-route .hero-panel {
   grid-template-columns:minmax(0,.79fr) minmax(0,1.21fr);
   min-height:clamp(455px,39vw,572px);
-  background:#241e1b;border-radius:23px;
+  background:#1F1F1F;border-radius:23px;
 }
 .mtb-route .story-hero-copy {grid-column:1;grid-row:1;margin:0;padding:44px 8px 48px clamp(30px,5.8vw,85px)}
-.mtb-route .hero-art {grid-column:2;grid-row:1;min-width:0;background:#241e1b;display:block}
+.mtb-route .hero-art {grid-column:2;grid-row:1;min-width:0;background:#1F1F1F;display:block}
 .mtb-route .hero-art img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 56%}
-.mtb-route .hero-art::after {background:linear-gradient(90deg,#241e1b 0%,transparent 19%),linear-gradient(270deg,#241e1b35,transparent 22%)}
+.mtb-route .hero-art::after {background:linear-gradient(90deg,#1F1F1F 0%,transparent 19%),linear-gradient(270deg,#1F1F1F35,transparent 22%)}
 .mtb-route .route-label {display:flex;align-items:center;gap:9px;font-size:13px;line-height:1.25;font-weight:720;margin:0 0 19px}
 .mtb-route .route-label > span {display:inline-block;flex:0 0 6px;height:6px;border-radius:50%;background:var(--route-accent)}
-.mtb-route .hero-panel .route-label {color:#eee0d5}
+.mtb-route .hero-panel .route-label {color:#E2E2E2}
 .mtb-route .hero-panel .route-label > span {background:#EDC226}
 .mtb-route .story-hero-copy h1 {font-size:clamp(51px,5.65vw,90px);line-height:.9;letter-spacing:-.067em;max-width:none;text-wrap:initial}
 .mtb-route .story-hero-copy h1 span {display:block;white-space:nowrap}
-.mtb-route .hero-description {margin:24px 0 26px;max-width:31ch;color:#F2E8DF}
+.mtb-route .hero-description {margin:24px 0 26px;max-width:31ch;color:#E9E9E9}
 .mtb-route .hero-shortcuts {gap:0;margin-top:13px;padding-block:1px;border-block:1px solid var(--route-line)}
 .mtb-route .hero-shortcuts > * {min-height:64px;border:0;border-radius:0;background:none;padding:11px 18px;gap:5px 12px;align-items:center}
 .mtb-route .hero-shortcuts > * + * {border-left:1px solid var(--route-line)}
@@ -61,24 +61,24 @@
 .mtb-route .company-layout {margin-block:var(--lift);gap:28px 7%}
 .mtb-route .company-copy h2 {margin-bottom:12px}
 .mtb-route .company-copy .company-name {font-weight:660;letter-spacing:.03em}
-.mtb-route .company-report {min-height:207px;position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;overflow:hidden;padding:24px;border-radius:17px;background:#ece2d9;border:1px solid #e3d7cc;text-decoration:none}
+.mtb-route .company-report {min-height:207px;position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;overflow:hidden;padding:24px;border-radius:17px;background:#E3E3E3;border:1px solid #D9D9D9;text-decoration:none}
 .mtb-route .report-visual {position:absolute;inset:-11px 0 0 auto;width:42%;height:100%;opacity:.76;pointer-events:none}
 .mtb-route .report-visual .paper {top:10px}
 .mtb-route .report-caption,.mtb-route .report-arrow {position:relative;z-index:1}
 .mtb-route .report-caption {max-width:min(280px,85%)}
-.mtb-route .route-doc-type {font-size:12px;letter-spacing:.05em;color:#624F43;margin-bottom:9px;text-transform:uppercase}
+.mtb-route .route-doc-type {font-size:12px;letter-spacing:.05em;color:#515151;margin-bottom:9px;text-transform:uppercase}
 .mtb-route .report-caption strong {max-width:13ch}
-.mtb-route .company-report:hover {background:#e8dacf}
+.mtb-route .company-report:hover {background:#DCDCDC}
 
 .mtb-route #catalog,.mtb-route #suppliers {background:var(--route-stone)}
 .mtb-route .route-feature {display:grid;grid-template-columns:1.16fr minmax(0,1fr);overflow:hidden;border:1px solid var(--route-line);border-radius:20px;background:#fff;margin:0 0 21px}
-.mtb-route .route-product-visual {display:block;position:relative;min-width:0;overflow:hidden;background:#f7eadd}
+.mtb-route .route-product-visual {display:block;position:relative;min-width:0;overflow:hidden;background:#ECECEC}
 .mtb-route .route-product-visual img {display:block;width:100%;height:100%;aspect-ratio:1.55;object-fit:cover}
-.mtb-route .route-product-visual small {position:absolute;inset:auto auto 9px 11px;font-size:11px;border-radius:5px;background:#fffdf6;color:#65564b;padding:2px 5px}
+.mtb-route .route-product-visual small {position:absolute;inset:auto auto 9px 11px;font-size:11px;border-radius:5px;background:#FFFFFF;color:#515151;padding:2px 5px}
 .mtb-route .route-feature-copy {align-self:center;padding:clamp(20px,4vw,54px)}
 .mtb-route .route-feature h3 {font-size:clamp(35px,4.2vw,66px);line-height:.98;letter-spacing:-.055em}
-.mtb-route .route-feature-copy > p:not(.route-label) {color:#675C53;margin:9px 0 23px}
-.mtb-route .route-feature .route-label {color:#675C53;margin-bottom:12px}
+.mtb-route .route-feature-copy > p:not(.route-label) {color:#515151;margin:9px 0 23px}
+.mtb-route .route-feature .route-label {color:#515151;margin-bottom:12px}
 .mtb-route .route-spec {margin:0 0 24px;display:flex;justify-content:space-between;align-items:center;gap:8px;border-block:1px solid var(--route-line);padding:11px 0}
 .mtb-route .route-spec dd {font-weight:760;text-align:right}
 .mtb-route .route-feature .cluster {gap:8px}
@@ -91,9 +91,9 @@
 .mtb-route .news-grid {display:block;border-top:1px solid var(--route-line)}
 .mtb-route .news-card {border:0;border-bottom:1px solid var(--route-line);border-radius:0;background:transparent}
 .mtb-route .route-news-link {display:grid;grid-template-columns:135px minmax(0,1fr) 100px 24px;gap:12px;align-items:center;min-height:75px;padding:12px 5px;text-decoration:none}
-.mtb-route .route-news-link:hover {color:var(--route-link);background:#F8F3EE}
+.mtb-route .route-news-link:hover {color:var(--route-link);background:#F5F5F5}
 .mtb-route .route-news-link h3 {font-size:clamp(16px,1.72vw,23px);line-height:1.24}
-.mtb-route .route-news-link time,.mtb-route .route-news-topic {color:#65594F;font-size:13px}
+.mtb-route .route-news-link time,.mtb-route .route-news-topic {color:#515151;font-size:13px}
 .mtb-route .route-news-link > span:last-child {color:var(--route-link);justify-self:center}
 
 .mtb-route .partner-panel {grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border-radius:20px;border-color:var(--route-line)}
@@ -108,22 +108,22 @@
 .mtb-route .footer-columns {grid-template-columns:1.35fr 1fr 1fr .75fr;gap:22px clamp(15px,3vw,41px)}
 .mtb-route .footer-contacts {padding:0 13px 0 0;border:0;background:none}
 .mtb-route .footer-contacts > a {font-size:18px}
-.mtb-route .footer-group a,.mtb-route .footer-meta a {color:#e1d4c9}
+.mtb-route .footer-group a,.mtb-route .footer-meta a {color:#D6D6D6}
 .mtb-route #consultation {margin-block:var(--lift)}
-.mtb-route .route-close {background:#2B2320;color:#fff;border:0;border-radius:20px;padding:clamp(24px,5vw,66px);overflow:hidden}
-.mtb-route .route-close .route-label {margin:0 0 12px;color:#F5DCD0}
+.mtb-route .route-close {background:#242424;color:#fff;border:0;border-radius:20px;padding:clamp(24px,5vw,66px);overflow:hidden}
+.mtb-route .route-close .route-label {margin:0 0 12px;color:#E0E0E0}
 .mtb-route .route-close h2 {font-size:clamp(36px,5vw,63px);max-width:15ch}
-.mtb-route .route-close p:not(.route-label) {color:#e5d8ce;max-width:45ch}
+.mtb-route .route-close p:not(.route-label) {color:#DADADA;max-width:45ch}
 .mtb-route .route-close .cluster {gap:10px;margin-top:21px}
-.mtb-route .route-close .button.outline {color:#fff;border-color:#b6a99d;background:transparent}
-.mtb-route .route-close .button.outline:hover {background:#433731}
+.mtb-route .route-close .button.outline {color:#fff;border-color:#ABABAB;background:transparent}
+.mtb-route .route-close .button.outline:hover {background:#393939}
 .mtb-route .route-close :focus-visible {outline-color:#EDC226}
-.mtb-route .route-consult-tel {display:grid;gap:4px;padding:12px 0 12px 24px;border-left:1px solid #735e52;text-decoration:none}
+.mtb-route .route-consult-tel {display:grid;gap:4px;padding:12px 0 12px 24px;border-left:1px solid #515151;text-decoration:none}
 .mtb-route .route-consult-tel strong {white-space:nowrap;font-size:clamp(19px,2.2vw,31px)}
-.mtb-route .route-consult-tel small {color:#e5d8ce}
+.mtb-route .route-consult-tel small {color:#DADADA}
 .mtb-route .route-consult-tel:hover strong {text-decoration:underline}
 .mtb-route #apply .mt-seller-fields {margin-bottom:4px}
-.mtb-route #apply #seller-item[readonly] {background:#f4efeb;color:var(--ink)}
+.mtb-route #apply #seller-item[readonly] {background:#F0F0F0;color:var(--ink)}
 .mtb-route #apply :is(input,select) {font-size:16px}
 
 @media (max-width:1070px) {
@@ -147,7 +147,7 @@
   .mtb-route .leasing-hero {margin-top:10px}
   .mtb-route .hero-panel {min-height:0;border-radius:16px}
   .mtb-route .hero-art img {position:static;width:100%;height:auto;aspect-ratio:1.32;object-position:50% 52%;display:block}
-  .mtb-route .hero-art::after {background:linear-gradient(0deg,#241e1b 0%,transparent 26%)}
+  .mtb-route .hero-art::after {background:linear-gradient(0deg,#1F1F1F 0%,transparent 26%)}
   .mtb-route .story-hero-copy {padding:0 19px 21px;margin-top:-2px}
   .mtb-route .story-hero-copy h1 {font-size:clamp(43px,11.6vw,68px)}
   .mtb-route .story-hero-copy h1 span {display:block}
@@ -189,7 +189,7 @@
   .mtb-route .partner-heading {margin-top:25px}
   .mtb-route .route-close {gap:17px;border-radius:15px}
   .mtb-route .route-close .cluster .button {min-height:44px;width:100%;justify-content:center}
-  .mtb-route .route-consult-tel {padding-top:12px;border-top:1px solid #735e52}
+  .mtb-route .route-consult-tel {padding-top:12px;border-top:1px solid #515151}
   .mtb-route .footer-contacts {grid-column:1/-1;padding-bottom:16px;border-bottom:1px solid var(--line)}
   .mtb-route .footer-columns {gap:20px 13px}
   .mtb-route .footer-columns > :nth-child(2) {grid-row:2/span 2}

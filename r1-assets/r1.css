@@ -1,12 +1,12 @@
 /* ALAFIN. Навигация от имущества к консультации. */
 body.r1-concept {
   --ink: #1c1d1b;
-  --muted: #575852;
-  --line: #deddd4;
-  --wash: #f5f4ef;
-  --r1-tint: #f1efe7;
+  --muted: #515151;
+  --line: #DDDDDD;
+  --wash: #F4F4F4;
+  --r1-tint: #EFEFEF;
   --r1-yellow: #edc226;
-  --r1-red: #a12d20;
+  --r1-red: #C63C29;
   --gutter: clamp(16px, 4vw, 60px);
   --lift: clamp(50px, 6.4vw, 92px);
 }
@@ -15,7 +15,7 @@ body.r1-concept {
   background: var(--ink);
   color: #fff;
 }
-.r1-concept .site-header { border-color: #e7e5dd; }
+.r1-concept .site-header { border-color: #E5E5E5; }
 .r1-concept .mainbar { min-height: 72px; }
 .r1-concept .nav-group a { font-weight: 640; }
 .r1-concept .section-head { align-items: center; margin-bottom: 22px; }
@@ -45,8 +45,8 @@ body.r1-concept {
 }
 .r1-button span { flex: none; }
 .r1-solid { background: var(--ink); color: #fff; }
-.r1-solid:hover { background: #404039; color: #fff; }
-.r1-ghost { background: transparent; border-color: #29272060; color: var(--ink); }
+.r1-solid:hover { background: #3F3F3F; color: #fff; }
+.r1-ghost { background: transparent; border-color: #27272760; color: var(--ink); }
 .r1-ghost:hover { background: #fff5; border-color: var(--ink); }
 .r1-concept .r1-banner :focus-visible { outline-color: var(--ink); }
 
@@ -77,7 +77,7 @@ body.r1-concept {
   display: block;
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 12px 17px #65470844);
+  filter: drop-shadow(0 12px 17px #51515144);
 }
 .r1-category-links {
   display: grid;
@@ -122,7 +122,7 @@ body.r1-concept {
   left: 49px;
   right: -9px;
   height: 1px;
-  background: #c4b375;
+  background: #B2B2B2;
 }
 .r1-step-number {
   display: grid;
@@ -160,7 +160,7 @@ body.r1-concept {
   border-radius: 10px;
   margin: 0;
   padding: 13px 15px;
-  background: #faf9f5;
+  background: #FFFFFF;
   text-decoration: none;
   color: var(--ink);
 }
@@ -203,7 +203,7 @@ body.r1-concept #catalog .product-grid[data-pages] { --count: 2; }
   position: relative;
   display: block;
   align-self: stretch;
-  background: #f4f2ec;
+  background: #F2F2F2;
   border-radius: 8px;
 }
 .r1-concept #catalog .product-picture img {
@@ -222,7 +222,7 @@ body.r1-concept #catalog .product-grid[data-pages] { --count: 2; }
   padding: 3px 6px;
   line-height: 1.25;
   font-size: 11px;
-  color: #4a483f;
+  color: #515151;
 }
 .r1-concept #catalog .stock {
   grid-area: status;
@@ -230,8 +230,8 @@ body.r1-concept #catalog .product-grid[data-pages] { --count: 2; }
   justify-self: start;
   width: auto;
   border-radius: 4px;
-  background: #f3edda;
-  color: #574913;
+  background: #EDEDED;
+  color: #515151;
   margin: 5px 0 7px;
   padding: 3px 7px;
   font-size: 12px;
@@ -255,7 +255,7 @@ body.r1-concept #catalog .product-grid[data-pages] { --count: 2; }
   min-height: 43px;
   margin: 0;
   padding-inline: 9px;
-  background: #f7edc8;
+  background: #ECECEC;
   color: var(--ink);
 }
 .r1-concept .r1-product-actions .product-link:hover { background: var(--r1-yellow); }
@@ -326,7 +326,7 @@ body.r1-concept #catalog .product-grid[data-pages] { --count: 2; }
 }
 .r1-consult-copy, .r1-enquiry { min-width: 0; }
 .r1-consult-copy p { margin-top: 10px; max-width: 40ch; color: var(--muted); }
-.r1-consult-copy figure { margin: 17px 0 0; border-radius: 9px; overflow: hidden; background: #e9e6df; }
+.r1-consult-copy figure { margin: 17px 0 0; border-radius: 9px; overflow: hidden; background: #E6E6E6; }
 .r1-consult-copy img { width: 100%; height: auto; aspect-ratio: 2.36; object-fit: cover; }
 .r1-channels {
   display: grid;
@@ -353,7 +353,7 @@ body.r1-concept #catalog .product-grid[data-pages] { --count: 2; }
   min-height: 48px;
   width: 100%;
   min-width: 0;
-  border: 1px solid #a5a294;
+  border: 1px solid #A2A2A2;
   border-radius: 6px;
   background: white;
   padding: 7px 9px;

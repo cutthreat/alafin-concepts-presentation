@@ -1,12 +1,12 @@
 /* ALAFIN, витрина направлений */
 .alfa-portfolio {
-  --alfa-paper:#FFFDF9;
+  --alfa-paper:#FFFFFF;
   --alfa-ink:#19191B;
   --alfa-red:#C63C29;
-  --alfa-link:#9E2D20;
-  --alfa-line:#E3DAD1;
-  --alfa-warm:#F5EFE8;
-  --alfa-muted:#5B5551;
+  --alfa-link:#C63C29;
+  --alfa-line:#DBDBDB;
+  --alfa-warm:#F0F0F0;
+  --alfa-muted:#515151;
   --alfa-gap:clamp(58px,6.3vw,98px);
   --gutter:clamp(16px,3.4vw,52px);
   --lift:var(--alfa-gap);
@@ -17,7 +17,7 @@
 .alfa-portfolio main h2 {font-size:clamp(36px,4.7vw,66px)}
 .alfa-portfolio .section-head {align-items:end;gap:9px 17px;margin-bottom:22px}
 .alfa-portfolio .section-link {color:var(--alfa-link)}
-.alfa-portfolio :focus-visible {outline:3px solid #A83022;outline-offset:3px}
+.alfa-portfolio :focus-visible {outline:3px solid #C63C29;outline-offset:3px}
 .alfa-portfolio :is(section,article)[id] {scroll-margin-top:102px}
 .alfa-portfolio main :is(.section,.layout-section) {margin-block:var(--alfa-gap)}
 .alfa-portfolio [hidden] {display:none!important}
@@ -27,11 +27,11 @@
 .alfa-portfolio .utility :focus-visible {outline-color:#EDC226}
 .alfa-portfolio .utility :is(a,button) {font-size:12px}
 .alfa-portfolio .button.primary,.alfa-portfolio .mobile-dock .mobile-apply {background:var(--alfa-red);color:white}
-.alfa-portfolio .button.primary:hover {background:#A83222}
+.alfa-portfolio .button.primary:hover {background:#C63C29}
 
-.alfa-tone-auto {--tone:#AB3326;--tone-strong:#8F2B20;--tone-soft:#F7E5DE}
-.alfa-tone-construction {--tone:#A56918;--tone-strong:#794C10;--tone-soft:#F3E7D2}
-.alfa-tone-equipment {--tone:#454A4E;--tone-strong:#31363A;--tone-soft:#E9E9E6}
+.alfa-tone-auto {--tone:#C63C29;--tone-strong:#C63C29;--tone-soft:#E8E8E8}
+.alfa-tone-construction {--tone:#707070;--tone-strong:#515151;--tone-soft:#E8E8E8}
+.alfa-tone-equipment {--tone:#515151;--tone-strong:#353535;--tone-soft:#E9E9E9}
 .alfa-portfolio .alfa-hero {margin-top:26px}
 .alfa-portfolio .alfa-hero h1 {font-size:clamp(42px,5.75vw,83px);margin:0 0 20px}
 .alfa-posters {display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:7px}
@@ -41,9 +41,9 @@
   overflow:hidden;border-radius:13px;text-decoration:none;color:#fff;background:var(--plate);
   transition:box-shadow .2s ease;
 }
-.alfa-poster.alfa-tone-auto {--plate:#8D2A20;--fade:#8D2A20}
-.alfa-poster.alfa-tone-construction {color:#241C15;--plate:#EDE0CE;--fade:#EDE0CE}
-.alfa-poster.alfa-tone-equipment {--plate:#24272B;--fade:#24272B}
+.alfa-poster.alfa-tone-auto {--plate:#C63C29;--fade:#C63C29}
+.alfa-poster.alfa-tone-construction {color:#1D1D1D;--plate:#E1E1E1;--fade:#E1E1E1}
+.alfa-poster.alfa-tone-equipment {--plate:#272727;--fade:#272727}
 .alfa-poster:hover {box-shadow:0 0 0 3px var(--tone)}
 .alfa-poster :focus-visible {outline-color:currentColor}
 .alfa-poster-media {position:absolute;inset:auto 0 0;height:73%;overflow:hidden;z-index:-1}
@@ -61,10 +61,10 @@
 .alfa-poster h2 span {display:block}
 .alfa-poster-copy p {margin:13px 0 15px;font-size:clamp(13px,1.18vw,17px);line-height:1.34;max-width:27ch}
 .alfa-poster-action {
-  display:inline-flex;gap:8px;align-items:center;background:#FFFDF9;color:#222;
+  display:inline-flex;gap:8px;align-items:center;background:#FFFFFF;color:#222;
   border-radius:6px;min-height:42px;padding:8px 12px;font-size:13px;font-weight:750;line-height:1.18;
 }
-.alfa-tone-construction .alfa-poster-action {background:#29221A;color:white}
+.alfa-tone-construction .alfa-poster-action {background:#232323;color:white}
 .alfa-poster-action span {font-size:16px}
 
 .alfa-portfolio .process-grid {
@@ -91,9 +91,9 @@
 .alfa-portfolio .company-copy > p:not(.company-name) {max-width:53ch}
 .alfa-portfolio .company-report {
   position:relative;display:flex;align-items:end;justify-content:space-between;isolation:isolate;overflow:hidden;
-  min-height:204px;padding:23px;border-radius:14px;background:#2A2626;color:white;
+  min-height:204px;padding:23px;border-radius:14px;background:#272727;color:white;
 }
-.alfa-portfolio .company-report:hover {background:#403333}
+.alfa-portfolio .company-report:hover {background:#363636}
 .alfa-portfolio .company-report:focus-visible {outline-color:#EDC226}
 .alfa-portfolio .company-report .statement-mark {
   position:absolute;z-index:-1;right:2%;top:2%;width:51%;height:100%;opacity:.86;transform:rotate(-8deg);
@@ -101,9 +101,9 @@
 .alfa-portfolio .company-report .statement-sheet {translate:0 -17px}
 .alfa-portfolio .company-report .report-caption {
   padding-right:10px;max-width:22ch;background:none;
-  text-shadow:0 1px 5px #1b1515;
+  text-shadow:0 1px 5px #161616;
 }
-.alfa-portfolio .company-report .report-caption span {color:#F0E3DA}
+.alfa-portfolio .company-report .report-caption span {color:#E5E5E5}
 .alfa-portfolio .company-report .report-arrow {flex:none;background:#fff;color:var(--alfa-link)}
 
 .alfa-portfolio #catalog {margin:0;padding-block:var(--alfa-gap);background:var(--alfa-warm)}
@@ -112,7 +112,7 @@
 }
 .alfa-collection-nav a {
   display:inline-flex;align-items:center;gap:7px;min-height:43px;padding:8px 14px;
-  border:1px solid #DCD2C7;border-radius:6px;background:#FFFDF9;text-decoration:none;
+  border:1px solid #D3D3D3;border-radius:6px;background:#FFFFFF;text-decoration:none;
   font-size:14px;font-weight:700;line-height:1.18;
 }
 .alfa-dot {width:8px;height:8px;background:var(--tone);border-radius:50%;flex:none}
@@ -130,7 +130,7 @@
 .alfa-offer-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
 .alfa-offer {
   min-width:0;display:flex;flex-direction:column;overflow:hidden;background:white;
-  border:1px solid #E1D8CE;border-radius:13px;
+  border:1px solid #D9D9D9;border-radius:13px;
 }
 .alfa-offer-image {
   position:relative;display:block;overflow:hidden;margin:0;background:var(--tone-soft);
@@ -138,7 +138,7 @@
 .alfa-offer-image img {display:block;width:100%;height:auto;aspect-ratio:1.67;object-fit:cover;object-position:center}
 .alfa-offer-image-example img {object-position:center 61%}
 .alfa-offer-image figcaption {
-  position:absolute;inset:auto auto 9px 10px;padding:3px 6px;border-radius:3px;background:#fffaf4;color:#514139;font-size:11px;
+  position:absolute;inset:auto auto 9px 10px;padding:3px 6px;border-radius:3px;background:#FFFFFF;color:#444444;font-size:11px;
 }
 .alfa-offer-copy {padding:15px;flex:1;display:flex;flex-direction:column}
 .alfa-offer-type {color:var(--tone-strong);font-size:12px;font-weight:650}
@@ -148,7 +148,7 @@
 .alfa-offer dl {margin:auto 0 12px}
 .alfa-offer dl div {
   display:flex;justify-content:space-between;gap:5px 10px;padding:7px 0;
-  border-bottom:1px solid #E9E0D9;font-size:13px;
+  border-bottom:1px solid #E1E1E1;font-size:13px;
 }
 .alfa-offer dt {color:var(--alfa-muted)}
 .alfa-offer dd {text-align:right;font-weight:750}
@@ -167,8 +167,8 @@
 .alfa-estate a {display:inline-flex;align-items:center;gap:5px;min-height:44px;color:var(--alfa-link);font-size:14px;font-weight:700}
 
 .alfa-portfolio #news .news-grid {display:grid;grid-template-columns:1.22fr 1fr;gap:8px}
-.alfa-story {min-width:0;background:var(--alfa-warm);border-radius:12px;min-height:146px;border:1px solid #E8DDD0}
-.alfa-story:first-child {grid-row:span 2;color:white;background:#A63327;border-color:#A63327}
+.alfa-story {min-width:0;background:var(--alfa-warm);border-radius:12px;min-height:146px;border:1px solid #DEDEDE}
+.alfa-story:first-child {grid-row:span 2;color:white;background:#C63C29;border-color:#C63C29}
 .alfa-story a {
   display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;
   padding:clamp(15px,2vw,30px);height:100%;gap:10px;color:inherit;text-decoration:none;
@@ -181,14 +181,14 @@
 .alfa-story-meta time {opacity:.9}
 .alfa-story-link {display:inline-flex;gap:5px;align-items:center;font-size:13px;font-weight:750}
 
-.alfa-portfolio #suppliers {margin:0;padding-block:var(--alfa-gap);background:#EEEAE5}
+.alfa-portfolio #suppliers {margin:0;padding-block:var(--alfa-gap);background:#EAEAEA}
 .alfa-portfolio .partner-panel {
-  display:grid;grid-template-columns:1fr 1.12fr;min-height:266px;border:0;background:#2A2626;color:white;
+  display:grid;grid-template-columns:1fr 1.12fr;min-height:266px;border:0;background:#272727;color:white;
   border-radius:14px;overflow:hidden;
 }
 .alfa-portfolio .partner-copy {grid-column:1;grid-row:1;align-self:center;padding:clamp(19px,4vw,58px)}
-.alfa-portfolio .partner-copy p {color:#F4EAE2;margin:12px 0 19px}
-.alfa-portfolio .partner-copy .button {background:#fff;color:#231E1D;border-color:#fff}
+.alfa-portfolio .partner-copy p {color:#ECECEC;margin:12px 0 19px}
+.alfa-portfolio .partner-copy .button {background:#fff;color:#1F1F1F;border-color:#fff}
 .alfa-portfolio .partner-copy :focus-visible {outline-color:#EDC226}
 .alfa-portfolio .partner-visual {grid-column:2;grid-row:1;overflow:hidden}
 .alfa-portfolio .partner-image {display:block;width:100%;height:100%;min-height:266px;object-fit:cover;object-position:center 53%}
@@ -198,33 +198,33 @@
 
 .alfa-final {display:grid;grid-template-columns:1.47fr 1fr;gap:8px}
 .alfa-final > div {border-radius:14px;padding:clamp(20px,4vw,52px)}
-.alfa-final-copy {background:#A63327;color:#fff;min-width:0}
+.alfa-final-copy {background:#C63C29;color:#fff;min-width:0}
 .alfa-final-copy h2 {max-width:17ch}
 .alfa-final-copy > p {margin:11px 0 13px;max-width:43ch}
 .alfa-final-copy .alfa-selected-context {
-  display:inline-block;margin:0 0 11px;padding:5px 8px;border:1px solid #FFD2C7;border-radius:4px;
+  display:inline-block;margin:0 0 11px;padding:5px 8px;border:1px solid #F9EBE9;border-radius:4px;
   color:white;font-size:13px;
 }
 .alfa-final-copy .button {
-  background:#FFFDF9;color:#231E1D;border-color:transparent;min-height:47px;font-size:14px;
+  background:#FFFFFF;color:#1F1F1F;border-color:transparent;min-height:47px;font-size:14px;
 }
-.alfa-final-copy .button:hover {background:#F6EAD9}
+.alfa-final-copy .button:hover {background:#EBEBEB}
 .alfa-final-copy :focus-visible {outline-color:#EDC226}
-.alfa-final-help {background:#F0E6DA;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0}
+.alfa-final-help {background:#E7E7E7;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0}
 .alfa-final-help h3 {font-size:clamp(20px,2.8vw,40px);line-height:1.05;letter-spacing:-.04em;margin-bottom:12px}
 .alfa-final-tel {display:inline-flex;min-height:44px;align-items:center;font-size:clamp(20px,2.5vw,37px);font-weight:760;white-space:nowrap;text-decoration:none}
 .alfa-final-tel:hover {text-decoration:underline}
 .alfa-final-help button {padding:0;background:none;border:0;cursor:pointer}
 
-.alfa-portfolio .site-footer {border-top:1px solid var(--alfa-line);background:#F5EFE7;color:var(--alfa-ink)}
+.alfa-portfolio .site-footer {border-top:1px solid var(--alfa-line);background:#F0F0F0;color:var(--alfa-ink)}
 .alfa-portfolio .footer-columns {grid-template-columns:1.25fr 1fr 1fr 1fr;gap:22px}
 .alfa-portfolio .footer-contacts {background:transparent;border:0;padding:0}
 .alfa-portfolio .footer-contacts>a {min-height:31px;font-size:17px}
-.alfa-portfolio .footer-group a {color:#4F4540}
+.alfa-portfolio .footer-group a {color:#515151}
 .alfa-portfolio .footer-group a:hover {color:var(--alfa-link)}
 .alfa-portfolio .footer-end {border-color:var(--alfa-line)}
 .alfa-portfolio .footer-meta {line-height:1.3}
-.alfa-portfolio #apply .alfa-form-context {display:inline-block;padding:5px 8px;border-radius:4px;background:#F7E5DE;color:#862D21;font-weight:700;font-size:13px}
+.alfa-portfolio #apply .alfa-form-context {display:inline-block;padding:5px 8px;border-radius:4px;background:#E8E8E8;color:#C63C29;font-weight:700;font-size:13px}
 .alfa-portfolio #apply input {font-size:16px}
 .alfa-arrow {font-style:normal;font-size:1em;margin-left:.1em}
 

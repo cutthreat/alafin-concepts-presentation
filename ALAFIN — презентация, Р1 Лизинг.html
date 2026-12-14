@@ -9,13 +9,13 @@
   --red: #c63c29;
   --yellow: #edc226;
   --silver: #9c9c9c;
-  --ink: #241e1c;
-  --muted: #625752;
-  --wine: #3d1915;
-  --deep: #692318;
+  --ink: #1F1F1F;
+  --muted: #515151;
+  --wine: #202020;
+  --deep: #313131;
   --white: #fff;
-  --wash: #f5f3f0;
-  --line: #e4ddd7;
+  --wash: #F3F3F3;
+  --line: #DEDEDE;
   --gutter: clamp(16px,4.2vw,64px);
   --lift: clamp(52px,7.2vw,100px);
 }
@@ -36,7 +36,7 @@ a { color:inherit; text-underline-offset:.21em; }
 button,input,select,textarea { font:inherit; color:inherit; }
 button { cursor:pointer; }
 button:disabled { cursor:default; opacity:.45; }
-:is(a,button,input,select,textarea,summary):focus-visible { outline:2px solid #9c2519; outline-offset:3px; }
+:is(a,button,input,select,textarea,summary):focus-visible { outline:2px solid #C63C29; outline-offset:3px; }
 .glyph { width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; flex:none; }
 .shell { width:min(1280px,calc(100% - 2 * var(--gutter))); margin-inline:auto; }
 .skip { position:absolute; z-index:100; inset:5px auto auto 5px; padding:12px; background:white; transform:translateY(-180%); }
@@ -46,21 +46,21 @@ button:disabled { cursor:default; opacity:.45; }
 .section-head { display:flex; align-items:end; justify-content:space-between; gap:12px 24px; margin-bottom:26px; }
 .section-link {
   display:inline-flex; align-items:center; gap:7px; min-height:44px; width:fit-content;
-  border:0; padding:0; background:none; color:#952d20; font-size:14px; font-weight:680; text-decoration:none;
+  border:0; padding:0; background:none; color:#C63C29; font-size:14px; font-weight:680; text-decoration:none;
 }
 .section-link:hover { text-decoration:underline; }
 .section-link .glyph { width:16px; height:16px; }
 .cluster,.hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:9px 14px; }
 .button,.icon-button {
   display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:46px;
-  border:1px solid transparent; border-radius:9px; padding:8px 15px; background:#eee9e4; color:var(--ink);
+  border:1px solid transparent; border-radius:9px; padding:8px 15px; background:#EAEAEA; color:var(--ink);
   font-size:14px; font-weight:700; text-decoration:none; text-align:center;
 }
 .button:hover,.icon-button:hover { filter:brightness(.96); }
 .button .glyph { width:17px; height:17px; }
 .primary,.header-apply { background:var(--red); color:#fff; }
-.gold { background:var(--yellow); color:#261b08; }
-.outline { background:transparent; border-color:#c8bbb2; }
+.gold { background:var(--yellow); color:#1C1C1C; }
+.outline { background:transparent; border-color:#BDBDBD; }
 .inverse { background:transparent; border-color:#ffffff6b; color:white; }
 .icon-button { min-width:44px; padding:6px; }
 .icon-only { font-size:0; background:none; }
@@ -71,7 +71,7 @@ button:disabled { cursor:default; opacity:.45; }
 .utility { min-height:37px; justify-content:space-between; gap:10px; border-bottom:1px solid var(--line); color:var(--muted); font-size:12px; }
 .utility nav,.utility-contact { flex-wrap:wrap; gap:5px 17px; }
 .utility :is(a,button) { display:inline-flex; align-items:center; gap:5px; text-decoration:none; border:0; padding:0; background:none; min-height:34px; }
-.utility :is(a,button):hover { color:#983223; }
+.utility :is(a,button):hover { color:#C63C29; }
 .utility .glyph { width:14px; height:14px; }
 .mainbar { min-height:76px; gap:clamp(13px,2.6vw,40px); }
 .brand { color:var(--ink); display:inline-flex; align-items:center; gap:9px; text-decoration:none; flex:none; }
@@ -82,9 +82,9 @@ button:disabled { cursor:default; opacity:.45; }
 .primary-nav { flex:1; justify-content:center; gap:clamp(4px,1.6vw,24px); }
 .nav-group { gap:0; font-size:14px; white-space:nowrap; font-weight:680; }
 .nav-group a { text-decoration:none; }
-.nav-group a:hover { color:#923021; }
+.nav-group a:hover { color:#C63C29; }
 .nav-group button { min-width:32px; background:transparent; }
-.nav-group button[aria-expanded=true] { background:var(--wash); color:#923021; }
+.nav-group button[aria-expanded=true] { background:var(--wash); color:#C63C29; }
 .nav-group button .glyph { width:16px; height:16px; }
 .header-actions { gap:4px; margin-left:auto; flex:none; }
 .header-apply { margin-left:6px; }
@@ -95,12 +95,12 @@ button:disabled { cursor:default; opacity:.45; }
 .mobile-br { display:none; }
 .hero-card {
   position:relative; isolation:isolate; overflow:hidden; border-radius:23px; color:white;
-  background:radial-gradient(ellipse at 76% 48%,#641f17,transparent 68%),
-             linear-gradient(112deg,#321411,#501c16 66%,#461814);
+  background:radial-gradient(ellipse at 76% 48%,#2D2D2D,transparent 68%),
+             linear-gradient(112deg,#1A1A1A,#272727 66%,#212121);
 }
 .hero-card::before {
   content:""; position:absolute; z-index:-1; inset:0 0 0 28%; pointer-events:none;
-  background:radial-gradient(ellipse at 62% 50%,#32110d52 0%,transparent 59%),
+  background:radial-gradient(ellipse at 62% 50%,#18181852 0%,transparent 59%),
              url("ALAFIN — А-Лизинг, иллюстрации/offer.png") right center / cover;
   mask-image:linear-gradient(to right,transparent 0% 8%,#0002 20%,#0007 35%,#000d 49%,#000 64%);
 }
@@ -112,26 +112,26 @@ button:disabled { cursor:default; opacity:.45; }
   grid-area:1/1; align-self:end; padding-top:28px; font-size:clamp(32px,3.4vw,52px); max-width:17ch; text-wrap:balance;
 }
 .hero-details { grid-area:2/1; align-self:start; padding-bottom:28px; }
-.hero-details p { max-width:37ch; margin:12px 0 22px; color:#fff1ed; }
+.hero-details p { max-width:37ch; margin:12px 0 22px; color:#F5F5F5; }
 .hero-offer {
   grid-area:1/2/3/3; min-width:0; display:grid; align-content:center; justify-items:center;
   padding:18px clamp(12px,3vw,46px);
 }
 .hero-offer-type {
-  color:#fff1df; text-shadow:0 2px 4px #271411; font-size:clamp(22px,2.5vw,38px);
+  color:#F3F3F3; text-shadow:0 2px 4px #181818; font-size:clamp(22px,2.5vw,38px);
   font-weight:720; letter-spacing:.04em; line-height:1.1; text-transform:uppercase;
 }
 .hero-offer-value { display:flex; align-items:baseline; gap:clamp(4px,1vw,16px); justify-content:center; white-space:nowrap; line-height:.88; }
-.offer-from { color:#fff1df; font-size:clamp(21px,3vw,43px); font-weight:720; text-shadow:0 2px 4px #271411; }
+.offer-from { color:#F3F3F3; font-size:clamp(21px,3vw,43px); font-weight:720; text-shadow:0 2px 4px #181818; }
 .hero-offer-value strong {
-  color:#e1dedb; font-family:"Arial Black","Segoe UI",sans-serif; font-size:clamp(106px,16.5vw,254px);
+  color:#DEDEDE; font-family:"Arial Black","Segoe UI",sans-serif; font-size:clamp(106px,16.5vw,254px);
   font-weight:900; letter-spacing:-.078em; line-height:1;
-  filter:drop-shadow(1px 3px 0 #685b57) drop-shadow(2px 4px 0 #483f3d) drop-shadow(3px 8px 12px #1b0a08a6);
+  filter:drop-shadow(1px 3px 0 #515151) drop-shadow(2px 4px 0 #414141) drop-shadow(3px 8px 12px #0D0D0Da6);
 }
 .hero-offer-value strong span { margin-left:.08em; font-size:.58em; letter-spacing:-.06em; }
 @supports (background-clip:text) {
   .hero-offer-value strong {
-    background:linear-gradient(162deg,#f7f6f3 16%,#ece8e4 38%,#c3bbb6 56%,#fcf7ee 77%,#a8a19d 93%,#817b77);
+    background:linear-gradient(162deg,#F5F5F5 16%,#E9E9E9 38%,#BCBCBC 56%,#F5F5F5 77%,#A2A2A2 93%,#7C7C7C);
     background-clip:text; color:transparent;
   }
 }
@@ -144,10 +144,10 @@ button:disabled { cursor:default; opacity:.45; }
   background:#fff; border:1px solid var(--line); border-radius:11px; padding:8px 12px; text-decoration:none; font-size:14px; font-weight:670;
 }
 .category-nav a:hover { border-color:var(--red); }
-.category-nav .category-icon { display:grid; place-items:center; width:31px; height:31px; background:#f5eae5; color:#933124; border-radius:7px; }
-.category-nav a > .glyph { color:#933124; width:16px; height:16px; }
+.category-nav .category-icon { display:grid; place-items:center; width:31px; height:31px; background:#ECECEC; color:#C63C29; border-radius:7px; }
+.category-nav a > .glyph { color:#C63C29; width:16px; height:16px; }
 
-.art { display:block; background-repeat:no-repeat; background-color:#f4f3f1; }
+.art { display:block; background-repeat:no-repeat; background-color:#F3F3F3; }
 .story-art {
   aspect-ratio:1.5; background-image:url("ALAFIN — А-Лизинг, иллюстрации/story.png");
   background-size:300% 200%; background-position:calc(var(--cell-x) * 50%) calc(var(--cell-y) * 100%);
@@ -159,11 +159,11 @@ button:disabled { cursor:default; opacity:.45; }
 .steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; }
 .step { min-width:0; border:1px solid var(--line); border-radius:15px; padding:16px 18px 19px; }
 .step-top { display:flex; align-items:start; justify-content:space-between; gap:10px; margin-bottom:8px; }
-.step-index { font-size:14px; font-weight:700; font-variant-numeric:tabular-nums; color:#8a2d21; padding:7px 10px; border-radius:7px; background:#f5eae5; }
+.step-index { font-size:14px; font-weight:700; font-variant-numeric:tabular-nums; color:#C63C29; padding:7px 10px; border-radius:7px; background:#ECECEC; }
 .step .art { width:108px; border-radius:7px; }
 .step h3 { font-size:20px; margin-bottom:7px; line-height:1.1; }
 .step p { color:var(--muted); font-size:14px; }
-.step a { color:#8a2d21; }
+.step a { color:#C63C29; }
 .about { display:grid; grid-template-columns:1fr 1fr; background:var(--wash); border-radius:22px; overflow:hidden; }
 .about-copy { min-width:0; padding:clamp(25px,4vw,56px); }
 .about-copy p { color:var(--muted); margin-top:12px; max-width:55ch; }
@@ -183,7 +183,7 @@ button:disabled { cursor:default; opacity:.45; }
 
 .catalog-toolbar { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px; }
 .audience { display:flex; flex-wrap:wrap; gap:7px; }
-.audience button { min-height:44px; border:1px solid #c8bbb2; padding:5px 13px; border-radius:999px; color:#392c27; background:#fff; font-size:14px; }
+.audience button { min-height:44px; border:1px solid #BDBDBD; padding:5px 13px; border-radius:999px; color:#2E2E2E; background:#fff; font-size:14px; }
 .audience button[aria-selected=true] { border-color:var(--wine); color:white; background:var(--wine); }
 .rail-controls { display:flex; gap:6px; }
 .rail-controls .icon-button { background:#fff; border-color:var(--line); }
@@ -192,43 +192,43 @@ button:disabled { cursor:default; opacity:.45; }
 .product-grid > li { min-width:0; }
 .product { display:flex; flex-direction:column; min-height:100%; border:1px solid var(--line); border-radius:15px; overflow:hidden; background:#fff; padding:9px; }
 .product-title { display:block; min-height:3.2em; font-size:clamp(16px,1.5vw,22px); padding:7px 9px 5px; font-weight:710; line-height:1.1; text-decoration:none; }
-.product-title:hover { color:#912d21; }
+.product-title:hover { color:#C63C29; }
 .product-picture { display:block; overflow:hidden; border-radius:8px; }
 .product .art { width:100%; }
 .product-details { flex:1; display:flex; flex-direction:column; padding:10px 9px 6px; }
-.stock { width:fit-content; color:#842d21; background:#f7eeeb; border-radius:5px; padding:3px 7px; font-size:12px; font-weight:650; }
+.stock { width:fit-content; color:#C63C29; background:#F5F5F5; border-radius:5px; padding:3px 7px; font-size:12px; font-weight:650; }
 .product dl { margin:6px 0 10px; }
 .product dl > div { display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:8px; border-bottom:1px solid var(--line); padding-block:6px; font-size:12px; }
 .product dt { color:var(--muted); }
 .product dd { text-align:right; font-weight:650; }
-.product-link { display:flex; align-items:center; justify-content:space-between; gap:6px; min-height:44px; margin-top:auto; padding:7px 9px; border-radius:7px; color:#8e2e23; background:#f7efeb; font-size:13px; font-weight:700; text-decoration:none; }
-.product-link:hover { background:#eedbd2; }
+.product-link { display:flex; align-items:center; justify-content:space-between; gap:6px; min-height:44px; margin-top:auto; padding:7px 9px; border-radius:7px; color:#C63C29; background:#F5F5F5; font-size:13px; font-weight:700; text-decoration:none; }
+.product-link:hover { background:#DEDEDE; }
 .product-link .glyph { width:16px; height:16px; }
 .visual-note { color:var(--muted); font-size:12px; margin-top:12px; }
 
 .news-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:9px; }
 .news-card { background:var(--wash); border:1px solid var(--line); border-radius:14px; min-width:0; overflow:hidden; }
 .news-card:first-child { grid-row:span 3; }
-.news-illustration { display:grid; place-items:center; background:#f4f3f1; border-bottom:1px solid var(--line); }
+.news-illustration { display:grid; place-items:center; background:#F3F3F3; border-bottom:1px solid var(--line); }
 .news-illustration .art { width:min(100%,365px); }
 .news-copy { padding:16px 19px; }
 .news-copy time { color:var(--muted); font-size:12px; }
 .news-copy h3 { margin-top:5px; font-size:19px; line-height:1.18; }
 .news-card:first-child h3 { font-size:clamp(22px,2.4vw,34px); }
 .news-copy h3 a { display:flex; align-items:start; justify-content:space-between; gap:12px; text-decoration:none; }
-.news-copy h3 a:hover { color:#8f2d20; }
+.news-copy h3 a:hover { color:#C63C29; }
 .news-copy p { color:var(--muted); margin-top:10px; }
 .more-news { margin:16px auto 0; display:flex; }
 .suppliers { padding-block:clamp(34px,5vw,68px); }
 .supplier-grid { display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 50px) / 6); gap:10px; overflow:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; }
 .supplier-grid li { scroll-snap-align:start; min-width:0; border:1px solid var(--line); border-radius:11px; background:#fff; }
 .supplier-grid a { min-height:81px; display:flex; align-items:center; justify-content:space-between; gap:3px; padding:10px; font-size:15px; font-weight:700; text-decoration:none; overflow-wrap:anywhere; }
-.supplier-grid a:hover { color:#8f2d20; }
-.supplier-grid .glyph { width:14px; height:14px; color:#8f2d20; }
+.supplier-grid a:hover { color:#C63C29; }
+.supplier-grid .glyph { width:14px; height:14px; color:#C63C29; }
 .supplier-controls { justify-content:end; margin-top:8px; }
-.consultation { display:grid; grid-template-columns:1.2fr .8fr; align-items:center; min-height:275px; border-radius:19px; overflow:hidden; color:white; background:linear-gradient(122deg,#3d1915,#75281c); }
+.consultation { display:grid; grid-template-columns:1.2fr .8fr; align-items:center; min-height:275px; border-radius:19px; overflow:hidden; color:white; background:linear-gradient(122deg,#202020,#383838); }
 .consultation > div { padding:clamp(24px,4vw,54px); }
-.consultation p { color:#fff0ea; max-width:38ch; margin:13px 0 23px; }
+.consultation p { color:#F5F5F5; max-width:38ch; margin:13px 0 23px; }
 .consultation .art { width:min(85%,355px); justify-self:center; border-radius:12px; }
 
 .site-footer { border-top:1px solid var(--line); background:var(--wash); }
@@ -246,8 +246,8 @@ button:disabled { cursor:default; opacity:.45; }
 .footer-meta button { border:0; background:none; padding:0; text-decoration:underline; text-underline-offset:.21em; }
 
 dialog { color:var(--ink); border:1px solid var(--line); background:white; padding:0; border-radius:17px; }
-dialog::backdrop { background:#21171399; }
-.nav-dialog { position:fixed; inset:var(--nav-top,90px) 0 auto; width:min(1020px,calc(100% - 2 * var(--gutter))); max-height:calc(100dvh - var(--nav-top,90px) - 12px); margin:0 auto; box-shadow:0 16px 50px #24141025; }
+dialog::backdrop { background:#19191999; }
+.nav-dialog { position:fixed; inset:var(--nav-top,90px) 0 auto; width:min(1020px,calc(100% - 2 * var(--gutter))); max-height:calc(100dvh - var(--nav-top,90px) - 12px); margin:0 auto; box-shadow:0 16px 50px #17171725; }
 .nav-panel-shell { padding:20px 25px 28px; }
 .nav-panel-top { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px; }
 .nav-panel-top .brand { display:none; }
@@ -258,18 +258,18 @@ dialog::backdrop { background:#21171399; }
 .nav-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
 .nav-row { display:flex; min-width:0; align-items:center; justify-content:space-between; gap:4px; border:1px solid var(--line); border-radius:9px; padding:2px 6px 2px 12px; }
 .nav-row a { flex:1; padding-block:11px; text-decoration:none; font-size:14px; font-weight:650; }
-.nav-row a:hover { color:#8d2c20; }
+.nav-row a:hover { color:#C63C29; }
 .nav-row .icon-button { background:var(--wash); }
 .nav-back { margin-bottom:12px; }
 .form-dialog { width:min(470px,calc(100% - 28px)); max-height:calc(100dvh - 32px); padding:23px; }
 .form-dialog h2 { font-size:31px; margin-bottom:12px; }
 .form-dialog p { margin-bottom:10px; }
 .form-dialog :is(label, .lease-fields) { display:grid; gap:6px; margin-block:8px; }
-.form-dialog :is(input,select,textarea) { display:block; min-height:44px; border:1px solid #aa9d94; border-radius:7px; width:100%; padding:7px 10px; }
+.form-dialog :is(input,select,textarea) { display:block; min-height:44px; border:1px solid #9F9F9F; border-radius:7px; width:100%; padding:7px 10px; }
 .form-dialog :is([data-close],.dialog-close) { display:grid; place-items:center; width:44px; height:44px; margin:0 0 8px auto; border-radius:7px; border:1px solid var(--line); background:var(--wash); }
 .form-dialog .n-row { display:block; margin-block:8px; }
 .form-dialog svg:not(.glyph) { width:18px; height:18px; }
-.lease-error { color:#8f2d20; }
+.lease-error { color:#C63C29; }
 .lease-result { border-left:3px solid var(--yellow); margin-top:14px; padding-left:10px; }
 
 @media(max-width:1100px) {
@@ -371,14 +371,14 @@ body[class^="design-"] .story-art {
   background-position:calc(var(--cell-x) * 33.333333%) calc(var(--cell-y) * 100%); aspect-ratio:3/4;
 }
 body[class^="design-"] .catalog-art { background-image:var(--direction-catalog); }
-.direction-company-art { display:grid; place-items:center; background:#f4f2ef; min-width:0; }
+.direction-company-art { display:grid; place-items:center; background:#F2F2F2; min-width:0; }
 .direction-company-art .art { width:min(100%,285px); }
 body[class^="design-"] .about-copy p { max-width:58ch; }
 body[class^="design-"] .news-illustration .art { width:min(100%,183px); }
 body[class^="design-"] .consultation .art { width:min(77%,195px); }
 
 /* Альфа Банк. Campaign mosaic, editorial bands and horizontally framed products. */
-.design-alfa { --ink:#201d1c; --wash:#f4f1ef; --line:#e8dfd9; --lift:clamp(45px,5.3vw,84px); }
+.design-alfa { --ink:#1E1E1E; --wash:#F1F1F1; --line:#E0E0E0; --lift:clamp(45px,5.3vw,84px); }
 .design-alfa .site-header { top:0; }
 .design-alfa .utility { display:none; }
 .design-alfa .mainbar { min-height:68px; }
@@ -389,12 +389,12 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
 .alpha-tile {
   position:relative; isolation:isolate; display:grid; align-content:start; grid-template-rows:minmax(122px,auto) 1fr auto;
   gap:7px; min-width:0; min-height:390px; overflow:hidden; padding:clamp(17px,2vw,30px);
-  color:white; background:#551e1a; border-radius:9px;
+  color:white; background:#292929; border-radius:9px;
 }
-.alpha-tile:nth-child(1) { background:linear-gradient(154deg,#973125 0%,#421718 86%); }
-.alpha-tile:nth-child(2) { background:#b53625; }
-.alpha-tile:nth-child(3) { background:#272322; }
-.alpha-tile:nth-child(4) { background:#eaca50; color:#261c13; }
+.alpha-tile:nth-child(1) { background:linear-gradient(154deg,#C63C29 0%,#202020 86%); }
+.alpha-tile:nth-child(2) { background:#C63C29; }
+.alpha-tile:nth-child(3) { background:#242424; }
+.alpha-tile:nth-child(4) { background:#C8C8C8; color:#1D1D1D; }
 .alpha-label { font-size:13px; font-weight:700; margin-bottom:6px; color:inherit; }
 .alpha-tile h2 { max-width:14ch; font-size:clamp(25px,3.05vw,47px); line-height:.99; text-wrap:balance; }
 .alpha-tile div:first-child > p:not(.alpha-label) { font-size:13px; margin-top:7px; }
@@ -410,20 +410,20 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
   border-top:1px solid #ffffff76; color:inherit; text-decoration:none; font-size:13px; font-weight:700;
 }
 .alpha-link:hover { text-decoration:underline; }
-.alpha-tile:nth-child(4) .alpha-link { border-color:#2e221a54; }
+.alpha-tile:nth-child(4) .alpha-link { border-color:#24242454; }
 .alpha-tile :focus-visible { outline-color:#fff; }
 .design-alfa #steps .steps { gap:0; border-top:3px solid var(--red); border-bottom:1px solid var(--line); }
 .design-alfa #steps .step { border:0; border-right:1px solid var(--line); border-radius:0; }
 .design-alfa #steps .step:last-child { border-right:0; }
-.design-alfa .step-index { background:#fff; border:1px solid #d9c3b7; color:#ad3122; border-radius:5px; }
+.design-alfa .step-index { background:#fff; border:1px solid #C7C7C7; color:#C63C29; border-radius:5px; }
 .design-alfa .step .art { width:80px; }
-.design-alfa .about { grid-template-columns:.86fr 1.14fr; background:#231f1e; color:white; border-radius:12px; }
+.design-alfa .about { grid-template-columns:.86fr 1.14fr; background:#202020; color:white; border-radius:12px; }
 .design-alfa .about-copy { grid-area:1/2; }
 .design-alfa .direction-company-art { grid-area:1/1; min-height:280px; }
-.design-alfa .about-copy p { color:#f8eae3; }
-.design-alfa .about .outline { color:white; border-color:#f8eae3a0; }
+.design-alfa .about-copy p { color:#F5F5F5; }
+.design-alfa .about .outline { color:white; border-color:#F5F5F5a0; }
 .design-alfa .report {
-  background:#f7e8e2; border-color:#f7e8e2; border-radius:8px;
+  background:#EBEBEB; border-color:#EBEBEB; border-radius:8px;
   grid-template-columns:auto 1fr auto; padding-inline:15px;
 }
 .design-alfa .report-arrow { color:white; background:var(--red); }
@@ -433,12 +433,12 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
   display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
   grid-template-rows:auto 1fr; background:var(--wash); border:0; border-radius:11px; padding:13px;
 }
-.design-alfa .product-title { grid-area:1/1; padding:4px 7px 0; color:#9c2e21; font-size:clamp(18px,2vw,28px); min-height:0; }
+.design-alfa .product-title { grid-area:1/1; padding:4px 7px 0; color:#C63C29; font-size:clamp(18px,2vw,28px); min-height:0; }
 .design-alfa .product-picture { grid-area:1/2/3/3; align-self:center; }
 .design-alfa .product-details { grid-area:2/1; }
-.design-alfa .product-link { border:1px solid #c83b2b60; background:#fff; }
+.design-alfa .product-link { border:1px solid #51515160; background:#fff; }
 .design-alfa .audience button[aria-selected=true] { background:var(--red); border-color:var(--red); }
-.design-alfa #news { background:#2b2321; color:white; border-radius:14px; padding:clamp(18px,4vw,49px); }
+.design-alfa #news { background:#252525; color:white; border-radius:14px; padding:clamp(18px,4vw,49px); }
 .design-alfa #news .section-link { color:#fff; }
 .design-alfa .news-grid { grid-template-columns:1.38fr .62fr; }
 .design-alfa .news-card { background:#fff; color:var(--ink); }
@@ -449,32 +449,32 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
 .design-alfa .footer-top .brand { margin-block:6px; }
 
 /* Р1 Лизинг. Quiet directory, structured rows and direct consultation. */
-.design-p1 { --ink:#1e1e1c; --line:#e2dfd8; --wash:#f6f5f1; --lift:clamp(40px,5vw,74px); }
+.design-p1 { --ink:#1e1e1c; --line:#DFDFDF; --wash:#F5F5F5; --lift:clamp(40px,5vw,74px); }
 .design-p1 :is(h1,h2) { font-weight:620; letter-spacing:-.038em; }
-.design-p1 .header-apply { background:#282524; }
+.design-p1 .header-apply { background:#262626; }
 .p1-hero h1 { margin:32px 0 22px; }
 .p1-map {
   display:grid; grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr); overflow:hidden;
-  min-height:390px; border:1px solid var(--line); border-radius:15px; background:#f4f2ef;
+  min-height:390px; border:1px solid var(--line); border-radius:15px; background:#F2F2F2;
 }
 .p1-guide { align-self:center; padding:clamp(20px,3vw,42px); }
 .p1-guide h2 { font-size:clamp(24px,3vw,43px); }
 .p1-guide > p { margin:10px 0 17px; color:var(--muted); max-width:36ch; }
 .p1-reach { display:grid; gap:1px; margin:0 0 17px; }
 .p1-reach a { min-height:36px; display:flex; align-items:center; gap:8px; width:fit-content; text-decoration:none; font-size:15px; font-weight:650; }
-.p1-reach a:hover { color:#942c21; }
-.p1-reach .glyph { order:-1; color:#942c21; width:17px; }
+.p1-reach a:hover { color:#C63C29; }
+.p1-reach .glyph { order:-1; color:#C63C29; width:17px; }
 .p1-map-art { position:relative; isolation:isolate; display:grid; min-height:390px; place-items:center; }
 .p1-map-art > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
-.p1-map-art::before { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,#f4f2ef,transparent 43%),linear-gradient(0deg,#daceac99,transparent 31%); }
+.p1-map-art::before { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,#F2F2F2,transparent 43%),linear-gradient(0deg,#CECECE99,transparent 31%); }
 .map-nodes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-self:end; width:min(91%,580px); padding:0 0 22px; gap:8px; margin-inline:auto; }
 .map-node {
   display:grid; grid-template-columns:auto 1fr auto; min-height:46px; gap:7px; align-items:center; padding:6px 8px;
-  border:1px solid #e3dfd7; border-radius:8px; background:#fffc;
+  border:1px solid #DFDFDF; border-radius:8px; background:#fffc;
   font-size:14px; font-weight:680; text-decoration:none;
 }
-.map-node:hover { background:#fff8ca; border-color:#67571c; }
-.map-node .glyph:first-child { color:#982e21; }
+.map-node:hover { background:#F6F6F6; border-color:#515151; }
+.map-node .glyph:first-child { color:#C63C29; }
 .map-node .glyph:last-child { width:14px; }
 .design-p1 #steps .steps { display:block; border:1px solid var(--line); border-radius:12px; }
 .design-p1 #steps .step {
@@ -485,10 +485,10 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
 .design-p1 #steps .step-top { justify-content:start; align-items:center; gap:6px; margin:0; }
 .design-p1 #steps .step .art { width:55px; }
 .design-p1 #steps .step h3 { margin:0; }
-.design-p1 .step-index { background:#f7eac0; color:#654c0b; }
+.design-p1 .step-index { background:#EAEAEA; color:#515151; }
 .design-p1 .about { background:#fff; border:1px solid var(--line); border-radius:13px; }
 .design-p1 .direction-company-art { min-height:210px; }
-.design-p1 .p1-document-link .section-link { border-bottom:1px solid #c8bca1; }
+.design-p1 .p1-document-link .section-link { border-bottom:1px solid #BDBDBD; }
 .design-p1 #catalog .product-grid { display:block; background:#fff; border:1px solid var(--line); border-radius:11px; }
 .design-p1 .product {
   display:grid; grid-template-columns:118px minmax(160px,.6fr) minmax(285px,1.4fr);
@@ -499,43 +499,43 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
 .design-p1 .product-picture { grid-column:1; grid-row:1; }
 .design-p1 .product-details { grid-column:3; grid-row:1; display:grid; grid-template-columns:1fr auto; align-items:center; column-gap:17px; }
 .design-p1 .product dl { margin-bottom:0; }
-.design-p1 .product-link { grid-column:2; grid-row:1/3; margin:0; background:#f7efd3; color:#4d3c0c; }
-.design-p1 .audience button[aria-selected=true] { color:white; border-color:#292422; background:#292422; }
+.design-p1 .product-link { grid-column:2; grid-row:1/3; margin:0; background:#EFEFEF; color:#3C3C3C; }
+.design-p1 .audience button[aria-selected=true] { color:white; border-color:#252525; background:#252525; }
 .design-p1 .news-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
 .design-p1 .news-card:first-child { grid-row:auto; }
 .design-p1 .news-card:first-child h3 { font-size:19px; }
-.design-p1 .news-card { border-radius:8px; background:#f6f5f1; }
+.design-p1 .news-card { border-radius:8px; background:#F5F5F5; }
 .design-p1 .news-illustration { display:none; }
 .design-p1 .supplier-grid li { background:#fff; }
 .design-p1 .consultation {
-  grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto 1fr; align-items:start; background:#f6f3e9; color:var(--ink); border-radius:11px;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto 1fr; align-items:start; background:#F5F5F5; color:var(--ink); border-radius:11px;
 }
 .design-p1 .consultation > div { grid-area:1/1; padding-bottom:9px; }
 .design-p1 .consultation > div p { color:var(--muted); margin-top:9px; }
 .design-p1 .consultation .art { grid-area:2/1; align-self:start; justify-self:start; width:105px; margin:0 0 14px clamp(24px,4vw,54px); }
 .p1-call-form { grid-area:1/2/3/3; display:grid; gap:7px; align-self:stretch; margin:18px 18px 18px 0; padding:13px; border:1px solid var(--line); background:white; border-radius:9px; }
 .p1-call-form label { display:grid; gap:3px; font-size:13px; font-weight:660; }
-.p1-call-form :is(input,select) { min-width:0; width:100%; min-height:44px; padding:6px 9px; border:1px solid #c9c0b2; border-radius:6px; }
+.p1-call-form :is(input,select) { min-width:0; width:100%; min-height:44px; padding:6px 9px; border:1px solid #C1C1C1; border-radius:6px; }
 .p1-call-form .button { width:fit-content; }
 .p1-call-form :is(.p1-call-note,.p1-call-feedback) { color:var(--muted); margin:0; font-size:12px; }
-.design-p1 .site-footer { background:#eeebe5; }
+.design-p1 .site-footer { background:#EBEBEB; }
 
 /* МТБанк. Two entrances based on whether the customer has already chosen an asset. */
-.design-mtb { --ink:#2a211b; --wash:#f4f0e4; --line:#e7ddc9; --lift:clamp(45px,5.6vw,87px); }
-.design-mtb .n-dialog { background:#fff9eb; }
+.design-mtb { --ink:#222222; --wash:#F0F0F0; --line:#DEDEDE; --lift:clamp(45px,5.6vw,87px); }
+.design-mtb .n-dialog { background:#FFFFFF; }
 .design-mtb .utility { width:100%; max-width:none; padding-inline:var(--gutter); background:#f6f6f5; color:#454646; }
 .mt-audiences { margin-right:auto; margin-left:15px; font-weight:700; }
 .design-mtb .primary-nav { justify-content:flex-start; }
 .design-mtb .header-apply { border-radius:999px; }
 .mt-hero {
-  --mt-ink:#242322; --mt-paper:#f4f2ef; --mt-edge:#ded8d1;
+  --mt-ink:#242322; --mt-paper:#F2F2F2; --mt-edge:#D9D9D9;
   display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); align-items:center;
   gap:clamp(22px,5vw,76px); margin-top:clamp(13px,2vw,26px);
   min-height:clamp(405px,37vw,555px); padding:clamp(23px,5vw,74px);
-  color:var(--mt-ink); background:var(--mt-paper); border:1px solid #eee9e3; border-radius:18px;
+  color:var(--mt-ink); background:var(--mt-paper); border:1px solid #EAEAEA; border-radius:18px;
 }
 .mt-intro h1 { font-size:clamp(46px,5.5vw,81px); letter-spacing:-.072em; line-height:.97; text-wrap:initial; }
-.mt-intro p { max-width:33ch; margin-top:18px; color:#514944; font-size:clamp(16px,1.45vw,21px); }
+.mt-intro p { max-width:33ch; margin-top:18px; color:#515151; font-size:clamp(16px,1.45vw,21px); }
 .mt-routes {
   position:relative; isolation:isolate; display:grid; gap:10px;
 }
@@ -543,32 +543,32 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
   display:grid; grid-template-columns:43px minmax(0,1fr); gap:3px 14px; align-items:start;
   border:1px solid var(--mt-edge); border-radius:12px; background:#fff; padding:16px 20px;
 }
-.mt-route-apply { border-color:#d9b5ab; }
+.mt-route-apply { border-color:#BCBCBC; }
 .mt-route-icon {
   grid-area:1/1/4/2; display:grid; place-items:center; width:43px; height:43px;
-  border:1px solid #e8dfd6; border-radius:8px; color:#4b433d; background:#f7f5f2;
+  border:1px solid #E0E0E0; border-radius:8px; color:#444444; background:#F5F5F5;
 }
-.mt-route-apply .mt-route-icon { background:#f9ede9; border-color:#eedad3; color:#982b20; }
+.mt-route-apply .mt-route-icon { background:#F5F5F5; border-color:#DEDEDE; color:#C63C29; }
 .mt-route-icon .glyph { width:22px; height:22px; }
 .mt-route h2 {
   grid-column:2; font-size:clamp(21px,2.35vw,34px); line-height:1.03; letter-spacing:-.045em;
 }
-.mt-route p { grid-column:2; color:#514944; font-size:14px; margin:3px 0 7px; }
+.mt-route p { grid-column:2; color:#515151; font-size:14px; margin:3px 0 7px; }
 .mt-route .button {
   grid-column:2; justify-self:start; width:max-content; max-width:100%; min-height:44px; font-size:14px;
 }
-.mt-route .outline { border-color:#cdc3ba; }
+.mt-route .outline { border-color:#C4C4C4; }
 .mt-inline-action {
-  border:0; padding:0; color:#8a2d21; background:transparent; text-decoration:underline;
+  border:0; padding:0; color:#C63C29; background:transparent; text-decoration:underline;
   text-underline-offset:.21em; font:inherit;
 }
 .mt-seller-fields label span { color:var(--muted); }
-.design-mtb #steps .step { background:#fff9ea; border-color:#eee3c3; border-radius:15px; }
-.design-mtb .step-index { background:var(--yellow); color:#462d06; }
+.design-mtb #steps .step { background:#FFFFFF; border-color:#E3E3E3; border-radius:15px; }
+.design-mtb .step-index { background:var(--yellow); color:#2F2F2F; }
 .design-mtb .step .art { width:65px; }
-.design-mtb .about { grid-template-columns:1.2fr .8fr; border-radius:18px; background:#fff7df; }
-.design-mtb .direction-company-art { background:#f4f2ef; }
-.design-mtb .report { background:#f9efd3; border:0; }
+.design-mtb .about { grid-template-columns:1.2fr .8fr; border-radius:18px; background:#F7F7F7; }
+.design-mtb .direction-company-art { background:#F2F2F2; }
+.design-mtb .report { background:#EFEFEF; border:0; }
 .design-mtb #catalog { background:#fff; padding-top:0; padding-bottom:0; }
 .design-mtb #catalog .catalog-arrows { display:flex; }
 .design-mtb #catalog .product-grid {
@@ -576,23 +576,23 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
   overflow-x:auto; scrollbar-width:thin; padding:4px 2px 8px; scroll-padding-left:2px;
 }
 .design-mtb .product-grid > li { scroll-snap-align:start; }
-.design-mtb .product { border:0; background:#f7f3ea; padding:7px; }
+.design-mtb .product { border:0; background:#F5F5F5; padding:7px; }
 .design-mtb .product-title { order:2; min-height:2.65em; margin-top:2px; }
 .design-mtb .product-picture { order:1; }
 .design-mtb .product-details { order:3; }
-.design-mtb .product-link { border:1px solid #ac3826; border-radius:999px; background:#fff; }
-.design-mtb .audience button[aria-selected=true] { color:#2a211b; background:var(--yellow); border-color:#cdb059; }
-.design-mtb #news { background:#f8f3e6; padding:clamp(17px,3vw,38px); border-radius:16px; }
+.design-mtb .product-link { border:1px solid #C63C29; border-radius:999px; background:#fff; }
+.design-mtb .audience button[aria-selected=true] { color:#222222; background:var(--yellow); border-color:#B0B0B0; }
+.design-mtb #news { background:#F5F5F5; padding:clamp(17px,3vw,38px); border-radius:16px; }
 .design-mtb .news-card { background:#fff; }
 .design-mtb .news-grid { grid-template-columns:1.3fr .7fr; }
 .design-mtb #suppliers { padding:28px 0; background:#fff; }
-.design-mtb .consultation { color:#442615; background:#f6e3a2; }
-.design-mtb .consultation p { color:#51351a; }
-.design-mtb .consultation .inverse { color:#4d2e13; border-color:#7c593b; }
-.design-mtb .site-footer { background:#74291d; color:white; border:0; }
+.design-mtb .consultation { color:#2B2B2B; background:#E2E2E2; }
+.design-mtb .consultation p { color:#393939; }
+.design-mtb .consultation .inverse { color:#333333; border-color:#515151; }
+.design-mtb .site-footer { background:#383838; color:white; border:0; }
 .design-mtb .site-footer .brand { color:#fff; }
-.design-mtb .footer-group li a,.design-mtb .footer-end { color:#fff1de; }
-.design-mtb .footer-contacts { color:var(--ink); background:#fff8e9; }
+.design-mtb .footer-group li a,.design-mtb .footer-end { color:#F3F3F3; }
+.design-mtb .footer-contacts { color:var(--ink); background:#F8F8F8; }
 .design-mtb .footer-end { border-color:#ffffff6b; }
 
 @media(max-width:1050px) and (min-width:651px) {
@@ -631,7 +631,7 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
   .p1-hero h1 { margin:22px 0 15px; }
   .p1-map { display:flex; flex-direction:column; min-height:0; }
   .p1-map-art { order:-1; min-height:218px; }
-  .p1-map-art::before { background:linear-gradient(0deg,#f4f2efd9,transparent 47%); }
+  .p1-map-art::before { background:linear-gradient(0deg,#F2F2F2d9,transparent 47%); }
   .map-nodes { gap:5px; padding-bottom:8px; }
   .map-node { font-size:11px; padding-inline:4px; gap:4px; }
   .map-node .glyph { width:15px; height:15px; }
@@ -668,15 +668,15 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
   .design-mtb .product-grid { grid-auto-columns:82% !important; }
 }
 </style><style>.presentation-catalog-note {
-  color:#625752; font-size:14px; margin:0 0 12px; line-height:1.4;
+  color:#515151; font-size:14px; margin:0 0 12px; line-height:1.4;
 }
-.product-picture { position:relative; background:#f2eeea; }
+.product-picture { position:relative; background:#EFEFEF; }
 .presentation-product-image {
   display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:contain;
 }
 .presentation-example {
   position:absolute; left:6px; bottom:6px; max-width:calc(100% - 12px);
-  padding:3px 5px; border-radius:4px; background:#fff; color:#55483f;
+  padding:3px 5px; border-radius:4px; background:#fff; color:#515151;
   font-size:10px; line-height:1.2; font-weight:650;
 }
 .design-p1 .product-picture { align-self:center; }
@@ -688,31 +688,31 @@ body[class^="design-"] .consultation .art { width:min(77%,195px); }
 .p1-contact-hero h1 { margin:0 0 21px; max-width:20ch; }
 .p1-contact-stage {
   display:grid; grid-template-columns:minmax(300px,.78fr) minmax(0,1.25fr);
-  gap:0; background:#f2eeea; border:1px solid #e9e1d9;
+  gap:0; background:#EFEFEF; border:1px solid #E2E2E2;
   border-radius:14px; overflow:hidden; align-items:stretch;
 }
 .p1-contact-card { padding:clamp(22px,3vw,42px); align-self:center; }
 .p1-contact-card h2 { font-size:clamp(26px,2.6vw,40px); line-height:1.04; }
-.p1-contact-card > p { color:#625752; margin:12px 0 17px; max-width:40ch; }
+.p1-contact-card > p { color:#515151; margin:12px 0 17px; max-width:40ch; }
 .p1-contact-list { display:grid; gap:10px; margin-bottom:19px; }
 .p1-contact-list > div { display:grid; gap:1px; }
-.p1-contact-list span { font-size:12px; color:#756b64; }
-.p1-contact-list a { color:#241e1c; text-decoration:none; font-weight:700; font-size:15px; width:fit-content; }
-.p1-contact-list a:hover { color:#9c3022; text-decoration:underline; }
+.p1-contact-list span { font-size:12px; color:#6D6D6D; }
+.p1-contact-list a { color:#1F1F1F; text-decoration:none; font-weight:700; font-size:15px; width:fit-content; }
+.p1-contact-list a:hover { color:#C63C29; text-decoration:underline; }
 .p1-contact-image { margin:0; position:relative; min-width:0; }
 .p1-contact-image img { width:100%; height:100%; min-height:420px; object-fit:cover; }
 .p1-contact-image figcaption {
   position:absolute; right:10px; bottom:10px; padding:4px 7px;
-  background:#ffffffed; color:#534e49; border-radius:4px; font-size:11px;
+  background:#ffffffed; color:#515151; border-radius:4px; font-size:11px;
 }
 .p1-category-links { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin-top:9px; }
 .p1-category-links a {
   display:flex; justify-content:space-between; align-items:center; gap:6px;
-  min-height:46px; border:1px solid #e4ddd7; border-radius:7px;
+  min-height:46px; border:1px solid #DEDEDE; border-radius:7px;
   padding:9px 12px; text-decoration:none; font-size:14px; font-weight:700;
 }
-.p1-category-links a:hover { border-color:#c63c29; color:#9b2d20; }
-.p1-category-links .glyph { width:16px; height:16px; color:#a33122; }
+.p1-category-links a:hover { border-color:#c63c29; color:#C63C29; }
+.p1-category-links .glyph { width:16px; height:16px; color:#C63C29; }
 @media(max-width:900px) {
   .p1-contact-stage { grid-template-columns:1fr 1fr; }
   .p1-contact-card { padding:20px; }
@@ -754,14 +754,14 @@ body #catalog .product-grid[data-pages] {--count:1;gap:14px}
 body.mtb-full #catalog .product-grid[data-pages] {--count:4}
 body .al-pages[hidden]{display:none!important}
 body .al-pages:not([hidden]){display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:16px 0 0;padding:0}
-body .al-pages .al-range {min-width:8ch;text-align:center;white-space:nowrap;font-size:14px;font-weight:550;line-height:1.4;font-variant-numeric:tabular-nums;color:#4d4845}
-body .al-pages button {display:grid;place-items:center;box-sizing:border-box;border:1px solid var(--line,#d7d3cf);background:white;color:#262321;width:44px;height:44px;padding:0;border-radius:12px;cursor:pointer}
+body .al-pages .al-range {min-width:8ch;text-align:center;white-space:nowrap;font-size:14px;font-weight:550;line-height:1.4;font-variant-numeric:tabular-nums;color:#515151}
+body .al-pages button {display:grid;place-items:center;box-sizing:border-box;border:1px solid var(--line,#D4D4D4);background:white;color:#232323;width:44px;height:44px;padding:0;border-radius:12px;cursor:pointer}
 body.mtb-full .al-pages button {border-radius:8px}
 body[data-layout] .al-pages button,body.alfa-full .al-pages button{border-radius:50%}
 body .al-pages button svg {width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
 body .al-pages button[aria-disabled=true] {opacity:.4;cursor:default}
-body .al-pages button[aria-disabled=false]:hover {color:#a23020;border-color:#c63c29}
-body .al-pages button:focus-visible,body [data-pages] a:focus-visible {outline:3px solid #a23020;outline-offset:2px}
+body .al-pages button[aria-disabled=false]:hover {color:#C63C29;border-color:#c63c29}
+body .al-pages button:focus-visible,body [data-pages] a:focus-visible {outline:3px solid #C63C29;outline-offset:2px}
 body .catalog-toolbar .catalog-arrows {display:none}
 body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wrapper{flex-wrap:wrap;min-width:0;max-width:100%}
 @media(max-width:1120px){
@@ -835,14 +835,18 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
  body #catalog .product-grid[data-pages]>li,body #supplier-rail>li{grid-area:auto!important;break-inside:avoid}
  body [data-pages]>li[inert],body [data-pages]>li[inert] *{visibility:visible}
 }
-</style><link href="r1-assets/r1.css" rel="stylesheet"/></head>
-<body class="r1-concept" id="top">
+</style><link href="r1-assets/r1.css?v=2026-12-15-v2" rel="stylesheet"/><meta content="2026-12-15-v2" name="alafin-preview-version"/>
+<link href="alafin/brand.css?v=2026-12-15-v2" rel="stylesheet"/>
+<link href="alafin/concepts.css?v=2026-12-15-v2" rel="stylesheet"/>
+<script defer="" src="alafin/interaction.js?v=2026-12-15-v2"></script>
+<script defer="" src="r1-assets/enquiry.js?v=2026-12-15-v2"></script></head>
+<body class="r1-concept alafin-review" id="top">
 <a class="skip" href="#main">Перейти к содержанию</a>
 <header class="site-header">
-<div class="utility shell"><div class="utility-contact"><a class="" href="tel:+998901114020">+998 90 111 4020<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2c1.2 2.7 3 4.6 6 6l2-3 5 2v4c0 1.2-.8 2-2 2C10.2 21 3 13.8 3 5c0-1.2.8-2 2-2Z"></path></svg></a><button class="" data-dialog="callback" type="button">Заказать звонок</button></div><nav aria-label="О компании"><a class="" href="https://alafin.uz/company/">Компания</a><a class="" href="https://alafin.uz/news/">Новости</a><a class="" href="https://alafin.uz/leasing/">О лизинге</a><a class="" href="https://alafin.uz/company/suppliers/">Поставщикам</a><a class="" href="https://alafin.uz/contacts/">Контакты</a></nav></div>
+<div class="utility shell"><div class="utility-contact"><a class="" href="tel:+998901114020">+998 90 111 4020<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2c1.2 2.7 3 4.6 6 6l2-3 5 2v4c0 1.2-.8 2-2 2C10.2 21 3 13.8 3 5c0-1.2.8-2 2-2Z"></path></svg></a><button class="" data-dialog="callback" type="button">Заказать звонок</button></div><nav aria-label="О компании"><a class="" href="https://alafin.uz/company/">Компания</a><a class="desktop-report" href="https://alafin.uz/company/docs/financial/">Финансовая отчётность</a><a class="" href="https://alafin.uz/news/">Новости</a><a class="" href="https://alafin.uz/leasing/">О лизинге</a><a class="" href="https://alafin.uz/company/suppliers/">Поставщикам</a><a class="" href="https://alafin.uz/contacts/">Контакты</a></nav></div>
 <div class="mainbar shell"><a aria-label="ALAFIN, главная" class="brand" href="#top"><img alt="" class="brand-symbol" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAuNDQgNDUwIiB3aWR0aD0iNDMwLjQ0IiBoZWlnaHQ9IjQ1MCI+Cjx0aXRsZT7QpNC40YDQvNC10L3QvdGL0Lkg0LfQvdCw0LogQUxBRklOLlVaINGBINGA0LDQstC90L7QvNC10YDQvdC+0Lkg0LzQsNGC0L7QstC+0Lkg0LzQtdGC0LDQu9C70LjRh9C10YHQutC+0Lkg0YTQsNC60YLRg9GA0L7QuTwvdGl0bGU+CjxkZWZzPgogIDxwYXR0ZXJuIGlkPSJnb2xkLWJydXNoIiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iNyIgZmlsbD0iI0VEQzIyNiIvPgogICAgPHBhdGggZD0iTTAgLjdIMjAgTTAgMi44SDIwIE0wIDUuMkgyMCIgc3Ryb2tlPSIjOUM3RjE5IiBzdHJva2Utb3BhY2l0eT0iLjI1IiBzdHJva2Utd2lkdGg9Ii40MiIvPgogICAgPHBhdGggZD0iTTAgMS43SDIwIE0wIDQuMUgyMCBNMCA2LjVIMjAiIHN0cm9rZT0iI0JFQTEyOSIgc3Ryb2tlLW9wYWNpdHk9Ii4xNSIgc3Ryb2tlLXdpZHRoPSIuMjYiLz4KICA8L3BhdHRlcm4+CiAgPHBhdHRlcm4gaWQ9InJlZC1icnVzaCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIGZpbGw9IiNDNjNDMjkiLz4KICAgIDxwYXRoIGQ9Ik0wIC43SDIwIE0wIDIuOEgyMCBNMCA1LjJIMjAiIHN0cm9rZT0iIzg3MjgxOSIgc3Ryb2tlLW9wYWNpdHk9Ii4yMyIgc3Ryb2tlLXdpZHRoPSIuNDIiLz4KICAgIDxwYXRoIGQ9Ik0wIDEuN0gyMCBNMCA0LjFIMjAgTTAgNi41SDIwIiBzdHJva2U9IiNBNTM0MjUiIHN0cm9rZS1vcGFjaXR5PSIuMTUiIHN0cm9rZS13aWR0aD0iLjI2Ii8+CiAgPC9wYXR0ZXJuPgo8L2RlZnM+CjxwYXRoIGZpbGw9InVybCgjZ29sZC1icnVzaCkiIGQ9Ik0yMTIuNiAxNTkuNTljLTc1LjY3LDg5Ljg0IC0xMzUuODcsMTgxLjY0IC0xOTAuMjIsMjkwLjEgNDYuNSwtMTc5Ljc4IDE0OS4yOSwtMzU0LjMxIDIzNC45MiwtNDQ5LjY5IC01LjE5LDEzNC4wNSAxNC4yMywyMzMuODEgOTAuMTIsMzI5LjA5IC02Ni45NCwtMzIuNzIgLTExOC44NSwtMTEyLjc5IC0xMzQuODIsLTE2OS41eiIvPgo8cGF0aCBmaWxsPSJ1cmwoI3JlZC1icnVzaCkiIGQ9Ik00MzAuNDQgMjAxLjMxYy0yNi45OSwzOS4xNSAtMTAyLjIzLDc2LjA0IC0xOTQuNzIsOTEuMjUgLTEyMS41MSwxOS45OSAtMjI2LjgzLC00Ljk4IC0yMzUuMTksLTU1Ljc3IC01LjgyLC0zNS4zNiAzNi44OSwtNzMuOTEgMTA0LjM3LC0xMDAuODMgLTM3LjExLDIyLjMxIC01OC4yMSw0OC42NyAtNTQuMTUsNzMuMzggNy44Nyw0Ny44MSAxMDcuMDIsNzEuMzIgMjIxLjQxLDUyLjUgNjYuNjIsLTEwLjk2IDEyMy43NCwtMzMuODcgMTU4LjI3LC02MC41NHoiLz4KPC9zdmc+"/><svg aria-label="alafin.uz" class="brand-wordmark" focusable="false" role="img" viewBox="40 442 304 76" xmlns="http://www.w3.org/2000/svg"><path class="brand-letters" d="M76.86 514.34c-0.1,-5.31 0.8,-14.81 2,-20.5l5.41 -27.28c-3.01,-1.2 -7.91,-2 -12.82,-2 -21.04,0 -28.45,21.11 -28.45,35.88 0,8.6 3.51,14.71 10.62,14.71 3.91,0 8.62,-2.51 12.52,-9.02l0.3 0c-0.1,2.9 -0.3,5.61 -0.4,8.22l10.82 0zm-9.52 -23.99c-1.8,8.88 -5.01,14.48 -8.42,14.48 -3.11,0 -3.71,-3.09 -3.71,-7.38 0.1,-7.2 4.51,-23.48 12.72,-23.48 0.7,0 1.6,0.1 2.6,0.3l-3.21 16.08zm29.15 23.99l13.22 -69.33 -12.52 0 -13.22 69.33 12.52 0zm44.78 0c-0.1,-5.31 0.8,-14.81 2,-20.5l5.41 -27.28c-3.01,-1.2 -7.91,-2 -12.82,-2 -21.04,0 -28.45,21.11 -28.45,35.88 0,8.6 3.51,14.71 10.62,14.71 3.91,0 8.62,-2.51 12.52,-9.02l0.3 0c-0.1,2.9 -0.3,5.61 -0.4,8.22l10.82 0zm-9.52 -23.99c-1.8,8.88 -5.01,14.48 -8.42,14.48 -3.11,0 -3.71,-3.09 -3.71,-7.38 0.1,-7.2 4.51,-23.48 12.72,-23.48 0.7,0 1.6,0.1 2.6,0.3l-3.21 16.08zm31.06 23.99l7.61 -40.17 11.22 0 -7.71 40.17 12.52 0 9.32 -48.99 -23.64 0 0.3 -1.7c0.8,-5.01 3.61,-9.42 10.92,-9.42 4.11,0 7.01,0.8 9.12,1.6l3.01 -9.62c-2.31,-1.1 -6.61,-2 -11.72,-2 -16.93,0 -22.44,11.72 -23.74,18.73l-0.4 2.41 -6.61 0 -1.6 8.81 6.61 0 -7.71 40.17 12.52 0zm45.2 0l4.93 -25.95c1.8,-9.32 5.69,-13.63 8.6,-13.63 2.1,0 3.09,1.6 3.09,3.91 0,1.9 -0.3,3.51 -0.6,5.21l-5.8 30.45 12.51 0 5.61 -29.75c0.7,-3.41 1.2,-6.41 1.2,-9.32 0,-5.91 -2.6,-10.72 -9.52,-10.72 -5.29,0 -9.8,2.5 -13.19,7.11l-0.2 0 0.5 -6.31 -10.74 0c-0.7,4.61 -1.5,10.22 -2.6,15.93l-6.31 33.06 12.52 0zm85.74 -48.99l-5.21 28.35c-1.4,7.01 -4.61,11.22 -7.81,11.22 -2.1,0 -3.01,-1.5 -3.01,-3.91 0,-2.3 0.4,-4.81 0.9,-7.81l5.31 -27.85 -12.52 0 -5.31 28.35c-0.7,3.71 -1.2,7.01 -1.2,10.12 0,6.41 2.81,11.32 9.32,11.32 4.61,0 9.12,-2.31 12.72,-7.51l0.2 0.2 -0.4 6.51 10.82 0c0.6,-4.71 1.3,-10.22 2.5,-16.03l6.21 -32.96 -12.52 0zm9.32 48.99l29.35 0 2 -10.32 -16.13 0 0 -0.2c1.8,-2.1 3.21,-3.71 7.41,-9.52l13.92 -19.84 1.5 -9.12 -27.45 0 -2 10.32 14.43 0 -0.1 0.2c-3.01,3.41 -3.81,4.51 -7.21,9.32l-14.43 20.74 -1.3 8.42z" fill="currentColor"></path><path class="brand-domain-dot" d="M248.67 515.14c4.41,0 8.32,-3.61 8.32,-9.42 0,-4.61 -2.61,-8.01 -7.51,-8.01 -4.41,0 -8.11,4.61 -8.11,9.32 0,4.71 2.6,8.11 7.21,8.11l0.1 0z" fill="#C63C29"></path></svg></a>
 <nav aria-label="Основная навигация" class="primary-nav"><div class="nav-group"><a class="" href="https://alafin.uz/leasing/">Как оформить лизинг</a><button aria-controls="nav-dialog" aria-expanded="false" aria-label="Раскрыть: Как оформить лизинг" class="icon-button" data-nav="0" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button></div><div class="nav-group"><a class="" href="https://alafin.uz/solutions/">Отраслевые решения</a><button aria-controls="nav-dialog" aria-expanded="false" aria-label="Раскрыть: Отраслевые решения" class="icon-button" data-nav="1" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button></div><div class="nav-group"><a class="" href="https://alafin.uz/object/">Предметы лизинга</a><button aria-controls="nav-dialog" aria-expanded="false" aria-label="Раскрыть: Предметы лизинга" class="icon-button" data-nav="2" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button></div></nav>
-<div class="header-actions"><button class="icon-button icon-only" data-dialog="search" type="button">Поиск<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M15.5 15.5 21 21M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"></path></svg></button><button class="icon-button icon-only" data-dialog="language" type="button">Язык<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M3 12h18m-9-9a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9m0-18c-2.5 2.5-3.5 5.5-3.5 9s1 6.5 3.5 9"></path></svg></button><button class="button header-apply" data-dialog="apply" type="button">Заявка на лизинг</button></div>
+<div class="header-actions"><button class="icon-button icon-only" data-dialog="search" type="button">Поиск<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M15.5 15.5 21 21M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"></path></svg></button><button class="icon-button icon-only" data-dialog="language" type="button">Язык<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M3 12h18m-9-9a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9m0-18c-2.5 2.5-3.5 5.5-3.5 9s1 6.5 3.5 9"></path></svg></button><button class="button header-apply" data-r1-open="form" type="button">Заявка на лизинг</button></div>
 </div>
 </header>
 <main id="main">
@@ -850,11 +854,11 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <div class="r1-banner">
 <div class="shell r1-banner-grid">
 <div class="r1-banner-copy">
-<h1 id="r1-title">Выберите имущество.<br/> Обсудим лизинг.</h1>
-<p>Автомобили, спецтехника, оборудование и недвижимость для бизнеса и личных задач.</p>
+<h1 id="r1-title">Подберём имущество<br/> в лизинг</h1>
+<p>Выберите имущество и обсудите условия по конкретной модели или предложению вашего продавца.</p>
 <div class="r1-actions">
-<a class="r1-button r1-solid" href="#catalog">Выбрать имущество <span aria-hidden="true">→</span></a>
-<a class="r1-button r1-ghost" href="#consultation">Задать вопрос</a>
+<a class="r1-button r1-solid" href="#r1-stock-heading">Выбрать имущество ↓</a>
+<a class="r1-button r1-ghost" data-r1-open="question" href="#r1-enquiry">Задать вопрос</a>
 </div>
 </div>
 <div class="r1-banner-art">
@@ -868,15 +872,15 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <div class="r1-process">
 <div class="section-head"><h2>Как оформить лизинг</h2>
 <a class="section-link" href="https://alafin.uz/leasing/usloviya-lizinga/">Условия лизинга <span aria-hidden="true">↗</span></a></div>
-<ol class="r1-timeline"><li><span aria-hidden="true" class="r1-step-number">01</span><h3>Выберите имущество</h3><p>В <a href="#catalog">каталоге ALAFIN</a> или у своего продавца.</p></li><li><span aria-hidden="true" class="r1-step-number">02</span><h3>Оставьте заявку</h3><p>Укажите имущество и подготовьте документы.</p></li><li><span aria-hidden="true" class="r1-step-number">03</span><h3>Согласуйте договор</h3><p>Обсудите аванс, срок и график платежей.</p></li><li><span aria-hidden="true" class="r1-step-number">04</span><h3>Получите имущество</h3><p>ALAFIN приобретёт его и передаст вам по договору.</p></li></ol>
-<button class="section-link r1-process-docs" data-dialog="documents" type="button">Необходимые документы <span aria-hidden="true">↗</span></button>
+<ol class="r1-timeline"><li><span aria-hidden="true" class="r1-step-number">01</span><h3>Выберите имущество</h3><p>В <a href="#catalog">каталоге ALAFIN</a> или у своего продавца.</p><a class="alafin-step-link" href="#r1-stock-heading">К витрине имущества </a></li><li><span aria-hidden="true" class="r1-step-number">02</span><h3>Оставьте заявку</h3><p>Укажите имущество и подготовьте документы.</p><button class="alafin-step-link" data-dialog="documents" type="button">Документы для заявки</button></li><li><span aria-hidden="true" class="r1-step-number">03</span><h3>Согласуйте договор</h3><p>Обсудите аванс, срок и график платежей.</p></li><li><span aria-hidden="true" class="r1-step-number">04</span><h3>Получите имущество</h3><p>ALAFIN приобретёт его и передаст вам по договору.</p></li></ol>
+
 </div>
 </section>
 <section class="section company shell" id="company">
 <div class="r1-company">
 <div class="r1-company-copy">
 <h2>О компании</h2><p class="r1-company-name">ASSET LEASING AND FINANCE</p>
-<p>Финансируем покупку автомобилей, спецтехники, оборудования и недвижимости в Узбекистане.</p>
+<p>ALAFIN приобретает выбранное вами имущество и передаёт его по договору лизинга. Об условиях и документах можно спросить до подачи заявки.</p>
 <a class="section-link" href="https://alafin.uz/company/">Подробнее о компании <span aria-hidden="true">↗</span></a>
 </div>
 <div class="r1-official">
@@ -891,62 +895,50 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 </section>
 <section class="section section-tint" id="catalog">
 <div class="shell">
-<div class="section-head"><h2>Предметы лизинга</h2><a class="section-link" href="https://alafin.uz/object/">Весь каталог<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></div>
-<p class="presentation-catalog-note">Иллюстрации моделей и примеры имущества по запросу</p><div class="catalog-toolbar"><div aria-label="Тип клиента" class="audience" role="tablist"><button aria-controls="catalog-0" aria-selected="true" id="audience-0" role="tab" tabindex="0" type="button">Физическим лицам</button><button aria-controls="catalog-1" aria-selected="false" id="audience-1" role="tab" tabindex="-1" type="button">Юридическим лицам</button><button aria-controls="catalog-2" aria-selected="false" id="audience-2" role="tab" tabindex="-1" type="button">ИП</button></div>
+<div class="section-head"><h2 id="r1-stock-heading">Предметы лизинга</h2><a class="section-link" href="https://alafin.uz/object/">Весь каталог<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></div>
+<p class="presentation-catalog-note">Откройте карточку с условиями или обсудите выбранную модель.</p><div class="catalog-toolbar"><div aria-label="Категории имущества" class="audience" role="tablist"><button aria-controls="catalog-0" aria-selected="true" id="audience-0" role="tab" tabindex="0" type="button">Авто</button><button aria-controls="catalog-1" aria-selected="false" id="audience-1" role="tab" tabindex="-1" type="button">Спецтехника</button><button aria-controls="catalog-2" aria-selected="false" id="audience-2" role="tab" tabindex="-1" type="button">Оборудование</button></div><a class="section-link r1-realestate" href="https://alafin.uz/object/realestate/">Недвижимость <span aria-hidden="true">↗</span></a>
 </div><div aria-labelledby="audience-0" class="catalog-pane" id="catalog-0" role="tabpanel"><ul class="product-grid"><li><article class="product">
 <a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/cars/passenger/chevrolet-onix-turbo-at-redline-at-/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-2.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/cars/passenger/chevrolet-onix-turbo-at-redline-at-/">Chevrolet ONIX TURBO AT REDLINE AT</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Chevrolet ONIX TURBO AT REDLINE AT" class="product-link" href="https://alafin.uz/object/cars/passenger/chevrolet-onix-turbo-at-redline-at-/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Chevrolet ONIX TURBO AT REDLINE AT" class="r1-discuss" data-r1-item="Chevrolet ONIX TURBO AT REDLINE AT" data-r1-topic="car" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-925ell/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-1.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-925ell/">Экскаватор LiuGong 925ELL</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Экскаватор LiuGong 925ELL" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-925ell/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Экскаватор LiuGong 925ELL" class="r1-discuss" data-r1-item="Экскаватор LiuGong 925ELL" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-950e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-3.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-950e/">Экскаватор LiuGong 950E</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Экскаватор LiuGong 950E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-950e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Экскаватор LiuGong 950E" class="r1-discuss" data-r1-item="Экскаватор LiuGong 950E" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/road/lizing-dorozhnoy-tekhniki-po-vashemu-zaprosu/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-4.webp" width="600"/><span class="presentation-example">Пример асфальтоукладчика</span><span class="r1-example">Пример имущества</span></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/road/lizing-dorozhnoy-tekhniki-po-vashemu-zaprosu/">Лизинг дорожной техники по вашему запросу</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 20%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Лизинг дорожной техники по вашему запросу" class="product-link" href="https://alafin.uz/object/special-equipment/road/lizing-dorozhnoy-tekhniki-po-vashemu-zaprosu/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Лизинг дорожной техники по вашему запросу" class="r1-discuss" data-r1-item="Лизинг дорожной техники по вашему запросу" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
-</article></li></ul></div><div aria-labelledby="audience-1" class="catalog-pane" hidden="" id="catalog-1" role="tabpanel"><ul class="product-grid"><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6622e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-1.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6622e/">Каток LiuGong 6622E</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Каток LiuGong 6622E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6622e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Каток LiuGong 6622E" class="r1-discuss" data-r1-item="Каток LiuGong 6622E" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/production-equipment/restaurant-equipment/elektrokipyatilnik-animo-wkt-d-20n-va/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-2.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/production-equipment/restaurant-equipment/elektrokipyatilnik-animo-wkt-d-20n-va/">Электрокипятильник Animo WKT-D 20N VA</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>13 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Электрокипятильник Animo WKT-D 20N VA" class="product-link" href="https://alafin.uz/object/production-equipment/restaurant-equipment/elektrokipyatilnik-animo-wkt-d-20n-va/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Электрокипятильник Animo WKT-D 20N VA" class="r1-discuss" data-r1-item="Электрокипятильник Animo WKT-D 20N VA" data-r1-topic="equipment" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/production-equipment/restaurant-equipment/ruchnoy-mikser-robot-coupe-mini-mp-190-v-v/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-3.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/production-equipment/restaurant-equipment/ruchnoy-mikser-robot-coupe-mini-mp-190-v-v/">Ручной миксер Robot Coupe Mini MP 190 V.V.</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>13 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Ручной миксер Robot Coupe Mini MP 190 V.V." class="product-link" href="https://alafin.uz/object/production-equipment/restaurant-equipment/ruchnoy-mikser-robot-coupe-mini-mp-190-v-v/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Ручной миксер Robot Coupe Mini MP 190 V.V." class="r1-discuss" data-r1-item="Ручной миксер Robot Coupe Mini MP 190 V.V." data-r1-topic="equipment" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/production-equipment/woodworking/lizing-derevoobrabatyvayushchego-oborudovaniya-po-vashemu-zaprosu/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-4.webp" width="600"/><span class="presentation-example">Пример станка</span><span class="r1-example">Пример имущества</span></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/production-equipment/woodworking/lizing-derevoobrabatyvayushchego-oborudovaniya-po-vashemu-zaprosu/">Лизинг деревообрабатывающего оборудования по вашему запросу</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 20%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Лизинг деревообрабатывающего оборудования по вашему запросу" class="product-link" href="https://alafin.uz/object/production-equipment/woodworking/lizing-derevoobrabatyvayushchego-oborudovaniya-po-vashemu-zaprosu/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Лизинг деревообрабатывающего оборудования по вашему запросу" class="r1-discuss" data-r1-item="Лизинг деревообрабатывающего оборудования по вашему запросу" data-r1-topic="equipment" href="#consultation">Обсудить</a></div></div>
-</article></li></ul></div><div aria-labelledby="audience-2" class="catalog-pane" hidden="" id="catalog-2" role="tabpanel"><ul class="product-grid"><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6118e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-1.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6118e/">Каток LiuGong 6118E</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Каток LiuGong 6118E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6118e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Каток LiuGong 6118E" class="r1-discuss" data-r1-item="Каток LiuGong 6118E" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-915e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-2.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-915e/">Экскаватор LiuGong 915E</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Экскаватор LiuGong 915E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-915e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Экскаватор LiuGong 915E" class="r1-discuss" data-r1-item="Экскаватор LiuGong 915E" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
-</article></li><li><article class="product">
-<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/polivomoechnaya-faw-tiger-vh-vum1110-4x2-6m/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-3.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/polivomoechnaya-faw-tiger-vh-vum1110-4x2-6m/">Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/polivomoechnaya-faw-tiger-vh-vum1110-4x2-6m/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³" class="r1-discuss" data-r1-item="Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³" data-r1-topic="machinery" href="#consultation">Обсудить</a></div></div>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Chevrolet ONIX TURBO AT REDLINE AT" class="product-link" href="https://alafin.uz/object/cars/passenger/chevrolet-onix-turbo-at-redline-at-/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Chevrolet ONIX TURBO AT REDLINE AT" class="r1-discuss" data-r1-item="Chevrolet ONIX TURBO AT REDLINE AT" data-r1-topic="car" href="#r1-enquiry">Обсудить</a></div></div>
 </article></li><li><article class="product">
 <a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/cars/passenger/chevrolet-equinox-at-1lt-awd-mh-/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-4.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/cars/passenger/chevrolet-equinox-at-1lt-awd-mh-/">Chevrolet EQUINOX AT 1LT AWD MH</a>
-
-<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Chevrolet EQUINOX AT 1LT AWD MH" class="product-link" href="https://alafin.uz/object/cars/passenger/chevrolet-equinox-at-1lt-awd-mh-/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Chevrolet EQUINOX AT 1LT AWD MH" class="r1-discuss" data-r1-item="Chevrolet EQUINOX AT 1LT AWD MH" data-r1-topic="car" href="#consultation">Обсудить</a></div></div>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Chevrolet EQUINOX AT 1LT AWD MH" class="product-link" href="https://alafin.uz/object/cars/passenger/chevrolet-equinox-at-1lt-awd-mh-/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Chevrolet EQUINOX AT 1LT AWD MH" class="r1-discuss" data-r1-item="Chevrolet EQUINOX AT 1LT AWD MH" data-r1-topic="car" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li></ul></div><div aria-labelledby="audience-1" class="catalog-pane" hidden="" id="catalog-1" role="tabpanel"><ul class="product-grid"><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-925ell/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-1.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-925ell/">Экскаватор LiuGong 925ELL</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Экскаватор LiuGong 925ELL" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-925ell/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Экскаватор LiuGong 925ELL" class="r1-discuss" data-r1-item="Экскаватор LiuGong 925ELL" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-950e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-3.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-950e/">Экскаватор LiuGong 950E</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Экскаватор LiuGong 950E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-950e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Экскаватор LiuGong 950E" class="r1-discuss" data-r1-item="Экскаватор LiuGong 950E" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/road/lizing-dorozhnoy-tekhniki-po-vashemu-zaprosu/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-1-4.webp" width="600"/><span class="presentation-example">Пример асфальтоукладчика</span><span class="r1-example">Пример имущества</span></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/road/lizing-dorozhnoy-tekhniki-po-vashemu-zaprosu/">Лизинг дорожной техники по вашему запросу</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 20%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Лизинг дорожной техники по вашему запросу" class="product-link" href="https://alafin.uz/object/special-equipment/road/lizing-dorozhnoy-tekhniki-po-vashemu-zaprosu/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Лизинг дорожной техники по вашему запросу" class="r1-discuss" data-r1-item="Лизинг дорожной техники по вашему запросу" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6622e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-1.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6622e/">Каток LiuGong 6622E</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Каток LiuGong 6622E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6622e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Каток LiuGong 6622E" class="r1-discuss" data-r1-item="Каток LiuGong 6622E" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6118e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-1.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6118e/">Каток LiuGong 6118E</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Каток LiuGong 6118E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/katok-liugong-6118e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Каток LiuGong 6118E" class="r1-discuss" data-r1-item="Каток LiuGong 6118E" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-915e/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-2.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-915e/">Экскаватор LiuGong 915E</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Экскаватор LiuGong 915E" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/ekskavator-liugong-915e/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Экскаватор LiuGong 915E" class="r1-discuss" data-r1-item="Экскаватор LiuGong 915E" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/special-equipment/spetsmashiny/polivomoechnaya-faw-tiger-vh-vum1110-4x2-6m/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-3-3.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/special-equipment/spetsmashiny/polivomoechnaya-faw-tiger-vh-vum1110-4x2-6m/">Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 36 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³" class="product-link" href="https://alafin.uz/object/special-equipment/spetsmashiny/polivomoechnaya-faw-tiger-vh-vum1110-4x2-6m/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³" class="r1-discuss" data-r1-item="Поливомоечная FAW Tiger  VH VUM1110; 4x2; 6м³" data-r1-topic="machinery" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li></ul></div><div aria-labelledby="audience-2" class="catalog-pane" hidden="" id="catalog-2" role="tabpanel"><ul class="product-grid"><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/production-equipment/restaurant-equipment/elektrokipyatilnik-animo-wkt-d-20n-va/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-2.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/production-equipment/restaurant-equipment/elektrokipyatilnik-animo-wkt-d-20n-va/">Электрокипятильник Animo WKT-D 20N VA</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>13 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Электрокипятильник Animo WKT-D 20N VA" class="product-link" href="https://alafin.uz/object/production-equipment/restaurant-equipment/elektrokipyatilnik-animo-wkt-d-20n-va/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Электрокипятильник Animo WKT-D 20N VA" class="r1-discuss" data-r1-item="Электрокипятильник Animo WKT-D 20N VA" data-r1-topic="equipment" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/production-equipment/restaurant-equipment/ruchnoy-mikser-robot-coupe-mini-mp-190-v-v/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-3.webp" width="600"/></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/production-equipment/restaurant-equipment/ruchnoy-mikser-robot-coupe-mini-mp-190-v-v/">Ручной миксер Robot Coupe Mini MP 190 V.V.</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 30% до 50%</dd></div><div><dt>Срок лизинга</dt><dd>13 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Ручной миксер Robot Coupe Mini MP 190 V.V." class="product-link" href="https://alafin.uz/object/production-equipment/restaurant-equipment/ruchnoy-mikser-robot-coupe-mini-mp-190-v-v/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Ручной миксер Robot Coupe Mini MP 190 V.V." class="r1-discuss" data-r1-item="Ручной миксер Robot Coupe Mini MP 190 V.V." data-r1-topic="equipment" href="#r1-enquiry">Обсудить</a></div></div>
+</article></li><li><article class="product">
+<a aria-hidden="true" class="product-picture" href="https://alafin.uz/object/production-equipment/woodworking/lizing-derevoobrabatyvayushchego-oborudovaniya-po-vashemu-zaprosu/" tabindex="-1"><img alt="" class="presentation-product-image" decoding="async" height="400" src="r1-assets/model-2-4.webp" width="600"/><span class="presentation-example">Пример станка</span><span class="r1-example">Пример имущества</span></a><p class="stock">Под заказ</p><a class="product-title" href="https://alafin.uz/object/production-equipment/woodworking/lizing-derevoobrabatyvayushchego-oborudovaniya-po-vashemu-zaprosu/">Лизинг деревообрабатывающего оборудования по вашему запросу</a>
+<div class="product-details"><dl><div><dt>Авансовый платеж</dt><dd>от 20%</dd></div><div><dt>Срок лизинга</dt><dd>от 13 до 60 месяцев</dd></div><div><dt>Валюта</dt><dd>UZS</dd></div></dl><div class="r1-product-actions"><a aria-label="Открыть карточку: Лизинг деревообрабатывающего оборудования по вашему запросу" class="product-link" href="https://alafin.uz/object/production-equipment/woodworking/lizing-derevoobrabatyvayushchego-oborudovaniya-po-vashemu-zaprosu/">Открыть карточку <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a aria-label="Обсудить лизинг: Лизинг деревообрабатывающего оборудования по вашему запросу" class="r1-discuss" data-r1-item="Лизинг деревообрабатывающего оборудования по вашему запросу" data-r1-topic="equipment" href="#r1-enquiry">Обсудить</a></div></div>
 </article></li></ul></div>
 </div>
 </section>
 <section class="section shell" id="news">
-<div class="section-head"><h2>Новости</h2><div class="cluster"><button class="section-link" data-dialog="subscribe" type="button">Подписаться<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M3 6h18v12H3zm0 1 9 6 9-6"></path></svg></button><a class="section-link" href="https://alafin.uz/news/">Все новости<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></div></div>
-<div class="news-grid"><article class="r1-story"><a href="https://alafin.uz/news/news-company/asset-leasing-and-finance-continues-growth-q2-2026/"><img alt="" class="" decoding="async" height="400" src="r1-assets/report.webp" width="600"/><span><time datetime="2026-07-30">30 июля 2026</time><h3>Финансовая отчётность за II квартал 2026 года</h3><span aria-hidden="true">↗</span></span></a></article><article class="r1-story"><a href="https://alafin.uz/news/news-company/alafin-posetila-oilgas-i-power-uzbekistan-2026-lizing-oborudovaniya/"><img alt="" class="" decoding="async" height="400" src="r1-assets/energy.webp" width="600"/><span><time datetime="2026-05-14">14 мая 2026</time><h3>ALAFIN на выставках для энергетики и промышленности</h3><span aria-hidden="true">↗</span></span></a></article><article class="r1-story"><a href="https://alafin.uz/news/news-company/alafin-posetila-vystavku-innoprom-tsentralnaya-aziya/"><img alt="" class="" decoding="async" height="400" src="r1-assets/expo.webp" width="600"/><span><time datetime="2026-05-09">9 мая 2026</time><h3>ALAFIN на выставке «ИННОПРОМ. Центральная Азия»</h3><span aria-hidden="true">↗</span></span></a></article></div>
+<div class="section-head"><h2>Новости ALAFIN</h2><div class="cluster"><button class="section-link" data-dialog="subscribe" type="button">Подписаться<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M3 6h18v12H3zm0 1 9 6 9-6"></path></svg></button><a class="section-link" href="https://alafin.uz/news/">Все новости<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></div></div>
+<div class="news-grid"><article class="r1-story"><a href="https://alafin.uz/news/news-company/asset-leasing-and-finance-continues-growth-q2-2026/"><img alt="" class="" decoding="async" height="400" src="r1-assets/report.webp" width="600"/><span><time datetime="2026-07-30"><span class="edition-news-type">Отчётность · </span>30 июля 2026</time><h3>Финансовая отчётность за II квартал 2026 года</h3><span aria-hidden="true">↗</span></span></a></article><article class="r1-story"><a href="https://alafin.uz/news/news-company/alafin-posetila-oilgas-i-power-uzbekistan-2026-lizing-oborudovaniya/"><img alt="" class="" decoding="async" height="400" src="r1-assets/energy.webp" width="600"/><span><time datetime="2026-05-14">14 мая 2026</time><h3>ALAFIN на выставках для энергетики и промышленности</h3><span aria-hidden="true">↗</span></span></a></article><article class="r1-story"><a href="https://alafin.uz/news/news-company/alafin-posetila-vystavku-innoprom-tsentralnaya-aziya/"><img alt="" class="" decoding="async" height="400" src="r1-assets/expo.webp" width="600"/><span><time datetime="2026-05-09">9 мая 2026</time><h3>ALAFIN на выставке «ИННОПРОМ. Центральная Азия»</h3><span aria-hidden="true">↗</span></span></a></article></div>
 <button class="button outline more-news" hidden="" type="button">Показать ещё <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"></path></svg></button>
 </section>
 <section class="section section-tint suppliers" id="suppliers">
@@ -958,16 +950,15 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 </div>
 <img alt="" class="" decoding="async" height="400" src="r1-assets/supplier.webp" width="600"/>
 </div>
-
-<div class="section-head"><h2>Наши поставщики</h2><a class="section-link" href="https://alafin.uz/company/partners/">Все поставщики<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></div>
+<div class="section-head"><h2>Наши поставщики</h2><a class="section-link" href="https://alafin.uz/company/partners/">Найти поставщика <span aria-hidden="true">↗</span></a></div>
 <ul class="supplier-grid" id="supplier-rail"><li><a class="" href="https://alafin.uz/company/partners/sima/">SIMA<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/dip-avtomotors/">DIP Avtomotors<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/hyundai-toshkent-city/">Hyundai Toshkent City<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/ezotek/">EZOTEK<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/changan-sergeli/">Changan Sergeli<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/olam-avto/">Olam Avto<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/lux-auto-motors/">Lux Auto Motors<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/uchtepa-avtosavdo/">Uchtepa Avtosavdo<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/solar-nature/">Solar Nature<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/precision-technology/">Precision Technology<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/zoomlion/">Zoomlion<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/natsproektstroy/">Нацпроектстрой<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/chery-tashkent-chilanzar/">Chery Ташкент Чиланзар<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/energy-eco-sources/">Energy Eco Sources<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/nura-group/">Nura Group<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/aksa-power/">Aksa Power<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/tatneft/">Татнефть<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/uzbekskiy-kombinat-tekhnologicheskikh-metallov/">Узбекский комбинат технологических металлов<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/psm-avtosavdo/">PSM-Avtosavdo<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li><li><a class="" href="https://alafin.uz/company/partners/uzpromstroybank/">Узпромстройбанк<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"></path></svg></a></li></ul>
 </div>
 </section>
 <section class="section shell" id="consultation">
 <div class="r1-consultation">
-<div class="r1-consult-copy">
-<h2 id="r1-consult-title">Обсудим вашу задачу</h2>
-<p>Выберите тему. Специалист сориентирует по условиям и документам.</p>
+<div class="r1-consult-copy"><h3>Связаться напрямую</h3>
+
+<p>Подскажем, какое имущество можно оформить и какие документы понадобятся.</p>
 <figure>
 <img alt="Иллюстрация обсуждения лизинга автомобиля" class="" decoding="async" height="590" src="r1-assets/consult.webp" width="1150"/>
 </figure>
@@ -977,8 +968,8 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <a class="r1-all-contacts" href="https://alafin.uz/contacts/">Все контакты <span aria-hidden="true">↗</span></a>
 </div>
 </div>
-<form aria-labelledby="r1-consult-title" class="r1-enquiry" id="r1-enquiry" method="dialog" novalidate="">
-<p class="r1-demo">Демонстрационная форма</p>
+<form aria-labelledby="r1-consult-title" class="r1-enquiry" id="r1-enquiry" method="dialog" novalidate=""><h2 id="r1-consult-title" tabindex="-1">Консультация по лизингу</h2>
+<p class="r1-demo">Демонстрационная форма. Данные остаются в макете.</p>
 <div class="r1-control">
 <label for="r1-topic">Предмет лизинга</label>
 <select aria-describedby="r1-topic-error" id="r1-topic" name="subject" required="">
@@ -1002,6 +993,11 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <p class="r1-field-error" hidden="" id="r1-phone-error">Введите номер с кодом страны.</p>
 </div>
 </div>
+<details class="r1-question">
+<summary>Добавить вопрос</summary>
+<label class="r1-visually-hidden" for="r1-question">Ваш вопрос</label>
+<textarea id="r1-question" name="question" placeholder="Например, какие документы нужны для этой модели?" rows="2"></textarea>
+</details>
 <div class="r1-actions">
 <button class="r1-button r1-solid" type="submit">Проверить данные <span aria-hidden="true">→</span></button>
 <a class="section-link" href="https://alafin.uz/contacts/">Связаться с ALAFIN <span aria-hidden="true">↗</span></a>
@@ -1009,65 +1005,12 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <p class="r1-result" hidden="" role="status">Поля заполнены. Для консультации воспользуйтесь контактами ALAFIN.</p>
 </form>
 </div>
-</section><script>(() => {
-  const form = document.querySelector('#r1-enquiry');
-  const topic = form.elements.subject;
-  const item = form.elements.namedItem('item');
-  const name = form.elements.name;
-  const phone = form.elements.phone;
-  const itemRow = document.querySelector('#r1-item-row');
-  const result = form.querySelector('.r1-result');
-
-  function markField(field, invalid) {
-    if (invalid) field.setAttribute('aria-invalid', 'true');
-    else field.removeAttribute('aria-invalid');
-    document.getElementById(field.getAttribute('aria-describedby')).hidden = !invalid;
-  }
-
-  document.querySelectorAll('[data-r1-topic]').forEach(link => {
-    link.addEventListener('click', event => {
-      if (event.altKey || event.ctrlKey || event.shiftKey || event.metaKey) return;
-      topic.value = link.dataset.r1Topic;
-      item.value = link.dataset.r1Item;
-      itemRow.hidden = false;
-      result.hidden = true;
-      markField(topic, false);
-      requestAnimationFrame(() => topic.focus({preventScroll: true}));
-    });
-  });
-
-  topic.addEventListener('change', () => {
-    item.value = '';
-    itemRow.hidden = true;
-  });
-
-  for (const field of [topic, name, phone]) {
-    field.addEventListener('input', () => markField(field, false));
-  }
-  form.addEventListener('input', () => {
-    result.hidden = true;
-  });
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    const digits = phone.value.replace(/\D/g, '');
-    const check = [
-      [topic, !topic.value],
-      [name, !name.value.trim()],
-      [phone, digits.length < 9 || digits.length > 15],
-    ];
-    for (const [field, invalid] of check) markField(field, invalid);
-    const firstError = check.find(([, invalid]) => invalid);
-    result.hidden = Boolean(firstError);
-    if (firstError) firstError[0].focus();
-  });
-})();
-</script>
+</section>
 </main>
 <footer class="site-footer" id="contacts">
 <div class="shell footer-top"><a aria-label="ALAFIN, главная" class="brand" href="#top"><img alt="" class="brand-symbol" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAuNDQgNDUwIiB3aWR0aD0iNDMwLjQ0IiBoZWlnaHQ9IjQ1MCI+Cjx0aXRsZT7QpNC40YDQvNC10L3QvdGL0Lkg0LfQvdCw0LogQUxBRklOLlVaINGBINGA0LDQstC90L7QvNC10YDQvdC+0Lkg0LzQsNGC0L7QstC+0Lkg0LzQtdGC0LDQu9C70LjRh9C10YHQutC+0Lkg0YTQsNC60YLRg9GA0L7QuTwvdGl0bGU+CjxkZWZzPgogIDxwYXR0ZXJuIGlkPSJnb2xkLWJydXNoIiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iNyIgZmlsbD0iI0VEQzIyNiIvPgogICAgPHBhdGggZD0iTTAgLjdIMjAgTTAgMi44SDIwIE0wIDUuMkgyMCIgc3Ryb2tlPSIjOUM3RjE5IiBzdHJva2Utb3BhY2l0eT0iLjI1IiBzdHJva2Utd2lkdGg9Ii40MiIvPgogICAgPHBhdGggZD0iTTAgMS43SDIwIE0wIDQuMUgyMCBNMCA2LjVIMjAiIHN0cm9rZT0iI0JFQTEyOSIgc3Ryb2tlLW9wYWNpdHk9Ii4xNSIgc3Ryb2tlLXdpZHRoPSIuMjYiLz4KICA8L3BhdHRlcm4+CiAgPHBhdHRlcm4gaWQ9InJlZC1icnVzaCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIGZpbGw9IiNDNjNDMjkiLz4KICAgIDxwYXRoIGQ9Ik0wIC43SDIwIE0wIDIuOEgyMCBNMCA1LjJIMjAiIHN0cm9rZT0iIzg3MjgxOSIgc3Ryb2tlLW9wYWNpdHk9Ii4yMyIgc3Ryb2tlLXdpZHRoPSIuNDIiLz4KICAgIDxwYXRoIGQ9Ik0wIDEuN0gyMCBNMCA0LjFIMjAgTTAgNi41SDIwIiBzdHJva2U9IiNBNTM0MjUiIHN0cm9rZS1vcGFjaXR5PSIuMTUiIHN0cm9rZS13aWR0aD0iLjI2Ii8+CiAgPC9wYXR0ZXJuPgo8L2RlZnM+CjxwYXRoIGZpbGw9InVybCgjZ29sZC1icnVzaCkiIGQ9Ik0yMTIuNiAxNTkuNTljLTc1LjY3LDg5Ljg0IC0xMzUuODcsMTgxLjY0IC0xOTAuMjIsMjkwLjEgNDYuNSwtMTc5Ljc4IDE0OS4yOSwtMzU0LjMxIDIzNC45MiwtNDQ5LjY5IC01LjE5LDEzNC4wNSAxNC4yMywyMzMuODEgOTAuMTIsMzI5LjA5IC02Ni45NCwtMzIuNzIgLTExOC44NSwtMTEyLjc5IC0xMzQuODIsLTE2OS41eiIvPgo8cGF0aCBmaWxsPSJ1cmwoI3JlZC1icnVzaCkiIGQ9Ik00MzAuNDQgMjAxLjMxYy0yNi45OSwzOS4xNSAtMTAyLjIzLDc2LjA0IC0xOTQuNzIsOTEuMjUgLTEyMS41MSwxOS45OSAtMjI2LjgzLC00Ljk4IC0yMzUuMTksLTU1Ljc3IC01LjgyLC0zNS4zNiAzNi44OSwtNzMuOTEgMTA0LjM3LC0xMDAuODMgLTM3LjExLDIyLjMxIC01OC4yMSw0OC42NyAtNTQuMTUsNzMuMzggNy44Nyw0Ny44MSAxMDcuMDIsNzEuMzIgMjIxLjQxLDUyLjUgNjYuNjIsLTEwLjk2IDEyMy43NCwtMzMuODcgMTU4LjI3LC02MC41NHoiLz4KPC9zdmc+"/><svg aria-label="alafin.uz" class="brand-wordmark" focusable="false" role="img" viewBox="40 442 304 76" xmlns="http://www.w3.org/2000/svg"><path class="brand-letters" d="M76.86 514.34c-0.1,-5.31 0.8,-14.81 2,-20.5l5.41 -27.28c-3.01,-1.2 -7.91,-2 -12.82,-2 -21.04,0 -28.45,21.11 -28.45,35.88 0,8.6 3.51,14.71 10.62,14.71 3.91,0 8.62,-2.51 12.52,-9.02l0.3 0c-0.1,2.9 -0.3,5.61 -0.4,8.22l10.82 0zm-9.52 -23.99c-1.8,8.88 -5.01,14.48 -8.42,14.48 -3.11,0 -3.71,-3.09 -3.71,-7.38 0.1,-7.2 4.51,-23.48 12.72,-23.48 0.7,0 1.6,0.1 2.6,0.3l-3.21 16.08zm29.15 23.99l13.22 -69.33 -12.52 0 -13.22 69.33 12.52 0zm44.78 0c-0.1,-5.31 0.8,-14.81 2,-20.5l5.41 -27.28c-3.01,-1.2 -7.91,-2 -12.82,-2 -21.04,0 -28.45,21.11 -28.45,35.88 0,8.6 3.51,14.71 10.62,14.71 3.91,0 8.62,-2.51 12.52,-9.02l0.3 0c-0.1,2.9 -0.3,5.61 -0.4,8.22l10.82 0zm-9.52 -23.99c-1.8,8.88 -5.01,14.48 -8.42,14.48 -3.11,0 -3.71,-3.09 -3.71,-7.38 0.1,-7.2 4.51,-23.48 12.72,-23.48 0.7,0 1.6,0.1 2.6,0.3l-3.21 16.08zm31.06 23.99l7.61 -40.17 11.22 0 -7.71 40.17 12.52 0 9.32 -48.99 -23.64 0 0.3 -1.7c0.8,-5.01 3.61,-9.42 10.92,-9.42 4.11,0 7.01,0.8 9.12,1.6l3.01 -9.62c-2.31,-1.1 -6.61,-2 -11.72,-2 -16.93,0 -22.44,11.72 -23.74,18.73l-0.4 2.41 -6.61 0 -1.6 8.81 6.61 0 -7.71 40.17 12.52 0zm45.2 0l4.93 -25.95c1.8,-9.32 5.69,-13.63 8.6,-13.63 2.1,0 3.09,1.6 3.09,3.91 0,1.9 -0.3,3.51 -0.6,5.21l-5.8 30.45 12.51 0 5.61 -29.75c0.7,-3.41 1.2,-6.41 1.2,-9.32 0,-5.91 -2.6,-10.72 -9.52,-10.72 -5.29,0 -9.8,2.5 -13.19,7.11l-0.2 0 0.5 -6.31 -10.74 0c-0.7,4.61 -1.5,10.22 -2.6,15.93l-6.31 33.06 12.52 0zm85.74 -48.99l-5.21 28.35c-1.4,7.01 -4.61,11.22 -7.81,11.22 -2.1,0 -3.01,-1.5 -3.01,-3.91 0,-2.3 0.4,-4.81 0.9,-7.81l5.31 -27.85 -12.52 0 -5.31 28.35c-0.7,3.71 -1.2,7.01 -1.2,10.12 0,6.41 2.81,11.32 9.32,11.32 4.61,0 9.12,-2.31 12.72,-7.51l0.2 0.2 -0.4 6.51 10.82 0c0.6,-4.71 1.3,-10.22 2.5,-16.03l6.21 -32.96 -12.52 0zm9.32 48.99l29.35 0 2 -10.32 -16.13 0 0 -0.2c1.8,-2.1 3.21,-3.71 7.41,-9.52l13.92 -19.84 1.5 -9.12 -27.45 0 -2 10.32 14.43 0 -0.1 0.2c-3.01,3.41 -3.81,4.51 -7.21,9.32l-14.43 20.74 -1.3 8.42z" fill="currentColor"></path><path class="brand-domain-dot" d="M248.67 515.14c4.41,0 8.32,-3.61 8.32,-9.42 0,-4.61 -2.61,-8.01 -7.51,-8.01 -4.41,0 -8.11,4.61 -8.11,9.32 0,4.71 2.6,8.11 7.21,8.11l0.1 0z" fill="#C63C29"></path></svg></a><div class="footer-columns"><div class="footer-contacts"><h3>Связаться с нами</h3>
 <a class="" href="tel:+998901114020">+998 90 111 4020</a><a class="" href="tel:+998785554020">+998 78 555 4020</a><a class="" href="mailto:info@alafin.uz">info@alafin.uz</a>
-<address>Узбекистан, Ташкент, Мирабадский район, ССГ Салар, ул. Ойбек, 44, 100044</address><button class="section-link" data-dialog="callback" type="button">Заказать звонок<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></button></div><div class="footer-group"><h3>О лизинге</h3><ul><li><a class="" href="https://alafin.uz/leasing/leasing_advantages/">Преимущества лизинга</a></li><li><a class="" href="https://alafin.uz/leasing/chto-mozhno-kupit-v-lizing/">Что можно купить в лизинг</a></li><li><a class="" href="https://alafin.uz/leasing/usloviya-lizinga/">Условия лизинга</a></li><li><a class="" href="https://alafin.uz/leasing/physical-persons/">Лизинг для физических лиц</a></li><li><a class="" href="https://alafin.uz/leasing/legal-entity/">Лизинг для юридических лиц</a></li></ul></div><div class="footer-group"><h3>Необходимые документы</h3><ul><li><a class="" href="https://alafin.uz/leasing/physical-persons/documents/">Для физических лиц</a></li><li><a class="" href="https://alafin.uz/leasing/legal-entity/documents/">Для юридических лиц</a></li></ul></div><div class="footer-group"><h3>Компания</h3><ul><li><a class="" href="https://alafin.uz/company/">О компании</a></li><li><a class="" href="https://alafin.uz/news/">Новости</a></li><li><a class="" href="https://alafin.uz/contacts/requisites/">Реквизиты</a></li><li><a class="" href="https://alafin.uz/contacts/">Контакты</a></li><li><a href="https://alafin.uz/company/docs/financial/">Финансовая отчётность</a></li><li><a href="https://alafin.uz/company/suppliers/">Поставщикам</a></li></ul></div>
-
+<address>Узбекистан, Ташкент, Мирабадский район, ССГ Салар, ул. Ойбек, 44, 100044</address><button class="section-link" data-dialog="callback" type="button">Заказать звонок<svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></button></div><div class="footer-group"><details open=""><summary>О лизинге</summary><ul><li><a class="" href="https://alafin.uz/leasing/leasing_advantages/">Преимущества лизинга</a></li><li><a class="" href="https://alafin.uz/leasing/chto-mozhno-kupit-v-lizing/">Что можно купить в лизинг</a></li><li><a class="" href="https://alafin.uz/leasing/usloviya-lizinga/">Условия лизинга</a></li><li><a class="" href="https://alafin.uz/leasing/physical-persons/">Лизинг для физических лиц</a></li><li><a class="" href="https://alafin.uz/leasing/legal-entity/">Лизинг для юридических лиц</a></li></ul></details></div><div class="footer-group"><details open=""><summary>Необходимые документы</summary><ul><li><a class="" href="https://alafin.uz/leasing/physical-persons/documents/">Для физических лиц</a></li><li><a class="" href="https://alafin.uz/leasing/legal-entity/documents/">Для юридических лиц</a></li></ul></details></div><div class="footer-group"><details open=""><summary>Компания</summary><ul><li><a class="" href="https://alafin.uz/company/">О компании</a></li><li><a class="" href="https://alafin.uz/news/">Новости</a></li><li><a class="" href="https://alafin.uz/contacts/requisites/">Реквизиты</a></li><li><a class="" href="https://alafin.uz/contacts/">Контакты</a></li><li><a href="https://alafin.uz/company/docs/financial/">Финансовая отчётность</a></li><li><a href="https://alafin.uz/company/suppliers/">Поставщикам</a></li></ul></details></div>
 </div></div>
 <div class="footer-end shell"><span>© 2026 Все права защищены.</span><div class="footer-meta">
 <button data-print="" type="button">Версия для печати</button>
@@ -1076,7 +1019,7 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <nav aria-label="Быстрые действия" class="mobile-dock">
 <button aria-controls="nav-dialog" aria-expanded="false" data-nav="2" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"></path></svg>Каталог</button>
 <button aria-controls="nav-dialog" aria-expanded="false" data-nav="0" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zm8 0v5h4M9 12h6m-6 4h6"></path></svg>Условия</button>
-<button class="mobile-apply" data-dialog="apply" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M11 20H5V4h10l3 3v3m-9 3h4m4 5 4-5-2-2-5 5-1 4z"></path></svg>Заявка</button>
+<button class="mobile-apply" data-r1-open="form" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M11 20H5V4h10l3 3v3m-9 3h4m4 5 4-5-2-2-5 5-1 4z"></path></svg>Заявка</button>
 <button aria-controls="nav-dialog" aria-expanded="false" data-nav="menu" type="button"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"></path></svg>Меню</button>
 </nav>
 <dialog class="nav-dialog" id="nav-dialog"><div class="nav-panel-shell">
@@ -1154,11 +1097,6 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
       const utility = [...document.querySelectorAll('.utility nav a')].map(a => ({
         label: a.textContent, href: a.href, children: [],
       }));
-      utility.splice(1, 0, {
-        label: 'Финансовая отчётность',
-        href: document.querySelector('.report').href,
-        children: [],
-      });
       utility.forEach(child => links.append(routeRow(child)));
     }
     heading.focus({preventScroll: true});

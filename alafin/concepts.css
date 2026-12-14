@@ -1,0 +1,658 @@
+/* Brand colors connect the concepts. Composition and hierarchy belong to each page. */
+.alafin-review {
+  --ink: var(--al-ink);
+  --muted: var(--al-muted);
+  --red: var(--al-red);
+  --yellow: var(--al-yellow);
+  --line: var(--al-line);
+  --wash: var(--al-wash);
+  background: var(--al-white);
+  color: var(--al-ink);
+}
+.alafin-review .site-footer {
+  background: var(--al-white);
+  border-color: var(--al-line);
+}
+.alafin-review .edition-news-type {
+  color: var(--al-red);
+  font-size: 12px;
+  font-weight: 700;
+}
+.alafin-review .site-header .utility nav a {
+  white-space: nowrap;
+}
+
+.plata-drive.alafin-review .drive-hero {
+  background: var(--al-ink);
+}
+.plata-drive.alafin-review .drive-hero-copy h1 {
+  max-width: 14ch;
+}
+.plata-drive .drive-hero-secondary {
+  padding: 10px 14px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ffffffa0;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+.plata-drive .drive-hero-secondary:hover {
+  background: #ffffff22;
+}
+.plata-drive .drive-hero-quiet {
+  margin-inline-start: 3px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+}
+.plata-drive .drive-about .section-link {
+  display: inline-flex;
+  margin: 12px 0 0;
+  min-height: 32px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 690;
+  color: var(--al-red);
+}
+.plata-drive .plata-car-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 14px 0 36px;
+}
+.plata-drive .plata-car-paths a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 88px;
+  padding: 9px 16px;
+  background: var(--al-wash);
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--al-ink);
+}
+.plata-drive .plata-car-paths a:hover {
+  box-shadow: inset 0 0 0 1px var(--al-red);
+}
+.plata-drive .plata-car-paths a > span:not([aria-hidden]) { flex: 1; min-width: 0; }
+.plata-drive .plata-car-paths img { width: clamp(67px, 16vw, 134px); height: auto; border-radius: 6px; }
+.plata-drive .plata-car-paths small { display: block; color: var(--al-muted); margin-bottom: 3px; }
+.plata-drive .plata-car-paths strong { font-size: clamp(16px, 2vw, 24px); line-height: 1.12; }
+.plata-drive .plata-car-paths [aria-hidden] { color: var(--al-red); }
+.plata-drive.alafin-review :is(#company, #news) { background: var(--al-wash); }
+.plata-drive.alafin-review .drive-feature { background: var(--al-wash); }
+.plata-drive.alafin-review .drive-feature-image {
+  background: radial-gradient(ellipse at center, #fff 20%, var(--al-wash) 78%);
+}
+.plata-drive.alafin-review .drive-report {
+  background: linear-gradient(130deg, var(--al-line), var(--al-wash) 80%);
+}
+.plata-drive.alafin-review .drive-hero-card .drive-hero-copy { isolation: isolate; }
+.plata-drive.alafin-review .mobile-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .72fr);
+  grid-template-areas: "copy art";
+  align-items: center;
+  min-height: 0;
+  border-radius: 16px;
+  padding: 12px;
+  gap: 8px;
+  background: var(--al-ink);
+  margin-top: 9px;
+}
+.plata-drive.alafin-review .mobile-feature > img {
+  grid-area: art;
+  inset: auto;
+  position: relative;
+  width: 100%;
+  height: auto;
+  border-radius: 9px;
+  mask-image: none;
+  object-fit: contain;
+}
+.plata-drive.alafin-review .mobile-feature .feature-copy {
+  grid-area: copy;
+  position: relative;
+  padding: 0;
+  inset: auto;
+}
+.plata-drive.alafin-review .mobile-feature h3 { font-size: clamp(15px, 4.5vw, 22px); line-height: 1.13; }
+.plata-drive .mobile-card img { object-fit: contain; }
+@media (max-width: 620px) {
+  .plata-drive .drive-hero-secondary { min-height: 42px; padding-inline: 10px; }
+  .plata-drive .drive-hero-quiet { margin-left: 0; }
+  .plata-drive .plata-car-paths { grid-template-columns: 1fr; gap: 7px; margin-bottom: 24px; }
+  .plata-drive .plata-car-paths a { min-height: 63px; padding: 8px 13px; }
+  .plata-drive .plata-car-paths small { margin-bottom: 2px; }
+  .plata-drive .drive-feature-copy { padding-block: 16px; }
+  .plata-drive .drive-feature-image img { max-height: 230px; object-fit: contain; }
+}
+
+.advance-concept.alafin-review {
+  --advance-paper: var(--al-white);
+  --advance-wash: var(--al-wash);
+  --advance-link: var(--al-red);
+}
+.advance-concept.alafin-review .advance-hero-card {
+  background: var(--al-red);
+  color: var(--al-white);
+}
+.advance-concept .advance-hero-card .advance-hero-copy {
+  max-width: 44rem;
+}
+.advance-concept .advance-hero-card h1 {
+  max-width: 13ch;
+  text-wrap: balance;
+}
+.advance-concept .advance-hero-card .advance-hero-copy p { color: var(--al-white); }
+.advance-concept .advance-hero-card .advance-hero-art {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2px;
+  padding: 24px 4.5% 22px 2%;
+  background: transparent;
+  min-height: 0;
+}
+.advance-concept .advance-hero-card .advance-hero-art img {
+  position: relative;
+  width: min(100%, 640px);
+  height: auto;
+  object-fit: contain;
+  transform: none;
+  mask-image: none;
+  filter: drop-shadow(0 14px 15px #1a1a1a45);
+}
+.advance-concept .advance-hero-card .advance-hero-art::after { display: none; }
+.advance-concept .advance-hero-card figcaption {
+  position: relative;
+  inset: auto;
+  font-size: clamp(20px, 2vw, 31px);
+  text-shadow: none;
+  color: var(--al-white);
+  margin-bottom: -.3em;
+}
+.advance-asset-scope {
+  text-align: center;
+  color: var(--al-white);
+  font-weight: 650;
+  font-size: clamp(13px, 1.3vw, 16px);
+}
+.advance-concept.alafin-review .advance-light {
+  background: var(--al-white);
+  color: var(--al-ink);
+}
+.advance-concept .advance-company {
+  background: var(--al-wash);
+}
+.advance-concept.alafin-review .advance-final { background: var(--al-red); }
+.advance-concept.alafin-review .advance-final .advance-help { background: #1a1a1a14; }
+.advance-concept .advance-final p, .advance-concept .advance-help button { color: var(--al-white); }
+.advance-concept.alafin-review .advance-story:first-child {
+  background: var(--al-wash);
+  border-color: var(--al-line);
+}
+.advance-concept .advance-story .edition-news-type {
+  display: block;
+}
+@media (max-width: 650px) {
+  .advance-concept .advance-hero-card .advance-hero-art {
+    aspect-ratio: auto;
+    padding: 16px 16px 12px;
+  }
+  .advance-concept .advance-hero-card .advance-hero-art img { max-height: 234px; }
+  .advance-concept .advance-hero-card figcaption { font-size: 18px; }
+  .advance-concept .advance-hero-card .advance-asset-scope { font-size: 13px; }
+  .advance-concept .advance-hero-card .advance-hero-links a { min-height: 44px; }
+  .advance-concept.alafin-review .footer-columns > :nth-child(2) { grid-row: auto; }
+}
+@media (max-width: 620px) {
+  .alafin-review .site-footer .footer-columns { grid-template-columns: 1fr; gap: 1px; }
+}
+
+.alfa-portfolio.alafin-review {
+  --alfa-link: var(--al-red);
+  --alfa-paper: var(--al-white);
+  --alfa-wash: var(--al-wash);
+}
+.alfa-portfolio.alafin-review .alfa-tone-auto,
+.alfa-portfolio.alafin-review #collection-auto {
+  --plate: var(--al-red);
+  --tone: var(--al-red);
+  --tone-strong: var(--al-red);
+  --tone-soft: var(--al-red-soft);
+  --alfa-plate-ink: var(--al-white);
+}
+.alfa-portfolio.alafin-review .alfa-tone-construction,
+.alfa-portfolio.alafin-review #collection-construction {
+  --plate: var(--al-yellow);
+  --tone: var(--al-yellow);
+  --tone-strong: var(--al-yellow);
+  --tone-soft: color-mix(in srgb, var(--al-yellow) 17%, white);
+  --alfa-plate-ink: var(--al-ink);
+}
+.alfa-portfolio.alafin-review .alfa-tone-equipment,
+.alfa-portfolio.alafin-review #collection-equipment {
+  --plate: var(--al-gray);
+  --tone: var(--al-gray);
+  --tone-strong: var(--al-gray);
+  --tone-soft: var(--al-wash);
+  --alfa-plate-ink: var(--al-ink);
+}
+.alfa-portfolio.alafin-review .alfa-poster {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  color: var(--alfa-plate-ink);
+  background: var(--plate);
+  min-width: 0;
+  min-height: 0;
+  align-items: stretch;
+}
+.alfa-portfolio.alafin-review .alfa-poster .alfa-poster-copy {
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: auto;
+  min-width: 0;
+  padding: clamp(14px, 2.1vw, 30px) clamp(14px, 2.1vw, 30px) 4px;
+}
+.alfa-portfolio.alafin-review .alfa-poster h2 {
+  font-size: clamp(26px, 3.4vw, 52px);
+  line-height: 1;
+  color: inherit;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  max-width: 12ch;
+  letter-spacing: -.063em;
+}
+.alfa-portfolio.alafin-review .alfa-poster-copy p {
+  display: block;
+  max-width: 27ch;
+  margin: 10px 0 9px;
+}
+.alfa-portfolio.alafin-review .alfa-poster-action {
+  margin-top: auto;
+  min-height: 42px;
+  background: var(--al-white);
+  color: var(--al-ink);
+}
+.alfa-portfolio.alafin-review .alfa-poster :focus-visible,
+.alfa-portfolio.alafin-review .alfa-poster:focus-visible {
+  outline-color: var(--al-ink);
+}
+.alfa-portfolio.alafin-review .alfa-poster .alfa-poster-media {
+  grid-row: 2;
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  height: auto;
+  inset: auto;
+  overflow: visible;
+  aspect-ratio: 1.6;
+  align-self: end;
+}
+.alfa-portfolio.alafin-review .alfa-poster .alfa-poster-media::after { content: none; }
+.alfa-portfolio.alafin-review .alfa-poster .alfa-poster-media img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-position: 50% 100%;
+  padding: 4px 8px 9px;
+  filter: drop-shadow(0 8px 8px #1a1a1a30);
+}
+.alfa-portfolio.alafin-review .alfa-collection-nav {
+  position: static;
+  background: transparent;
+  padding-top: 0;
+}
+.alfa-portfolio.alafin-review .alfa-collection-nav [aria-current] {
+  background: var(--plate);
+  color: var(--alfa-plate-ink);
+  border-color: var(--plate);
+}
+.alfa-portfolio .alfa-collection-nav [aria-current] .alfa-dot {
+  background: currentColor;
+}
+.alfa-portfolio #collection-equipment .alfa-equipment-zone + .alfa-equipment-zone { margin-top: 24px; }
+.alfa-portfolio .alfa-equipment-zone > h4 { margin: 0 0 10px; font-size: clamp(17px, 2vw, 25px); }
+.alfa-portfolio .alfa-wood .alfa-offer-grid { grid-template-columns: minmax(0, 1fr); }
+.alfa-portfolio .alfa-wood .alfa-offer {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+}
+.alfa-portfolio .alfa-kitchen .alfa-offer-grid { grid-template-columns: repeat(2,minmax(0, 1fr)); }
+.alfa-portfolio .alfa-wood .alfa-offer-image img { height: 100%; object-fit: contain; }
+.alfa-portfolio .alfa-wood .alfa-offer-copy { padding: clamp(14px, 3vw, 36px); }
+.alfa-portfolio.alafin-review .alfa-offer-copy .alfa-offer-type { color: var(--al-muted); }
+.alfa-portfolio.alafin-review .alfa-offer-image-example { background: var(--al-red-soft); }
+.alfa-portfolio.alafin-review .alfa-offer-image-example img { object-fit: contain; }
+.alfa-portfolio.alafin-review :is(.company-report, .partner-panel) { background: var(--al-ink); }
+.alfa-portfolio.alafin-review .alfa-final-main { background: var(--al-red); }
+@media (max-width: 1080px) {
+  .alfa-portfolio.alafin-review .alfa-poster h2 { font-size: clamp(24px, 3.2vw, 39px); }
+}
+@media (max-width: 650px) {
+  .alfa-portfolio.alafin-review .alfa-poster:first-child { min-height: 0; }
+  .alfa-portfolio.alafin-review .alfa-poster .alfa-poster-copy {
+    padding: 13px 0 12px 13px;
+  }
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) {
+    grid-template-columns: minmax(0, 1.27fr) minmax(0, .73fr);
+    grid-template-rows: 1fr;
+  }
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) .alfa-poster-media {
+    aspect-ratio: auto;
+    grid-row: 1;
+    grid-column: 2;
+    align-self: stretch;
+  }
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) img { object-position: center 68%; }
+  .alfa-portfolio.alafin-review .alfa-poster h2 { font-size: clamp(20px, 6vw, 32px); }
+  .alfa-portfolio.alafin-review .alfa-poster:first-child h2 { font-size: clamp(29px, 8vw, 47px); }
+  .alfa-portfolio.alafin-review .alfa-poster:first-child .alfa-poster-media { aspect-ratio: 2; }
+  .alfa-portfolio.alafin-review .alfa-poster:first-child .alfa-poster-copy { padding-top: 17px; padding-bottom: 3px; }
+  .alfa-portfolio.alafin-review .alfa-poster-copy p { font-size: 13px; margin-block: 5px 7px; }
+  .alfa-portfolio.alafin-review .alfa-poster-action { min-height: 38px; padding-block: 5px; }
+  .alfa-portfolio #collection-equipment .alfa-offer-grid { grid-template-columns: 1fr; }
+  .alfa-portfolio .alfa-wood .alfa-offer { display: block; }
+  .alfa-portfolio #collection-equipment .alfa-wood .alfa-offer-image { position: relative; width: auto; }
+  .alfa-portfolio .alfa-wood .alfa-offer-copy { padding: 11px 13px 12px; }
+}
+@media (max-width: 365px) {
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr);
+  }
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) h2 { font-size: 19px; }
+}
+
+.r1-concept.alafin-review {
+  --r1-yellow: var(--al-yellow);
+  --r1-tint: var(--al-wash);
+  --r1-red: var(--al-red);
+}
+.r1-concept.alafin-review .r1-banner { background: var(--al-yellow); }
+.r1-concept.alafin-review .r1-solid { background: var(--al-ink); }
+.r1-concept.alafin-review .r1-banner-copy h1 { max-width: 14ch; }
+.r1-concept.alafin-review .r1-banner-copy p { max-width: 42ch; }
+.r1-concept .r1-realestate {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+.r1-concept.alafin-review #catalog .catalog-toolbar {
+  margin-bottom: 8px;
+  display: flex;
+  gap: 5px 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+.r1-concept.alafin-review #catalog .product-picture { background: var(--al-wash); }
+.r1-concept.alafin-review #catalog .stock { background: var(--al-wash); color: var(--al-muted); }
+.r1-concept.alafin-review #catalog .product-link {
+  background: var(--al-wash);
+  border: 1px solid var(--al-line);
+  color: var(--al-ink);
+}
+.r1-concept.alafin-review #catalog .r1-discuss {
+  justify-content: center;
+  padding-inline: 10px;
+  border-radius: 7px;
+  color: var(--al-white);
+  background: var(--al-red);
+  text-decoration: none;
+}
+.r1-concept .r1-enquiry {
+  grid-column: 1;
+  grid-row: 1;
+}
+.r1-concept .r1-consult-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+.r1-concept .r1-consult-copy h3 { font-size: clamp(22px, 3vw, 32px); line-height: 1.08; }
+.r1-concept.alafin-review #consultation .r1-enquiry h2 {
+  font-size: clamp(25px, 3.3vw, 43px);
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  margin: 0;
+}
+.r1-concept .r1-question summary {
+  min-height: 42px;
+  color: var(--al-red);
+  font-weight: 680;
+  cursor: pointer;
+  line-height: 2.6;
+}
+.r1-concept .r1-question textarea {
+  display: block;
+  min-height: 64px;
+}
+.r1-concept .r1-enquiry input,
+.r1-concept .r1-enquiry select,
+.r1-concept .r1-enquiry textarea {
+  font-size: 16px;
+  border-color: var(--al-gray);
+}
+.r1-concept .r1-visually-hidden {
+  clip-path: inset(50%);
+  block-size: 1px;
+  inline-size: 1px;
+  overflow: hidden;
+  position: absolute;
+}
+.r1-concept.alafin-review .r1-enquiry > .r1-demo {
+  line-height: 1.2;
+  margin-top: -5px;
+}
+.r1-concept #r1-item-row textarea { min-height: 44px; }
+@media (max-width: 700px) {
+  .r1-concept.alafin-review #catalog .section-head { margin-bottom: 4px; }
+  .r1-concept.alafin-review #catalog .catalog-toolbar {
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .r1-concept.alafin-review #catalog .presentation-catalog-note {
+    margin: 0 0 4px;
+    font-size: 13px;
+  }
+  .r1-concept .r1-realestate { min-height: 37px; }
+  .r1-concept.alafin-review #catalog .product-picture img {
+    height: clamp(133px, 42vw, 185px);
+    min-height: 0;
+    object-fit: contain;
+  }
+  .r1-concept.alafin-review #catalog .product { padding: 9px 10px; }
+  .r1-concept.alafin-review #catalog .product-title { font-size: 18px; line-height: 1.13; }
+  .r1-concept.alafin-review #catalog .product dl { margin-bottom: 7px; }
+  .r1-concept.alafin-review #catalog .product dl > div { padding-block: 5px; }
+  .r1-concept.alafin-review .r1-consultation { grid-template-columns: 1fr; padding: 12px; }
+  .r1-concept .r1-consult-copy { grid-column: 1; grid-row: 2; padding: 10px 6px 3px; }
+  .r1-concept .r1-consult-copy figure { margin-top: 10px; }
+  .r1-concept.alafin-review .r1-enquiry { padding: 13px; gap: 10px; }
+  .r1-concept.alafin-review .r1-enquiry .r1-pair { gap: 9px; }
+  .r1-concept.alafin-review .r1-enquiry label { margin-block: 0 4px; }
+}
+
+.mtb-route.alafin-review {
+  --route-ink: var(--al-ink);
+  --route-white: var(--al-white);
+  --route-stone: var(--al-wash);
+  --route-line: var(--al-line);
+  --route-accent: var(--al-red);
+  --route-link: var(--al-red);
+}
+.mtb-route.alafin-review :is(.hero-panel, .hero-art) { background: var(--al-ink); }
+.mtb-route.alafin-review .hero-panel .route-label > span { background: var(--al-red); }
+.mtb-route.alafin-review .hero-panel .route-label,
+.mtb-route.alafin-review .hero-panel .hero-description { color: #F5F5F5; }
+.mtb-route.alafin-review .hero-art::after {
+  background: linear-gradient(90deg, var(--al-ink), transparent 16%);
+}
+.mtb-route.alafin-review .company-report {
+  background: var(--al-wash);
+  border-color: var(--al-line);
+}
+.mtb-route.alafin-review .route-spec {
+  margin-bottom: 1px;
+}
+.mtb-route .route-spec-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 4px;
+  color: var(--al-red);
+  font-size: 14px;
+  font-weight: 740;
+  text-underline-offset: .2em;
+}
+.mtb-route .route-continuation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--al-line);
+  border: 1px solid var(--al-line);
+  margin: -10px 0 27px;
+  border-radius: 9px;
+}
+.mtb-route .route-continuation > :is(a, button) {
+  display: grid;
+  text-align: start;
+  gap: 3px;
+  min-height: 66px;
+  padding: 9px 15px;
+  border: 0;
+  background: var(--al-white);
+  color: var(--al-ink);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.mtb-route .route-continuation > :is(a, button):hover {
+  background: var(--al-wash);
+}
+.mtb-route .route-continuation > :is(a, button) > span {
+  color: var(--al-muted);
+  font-size: 12px;
+}
+.mtb-route .route-continuation strong span { color: var(--al-red); }
+.mtb-route .route-categories-title { font-size: clamp(22px, 3vw, 33px); margin-bottom: 13px; line-height: 1.1; }
+.mtb-route.alafin-review .route-close {
+  position: relative;
+  isolation: isolate;
+  background: var(--al-ink);
+  overflow: hidden;
+}
+.mtb-route .route-close::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  inset: 32% -14% -42% 45%;
+  border-radius: 75% 0 0 0;
+  transform: rotate(-21deg);
+  border-top: 4px solid var(--al-red);
+  background: #222;
+  box-shadow: inset 0 1px 0 #9c9c9c4a;
+}
+.mtb-route.alafin-review .route-close .button.outline {
+  color: var(--al-white);
+  border-color: var(--al-gray);
+}
+.mtb-route.alafin-review .site-footer :is(h2,h3,a,button,span,p) { color: var(--al-ink); }
+.mtb-route.alafin-review .site-footer :is(a,button):hover { color: var(--al-red); }
+@media (max-width: 650px) {
+  .mtb-route.alafin-review .hero-art::after {
+    background: linear-gradient(0deg, var(--al-ink), transparent 14%);
+  }
+  .mtb-route .route-continuation { margin-block: -8px 20px; }
+  .mtb-route .route-continuation > :is(a, button) { padding: 8px 9px; }
+  .mtb-route .route-continuation strong { font-size: 13px; line-height: 1.25; }
+}
+/* Text and interactive colors on the product and navigation surfaces. */
+body.plata-drive.alafin-review[data-layout] {
+  --drive-link: var(--al-red);
+  --drive-silver: var(--al-wash);
+  --ink: var(--al-ink);
+  --muted: var(--al-muted);
+  --line: var(--al-line);
+}
+.plata-drive.alafin-review .n-dock .n-tab-apply .n-key {
+  background: transparent;
+  box-shadow: none;
+  color: var(--al-white);
+}
+.plata-drive.alafin-review .drive-story h3 { min-width: 0; overflow-wrap: anywhere; }
+.plata-drive.alafin-review .drive-story :is(h3, time) { color: var(--al-ink); }
+.plata-drive.alafin-review .drive-step a {
+  text-align: inherit;
+  justify-content: center;
+}
+.alfa-portfolio.alafin-review {
+  --alfa-warm: var(--al-wash);
+  --alfa-line: var(--al-line);
+  --alfa-ink: var(--al-ink);
+}
+.alfa-portfolio.alafin-review .alfa-offer-apply {
+  background: var(--al-wash);
+  color: var(--al-ink);
+  border-color: var(--al-line);
+}
+.alfa-portfolio.alafin-review .alfa-offer-apply:hover {
+  border-color: var(--al-red);
+  color: var(--al-red);
+}
+.alfa-portfolio.alafin-review .alfa-selection .alfa-offer-image {
+  background: var(--al-wash);
+}
+.alfa-portfolio.alafin-review .alfa-final-copy,
+.alfa-portfolio.alafin-review .alfa-story:first-child {
+  background: var(--al-red);
+  color: var(--al-white);
+  border-color: var(--al-red);
+}
+.alfa-portfolio.alafin-review .alfa-final-help { background: var(--al-wash); }
+.alfa-portfolio.alafin-review .alfa-story { border-color: var(--al-line); }
+.mtb-route.alafin-review .utility { background: var(--al-ink); }
+.mtb-route.alafin-review .route-product-visual { background: var(--al-wash); }
+.mtb-route.alafin-review .route-feature-copy p,
+.mtb-route.alafin-review .route-doc-type { color: var(--al-muted); }
+.mtb-route.alafin-review .site-footer { --route-charcoal: var(--al-ink); background: var(--al-white); }
+.r1-concept.alafin-review .footer-columns > :nth-child(2),
+.mtb-route.alafin-review .footer-columns > :nth-child(2) { grid-row: auto; }
+@media (max-width: 650px) {
+  .alfa-portfolio.alafin-review .alfa-poster:first-child .alfa-poster-media { aspect-ratio: 2.35; }
+  .alfa-portfolio.alafin-review .alfa-poster:first-child .alfa-poster-media img { object-position: center 100%; padding-bottom: 6px; }
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) .alfa-poster-action {
+    min-height: 33px;
+    padding: 5px 8px;
+  }
+  .alfa-portfolio.alafin-review .alfa-poster:not(:first-child) .alfa-poster-copy p { line-height: 1.28; }
+}
+@media (max-width: 620px) {
+  .alafin-review .alafin-step-link { text-align: left; justify-content: flex-start; }
+  .alafin-review .site-footer .footer-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+.r1-concept.alafin-review .r1-enquiry .r1-solid {
+  background: var(--al-red);
+  color: var(--al-white);
+}
+.r1-concept.alafin-review .r1-enquiry .r1-solid:hover {
+  background: var(--al-red-hover);
+}
+.alafin-review main [tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
+.alafin-review #steps .alafin-step-link {
+  text-underline-offset: .2em;
+}
