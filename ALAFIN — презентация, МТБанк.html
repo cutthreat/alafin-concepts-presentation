@@ -748,10 +748,10 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
  body #catalog .product-grid[data-pages]>li,body #supplier-rail>li{grid-area:auto!important;break-inside:avoid}
  body [data-pages]>li[inert],body [data-pages]>li[inert] *{visibility:visible}
 }
-</style><link href="mtb-assets/route.css?v=2026-12-15-sections-v4" rel="stylesheet"/><meta content="2026-12-15-sections-v4" name="alafin-preview-version"/>
-<link href="alafin/brand.css?v=2026-12-15-sections-v4" rel="stylesheet"/>
-<link href="alafin/concepts.css?v=2026-12-15-sections-v4" rel="stylesheet"/>
-<script defer="" src="alafin/interaction.js?v=2026-12-15-sections-v4"></script><link href="alafin/sections/shared.css?v=2026-12-15-sections-v4" rel="stylesheet"/><link href="alafin/sections/mtb.css?v=2026-12-15-sections-v4" rel="stylesheet"/></head>
+</style><link href="mtb-assets/route.css?v=2026-12-15-sections-v5" rel="stylesheet"/><meta content="2026-12-15-sections-v5" name="alafin-preview-version"/>
+<link href="alafin/brand.css?v=2026-12-15-sections-v5" rel="stylesheet"/>
+<link href="alafin/concepts.css?v=2026-12-15-sections-v5" rel="stylesheet"/>
+<script defer="" src="alafin/interaction.js?v=2026-12-15-sections-v5"></script><link href="alafin/sections/shared.css?v=2026-12-15-sections-v5" rel="stylesheet"/><link href="alafin/sections/mtb.css?v=2026-12-15-sections-v5" rel="stylesheet"/><script defer="" src="alafin/sections/mtb-road.js?v=2026-12-15-sections-v5"></script></head>
 <body class="mtb-full mtb-route alafin-review inside-home" id="top">
 <a class="skip" href="#main">Перейти к содержанию</a>
 <header class="site-header">
@@ -783,22 +783,32 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 </section>
 <section aria-labelledby="steps-title" class="shell layout-section inside-steps" id="steps"><div class="inside-heading"><h2 id="steps-title">Как оформить лизинг</h2><a class="inside-link" href="https://alafin.uz/leasing/usloviya-lizinga/">Условия лизинга <span aria-hidden="true">↗</span></a></div>
 <div class="transport-route">
-<ol class="road-stops">
-<li>
+<div class="road-controls">
+<div aria-label="Шаги оформления лизинга" class="road-step-buttons" role="group">
+<button aria-controls="mtb-road-step-1" aria-label="Шаг 1. Выберите транспорт" class="road-step-button" type="button">01</button>
+<button aria-controls="mtb-road-step-2" aria-label="Шаг 2. Подайте заявку" class="road-step-button" type="button">02</button>
+<button aria-controls="mtb-road-step-3" aria-label="Шаг 3. Подпишите договор" class="road-step-button" type="button">03</button>
+<button aria-controls="mtb-road-step-4" aria-label="Шаг 4. Получите автомобиль" class="road-step-button" type="button">04</button></div>
+<button aria-controls="mtb-road-content" aria-label="Предыдущий шаг" class="road-arrow road-previous" type="button"></button>
+<button aria-controls="mtb-road-content" aria-label="Следующий шаг" class="road-arrow road-next" type="button"></button>
+<span aria-atomic="true" class="road-status" role="status"></span>
+</div>
+<ol class="road-stops" id="mtb-road-content">
+<li id="mtb-road-step-1">
 <span aria-hidden="true" class="road-marker">01</span>
-<div class="road-stop-copy"><h3>Выберите транспорт</h3><p>Подберите модель или предложите автомобиль своего продавца.</p><a class="inside-link" href="https://alafin.uz/object/cars/commercial/">Коммерческий транспорт <span aria-hidden="true">↗</span></a></div>
+<div class="road-stop-copy"><h3>Выберите транспорт</h3><div class="road-stop-detail"><p>Подберите модель или предложите автомобиль своего продавца.</p><a class="inside-link" href="https://alafin.uz/object/cars/commercial/">Коммерческий транспорт <span aria-hidden="true">↗</span></a></div></div>
 </li>
-<li>
+<li id="mtb-road-step-2">
 <span aria-hidden="true" class="road-marker">02</span>
-<div class="road-stop-copy"><h3>Подайте заявку</h3><p>Укажите модель и передайте документы для рассмотрения.</p><button class="inside-link" data-dialog="documents" type="button">Документы для заявки</button></div>
+<div class="road-stop-copy"><h3>Подайте заявку</h3><div class="road-stop-detail"><p>Укажите модель и передайте документы для рассмотрения.</p><button class="inside-link" data-dialog="documents" type="button">Документы для заявки</button></div></div>
 </li>
-<li>
+<li id="mtb-road-step-3">
 <span aria-hidden="true" class="road-marker">03</span>
-<div class="road-stop-copy"><h3>Подпишите договор</h3><p>Согласуйте условия, срок и график платежей.</p></div>
+<div class="road-stop-copy"><h3>Подпишите договор</h3><div class="road-stop-detail"><p>Согласуйте условия, срок и график платежей.</p></div></div>
 </li>
-<li>
+<li id="mtb-road-step-4">
 <span aria-hidden="true" class="road-marker">04</span>
-<div class="road-stop-copy"><h3>Получите автомобиль</h3><p>ALAFIN приобретёт и передаст его вам по договору.</p></div>
+<div class="road-stop-copy"><h3>Получите автомобиль</h3><div class="road-stop-detail"><p>ALAFIN приобретёт и передаст его вам по договору.</p></div></div>
 </li></ol>
 </div></section>
 <section aria-labelledby="company-title" class="shell layout-section company-layout" id="company">

@@ -1,9 +1,26 @@
 /* R1. Direct help is present at the point of choice. */
+.r1-concept.inside-home {
+  --r1-panel-inset: clamp(17px, 3.5vw, 47px);
+  --r1-panel-radius: 18px;
+}
+.r1-concept #banner { padding-top: clamp(10px, 1.5vw, 21px); }
+.r1-concept .r1-banner {
+  border: 1px solid transparent;
+  border-bottom: 0;
+  border-radius: var(--r1-panel-radius) var(--r1-panel-radius) 0 0;
+  overflow: clip;
+}
+.r1-concept .r1-banner-grid { padding-inline: var(--r1-panel-inset); }
+.r1-concept .r1-category-links {
+  border-radius: 0 0 var(--r1-panel-radius) var(--r1-panel-radius);
+  overflow: clip;
+}
+.r1-concept .r1-category-links a:focus-visible { outline-offset: -4px; }
 .r1-steps-counter {
   background: var(--al-wash);
   border: 1px solid var(--al-line);
-  border-radius: 18px;
-  padding: clamp(17px,3.5vw,47px);
+  border-radius: var(--r1-panel-radius);
+  padding: var(--r1-panel-inset);
 }
 .r1-service-layout {
   display: grid;
