@@ -1009,7 +1009,59 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 <p class="r1-result" hidden="" role="status">Поля заполнены. Для консультации воспользуйтесь контактами ALAFIN.</p>
 </form>
 </div>
-</section>
+</section><script>(() => {
+  const form = document.querySelector('#r1-enquiry');
+  const topic = form.elements.subject;
+  const item = form.elements.namedItem('item');
+  const name = form.elements.name;
+  const phone = form.elements.phone;
+  const itemRow = document.querySelector('#r1-item-row');
+  const result = form.querySelector('.r1-result');
+
+  function markField(field, invalid) {
+    if (invalid) field.setAttribute('aria-invalid', 'true');
+    else field.removeAttribute('aria-invalid');
+    document.getElementById(field.getAttribute('aria-describedby')).hidden = !invalid;
+  }
+
+  document.querySelectorAll('[data-r1-topic]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.altKey || event.ctrlKey || event.shiftKey || event.metaKey) return;
+      topic.value = link.dataset.r1Topic;
+      item.value = link.dataset.r1Item;
+      itemRow.hidden = false;
+      result.hidden = true;
+      markField(topic, false);
+      requestAnimationFrame(() => topic.focus({preventScroll: true}));
+    });
+  });
+
+  topic.addEventListener('change', () => {
+    item.value = '';
+    itemRow.hidden = true;
+  });
+
+  for (const field of [topic, name, phone]) {
+    field.addEventListener('input', () => markField(field, false));
+  }
+  form.addEventListener('input', () => {
+    result.hidden = true;
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const digits = phone.value.replace(/\D/g, '');
+    const check = [
+      [topic, !topic.value],
+      [name, !name.value.trim()],
+      [phone, digits.length < 9 || digits.length > 15],
+    ];
+    for (const [field, invalid] of check) markField(field, invalid);
+    const firstError = check.find(([, invalid]) => invalid);
+    result.hidden = Boolean(firstError);
+    if (firstError) firstError[0].focus();
+  });
+})();
+</script>
 </main>
 <footer class="site-footer" id="contacts">
 <div class="shell footer-top"><a aria-label="ALAFIN, главная" class="brand" href="#top"><img alt="" class="brand-symbol" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAuNDQgNDUwIiB3aWR0aD0iNDMwLjQ0IiBoZWlnaHQ9IjQ1MCI+Cjx0aXRsZT7QpNC40YDQvNC10L3QvdGL0Lkg0LfQvdCw0LogQUxBRklOLlVaINGBINGA0LDQstC90L7QvNC10YDQvdC+0Lkg0LzQsNGC0L7QstC+0Lkg0LzQtdGC0LDQu9C70LjRh9C10YHQutC+0Lkg0YTQsNC60YLRg9GA0L7QuTwvdGl0bGU+CjxkZWZzPgogIDxwYXR0ZXJuIGlkPSJnb2xkLWJydXNoIiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iNyIgZmlsbD0iI0VEQzIyNiIvPgogICAgPHBhdGggZD0iTTAgLjdIMjAgTTAgMi44SDIwIE0wIDUuMkgyMCIgc3Ryb2tlPSIjOUM3RjE5IiBzdHJva2Utb3BhY2l0eT0iLjI1IiBzdHJva2Utd2lkdGg9Ii40MiIvPgogICAgPHBhdGggZD0iTTAgMS43SDIwIE0wIDQuMUgyMCBNMCA2LjVIMjAiIHN0cm9rZT0iI0JFQTEyOSIgc3Ryb2tlLW9wYWNpdHk9Ii4xNSIgc3Ryb2tlLXdpZHRoPSIuMjYiLz4KICA8L3BhdHRlcm4+CiAgPHBhdHRlcm4gaWQ9InJlZC1icnVzaCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIGZpbGw9IiNDNjNDMjkiLz4KICAgIDxwYXRoIGQ9Ik0wIC43SDIwIE0wIDIuOEgyMCBNMCA1LjJIMjAiIHN0cm9rZT0iIzg3MjgxOSIgc3Ryb2tlLW9wYWNpdHk9Ii4yMyIgc3Ryb2tlLXdpZHRoPSIuNDIiLz4KICAgIDxwYXRoIGQ9Ik0wIDEuN0gyMCBNMCA0LjFIMjAgTTAgNi41SDIwIiBzdHJva2U9IiNBNTM0MjUiIHN0cm9rZS1vcGFjaXR5PSIuMTUiIHN0cm9rZS13aWR0aD0iLjI2Ii8+CiAgPC9wYXR0ZXJuPgo8L2RlZnM+CjxwYXRoIGZpbGw9InVybCgjZ29sZC1icnVzaCkiIGQ9Ik0yMTIuNiAxNTkuNTljLTc1LjY3LDg5Ljg0IC0xMzUuODcsMTgxLjY0IC0xOTAuMjIsMjkwLjEgNDYuNSwtMTc5Ljc4IDE0OS4yOSwtMzU0LjMxIDIzNC45MiwtNDQ5LjY5IC01LjE5LDEzNC4wNSAxNC4yMywyMzMuODEgOTAuMTIsMzI5LjA5IC02Ni45NCwtMzIuNzIgLTExOC44NSwtMTEyLjc5IC0xMzQuODIsLTE2OS41eiIvPgo8cGF0aCBmaWxsPSJ1cmwoI3JlZC1icnVzaCkiIGQ9Ik00MzAuNDQgMjAxLjMxYy0yNi45OSwzOS4xNSAtMTAyLjIzLDc2LjA0IC0xOTQuNzIsOTEuMjUgLTEyMS41MSwxOS45OSAtMjI2LjgzLC00Ljk4IC0yMzUuMTksLTU1Ljc3IC01LjgyLC0zNS4zNiAzNi44OSwtNzMuOTEgMTA0LjM3LC0xMDAuODMgLTM3LjExLDIyLjMxIC01OC4yMSw0OC42NyAtNTQuMTUsNzMuMzggNy44Nyw0Ny44MSAxMDcuMDIsNzEuMzIgMjIxLjQxLDUyLjUgNjYuNjIsLTEwLjk2IDEyMy43NCwtMzMuODcgMTU4LjI3LC02MC41NHoiLz4KPC9zdmc+"/><svg aria-label="alafin.uz" class="brand-wordmark" focusable="false" role="img" viewBox="40 442 304 76" xmlns="http://www.w3.org/2000/svg"><path class="brand-letters" d="M76.86 514.34c-0.1,-5.31 0.8,-14.81 2,-20.5l5.41 -27.28c-3.01,-1.2 -7.91,-2 -12.82,-2 -21.04,0 -28.45,21.11 -28.45,35.88 0,8.6 3.51,14.71 10.62,14.71 3.91,0 8.62,-2.51 12.52,-9.02l0.3 0c-0.1,2.9 -0.3,5.61 -0.4,8.22l10.82 0zm-9.52 -23.99c-1.8,8.88 -5.01,14.48 -8.42,14.48 -3.11,0 -3.71,-3.09 -3.71,-7.38 0.1,-7.2 4.51,-23.48 12.72,-23.48 0.7,0 1.6,0.1 2.6,0.3l-3.21 16.08zm29.15 23.99l13.22 -69.33 -12.52 0 -13.22 69.33 12.52 0zm44.78 0c-0.1,-5.31 0.8,-14.81 2,-20.5l5.41 -27.28c-3.01,-1.2 -7.91,-2 -12.82,-2 -21.04,0 -28.45,21.11 -28.45,35.88 0,8.6 3.51,14.71 10.62,14.71 3.91,0 8.62,-2.51 12.52,-9.02l0.3 0c-0.1,2.9 -0.3,5.61 -0.4,8.22l10.82 0zm-9.52 -23.99c-1.8,8.88 -5.01,14.48 -8.42,14.48 -3.11,0 -3.71,-3.09 -3.71,-7.38 0.1,-7.2 4.51,-23.48 12.72,-23.48 0.7,0 1.6,0.1 2.6,0.3l-3.21 16.08zm31.06 23.99l7.61 -40.17 11.22 0 -7.71 40.17 12.52 0 9.32 -48.99 -23.64 0 0.3 -1.7c0.8,-5.01 3.61,-9.42 10.92,-9.42 4.11,0 7.01,0.8 9.12,1.6l3.01 -9.62c-2.31,-1.1 -6.61,-2 -11.72,-2 -16.93,0 -22.44,11.72 -23.74,18.73l-0.4 2.41 -6.61 0 -1.6 8.81 6.61 0 -7.71 40.17 12.52 0zm45.2 0l4.93 -25.95c1.8,-9.32 5.69,-13.63 8.6,-13.63 2.1,0 3.09,1.6 3.09,3.91 0,1.9 -0.3,3.51 -0.6,5.21l-5.8 30.45 12.51 0 5.61 -29.75c0.7,-3.41 1.2,-6.41 1.2,-9.32 0,-5.91 -2.6,-10.72 -9.52,-10.72 -5.29,0 -9.8,2.5 -13.19,7.11l-0.2 0 0.5 -6.31 -10.74 0c-0.7,4.61 -1.5,10.22 -2.6,15.93l-6.31 33.06 12.52 0zm85.74 -48.99l-5.21 28.35c-1.4,7.01 -4.61,11.22 -7.81,11.22 -2.1,0 -3.01,-1.5 -3.01,-3.91 0,-2.3 0.4,-4.81 0.9,-7.81l5.31 -27.85 -12.52 0 -5.31 28.35c-0.7,3.71 -1.2,7.01 -1.2,10.12 0,6.41 2.81,11.32 9.32,11.32 4.61,0 9.12,-2.31 12.72,-7.51l0.2 0.2 -0.4 6.51 10.82 0c0.6,-4.71 1.3,-10.22 2.5,-16.03l6.21 -32.96 -12.52 0zm9.32 48.99l29.35 0 2 -10.32 -16.13 0 0 -0.2c1.8,-2.1 3.21,-3.71 7.41,-9.52l13.92 -19.84 1.5 -9.12 -27.45 0 -2 10.32 14.43 0 -0.1 0.2c-3.01,3.41 -3.81,4.51 -7.21,9.32l-14.43 20.74 -1.3 8.42z" fill="currentColor"></path><path class="brand-domain-dot" d="M248.67 515.14c4.41,0 8.32,-3.61 8.32,-9.42 0,-4.61 -2.61,-8.01 -7.51,-8.01 -4.41,0 -8.11,4.61 -8.11,9.32 0,4.71 2.6,8.11 7.21,8.11l0.1 0z" fill="#C63C29"></path></svg></a><div class="footer-columns"><div class="footer-contacts"><h3>Связаться с нами</h3>
@@ -1377,4 +1429,4 @@ body #catalog .audience,body[data-layout] .tabs_ajax__head-block .scroll-tabs-wr
 })();
 
 </script>
-<script src="r1-assets/r1.js"></script></body></html>
+</body></html>
