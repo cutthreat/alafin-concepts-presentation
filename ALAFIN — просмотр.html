@@ -73,7 +73,7 @@ function resize() {
 function openPage() {
   document.title = 'ALAFIN · ' + choice.value;
   frame.title = 'Главная ALAFIN · ' + choice.value;
-  frame.src = 'ALAFIN — презентация, ' + choice.value + '.html?rev=2026-12-15-sections' + section;
+  frame.src = 'ALAFIN — презентация, ' + choice.value + '.html?rev=2026-12-15-sections-v2' + section;
 }
 
 choice.addEventListener('change', () => {
@@ -82,9 +82,15 @@ choice.addEventListener('change', () => {
 });
 for (const button of buttons) {
   button.addEventListener('click', () => {
-    width = Number(button.dataset.width);
+    const nextWidth = Number(button.dataset.width);
+    if (width === nextWidth) return;
+    width = nextWidth;
     syncAddress();
     resize();
+    if (!section) return;
+    const target = frame.contentDocument?.getElementById(initialSection);
+    if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    else if (location.protocol === 'file:') openPage();
   });
 }
 new ResizeObserver(resize).observe(view);
