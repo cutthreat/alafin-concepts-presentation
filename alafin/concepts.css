@@ -656,3 +656,23 @@ body.plata-drive.alafin-review[data-layout] {
 .alafin-review #steps .alafin-step-link {
   text-underline-offset: .2em;
 }
+.mtb-route.alafin-review .site-header .utility .desktop-report {
+  color: var(--al-white);
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+.r1-concept .r1-catalog-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 14px;
+  min-width: 0;
+}
+.r1-concept .r1-catalog-links .section-link {
+  min-height: 40px;
+}
+@media (max-width: 700px) {
+  .r1-concept.alafin-review #catalog .catalog-toolbar {
+    margin-bottom: 9px;
+  }
+}
