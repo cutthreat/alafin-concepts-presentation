@@ -1,0 +1,214 @@
+/* R1. Direct help is present at the point of choice. */
+.r1-steps-counter {
+  background: var(--al-wash);
+  border: 1px solid var(--al-line);
+  border-radius: 18px;
+  padding: clamp(17px,3.5vw,47px);
+}
+.r1-service-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.28fr) minmax(0,.72fr);
+  gap: clamp(14px, 3.1vw, 44px);
+  align-items: start;
+}
+.r1-checklist {
+  list-style: none;
+  counter-reset: r1steps;
+  padding: 0;
+  margin: 0;
+  border-block: 1px solid var(--al-line);
+}
+.r1-checklist li {
+  position: relative;
+  counter-increment: r1steps;
+  padding: 13px 5px 13px 51px;
+}
+.r1-checklist li + li { border-top: 1px solid var(--al-line); }
+.r1-checklist li::before {
+  content: counter(r1steps);
+  position: absolute;
+  top: 11px;
+  left: 0;
+  width: 33px;
+  height: 33px;
+  display: grid;
+  place-items: center;
+  background: var(--al-white);
+  color: var(--al-ink);
+  border: 1px solid var(--al-gray);
+  border-radius: 50%;
+  font-weight: 720;
+  font-size: 14px;
+}
+.r1-checklist h3 { line-height: 1.11; font-size: clamp(18px, 2vw, 26px); letter-spacing: -.025em; }
+.r1-checklist p { color: var(--al-muted); margin: 5px 0 0; }
+.r1-checklist .inside-link { min-height: 37px; }
+.r1-service-help {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  background: var(--al-yellow);
+  color: var(--al-ink);
+  border-radius: 13px;
+  padding: clamp(16px,3vw,34px);
+}
+.r1-service-help h3 { font-size: clamp(25px,3.3vw,42px); letter-spacing: -.05em; line-height: 1.02; }
+.r1-service-help p { max-width: 31ch; margin: 0 0 5px; }
+.r1-service-help .inside-link { color: var(--al-ink); }
+.r1-service-help :focus-visible { outline-color: var(--al-ink); }
+.r1-service-help .inside-dark:focus-visible { outline-color: var(--al-ink); }
+
+.r1-concept.alafin-review.inside-home #catalog { background: var(--al-white); }
+.r1-concept #catalog .section-head {
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+.r1-desk-intro { color: var(--al-muted); margin: 0 0 19px; }
+.r1-service-stock {
+  display: grid;
+  grid-template-columns: minmax(158px,.21fr) minmax(0,.79fr);
+  gap: 12px clamp(13px, 2.3vw, 31px);
+  align-items: start;
+}
+.r1-stock-menu {
+  padding: clamp(8px,1.3vw,18px);
+  border-radius: 12px;
+  background: var(--al-wash);
+}
+.r1-stock-menu p { margin: 13px 0 0; color: var(--al-muted); font-size: 13px; }
+.r1-concept.alafin-review #catalog .r1-stock-menu .catalog-toolbar { margin: 0; }
+.r1-concept #catalog .r1-stock-menu .audience { display: grid; width: 100%; gap: 4px; }
+.r1-concept #catalog .r1-stock-menu .audience button {
+  width: 100%;
+  text-align: start;
+  border: 0;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--al-white);
+  color: var(--al-ink);
+}
+.r1-concept #catalog .r1-stock-menu .audience button[aria-selected="true"] {
+  background: var(--al-yellow);
+  color: var(--al-ink);
+}
+.r1-stock-models { min-width: 0; }
+.r1-concept.alafin-review #catalog .r1-desk-offers .product {
+  grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr);
+  grid-template-areas: "picture status" "picture title" "details details";
+  row-gap: 2px;
+  border-radius: 12px;
+  min-height: 0;
+}
+.r1-concept.alafin-review #catalog .r1-desk-offers .product-picture {
+  grid-row: 1 / span 2;
+  aspect-ratio: 1.45;
+  height: auto;
+  min-height: 0;
+}
+.r1-concept.alafin-review #catalog .r1-desk-offers .product img {
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.r1-concept.alafin-review #catalog .r1-desk-offers .product-title { align-self: start; }
+.r1-concept.alafin-review #catalog .r1-desk-offers .product dl {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.1fr) minmax(0,.45fr);
+  gap: 9px;
+  padding-block: 8px;
+  border-block: 1px solid var(--al-line);
+}
+.r1-concept.alafin-review #catalog .r1-desk-offers .product dl div {
+  display: block;
+  padding: 0;
+  border: 0;
+  text-align: start;
+}
+.r1-concept.alafin-review #catalog .r1-desk-offers .product :is(dt,dd) {
+  text-align: start;
+  font-size: 13px;
+}
+.r1-concept.alafin-review #catalog .r1-desk-offers .product dt { margin-bottom: 2px; font-size: 12px; }
+
+.r1-directory {
+  display: grid;
+  grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr);
+  gap: clamp(12px,2.6vw,32px);
+  align-items: start;
+}
+.r1-directory-copy {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 5px;
+  padding: clamp(16px,3.2vw,42px);
+  border-radius: 13px;
+  background: var(--al-yellow);
+}
+.r1-directory-copy p { max-width: 37ch; margin: 3px 0 9px; }
+.r1-directory-copy .inside-link { color: var(--al-ink); }
+.r1-directory-copy :focus-visible { outline-color: var(--al-ink); }
+.r1-index {
+  display: grid;
+  gap: 9px;
+  padding: clamp(12px, 2.4vw, 28px);
+  background: var(--al-white);
+  border: 1px solid var(--al-line);
+  border-radius: 13px;
+}
+.r1-index-head { min-width: 0; }
+.r1-index-head label { display: block; font-weight: 700; font-size: 16px; margin: 0 0 4px; }
+.r1-index-head > div {
+  display: flex;
+  align-items: center;
+  gap: 0 10px;
+}
+.r1-index-head input {
+  display: block;
+  min-height: 46px;
+  min-width: 0;
+  flex: 1 1 100%;
+  color: var(--al-ink);
+  background: var(--al-white);
+  border: 1px solid var(--al-gray);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 16px;
+  padding: 7px 10px;
+}
+.r1-index-count { color: var(--al-muted); font-size: 13px; margin: 0; }
+.r1-index-list { list-style: none; padding: 0; margin: 0; }
+.r1-index-list > li { border-top: 1px solid var(--al-line); }
+.r1-index-list a { font-size: 15px; }
+.r1-index-empty { padding: 8px 10px; background: var(--al-wash); border-radius: 7px; }
+.r1-index-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+
+@media(max-width: 740px) {
+  .r1-service-layout, .r1-service-stock, .r1-directory { grid-template-columns: minmax(0,1fr); }
+  .r1-stock-menu { padding: 5px; background: transparent; }
+  .r1-stock-menu .inside-link, .r1-stock-menu p { display: none; }
+  .r1-concept #catalog .r1-stock-menu .audience {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+  .r1-concept #catalog .r1-stock-menu .audience button {
+    font-size: clamp(11px,3vw,14px);
+    min-height: 43px;
+    text-align: center;
+    padding: 7px 3px;
+    border: 1px solid var(--al-line);
+  }
+  .r1-concept #catalog .section-head h2 { font-size: clamp(28px,8vw,39px); }
+  .r1-desk-intro { font-size: 13px; margin-bottom: 2px; }
+  .r1-service-stock { gap: 4px; }
+  .r1-concept.alafin-review #catalog .r1-desk-offers .product { padding: 8px; }
+  .r1-concept.alafin-review #catalog .r1-desk-offers .product-title {
+    font-size: clamp(15px,4.4vw,19px);
+  }
+  .r1-concept.alafin-review #catalog .r1-desk-offers .product-picture {
+    aspect-ratio: 1.45;
+    max-height: 125px;
+  }
+  .r1-concept.alafin-review #catalog .r1-desk-offers .product dl { padding: 5px 0; }
+  .r1-concept.alafin-review #catalog .r1-desk-offers .product :is(dt,dd) { font-size: 12px; }
+}

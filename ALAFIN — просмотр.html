@@ -31,6 +31,8 @@ const buttons = [...document.querySelectorAll('button[data-width]')];
 const galleries = ['plata', 'aleasing', 'alfa', 'p1', 'mtb'];
 const gallery = 'index.html';
 const query = new URLSearchParams(location.search);
+const initialSection = query.get('section');
+const section = ['steps', 'catalog', 'suppliers'].includes(initialSection) ? '#' + initialSection : '';
 const selection = Number(query.get('v'));
 choice.selectedIndex = Number.isInteger(selection) && selection >= 0 && selection < choice.length ? selection : 0;
 let width = Number(query.get('w'));
@@ -71,7 +73,7 @@ function resize() {
 function openPage() {
   document.title = 'ALAFIN · ' + choice.value;
   frame.title = 'Главная ALAFIN · ' + choice.value;
-  frame.src = 'ALAFIN — презентация, ' + choice.value + '.html?rev=2026-12-15-v3';
+  frame.src = 'ALAFIN — презентация, ' + choice.value + '.html?rev=2026-12-15-sections' + section;
 }
 
 choice.addEventListener('change', () => {

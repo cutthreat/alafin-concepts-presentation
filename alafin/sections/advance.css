@@ -1,0 +1,199 @@
+/* A-Leasing. The program and its terms are the primary organizing idea. */
+.advance-instruction {
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  gap: clamp(13px, 3.15vw, 46px);
+  align-items: start;
+}
+.advance-brief {
+  background: var(--al-red);
+  color: var(--al-white);
+  display: grid;
+  align-content: center;
+  gap: 12px;
+  min-height: 246px;
+  padding: clamp(20px,3.5vw,48px);
+  border-radius: 14px;
+}
+.advance-brief h3 {
+  max-width: 14ch;
+  margin: 0;
+  font-size: clamp(26px, 4vw, 51px);
+  line-height: .99;
+  letter-spacing: -.058em;
+}
+.advance-brief p { max-width: 28ch; margin: 0; }
+.advance-brief .inside-button { margin-top: 5px; }
+.advance-brief :focus-visible,
+.advance-join :focus-visible { outline-color: var(--al-white); }
+.advance-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: steps;
+  border-top: 1px solid var(--al-line);
+}
+.advance-checklist li {
+  position: relative;
+  border-bottom: 1px solid var(--al-line);
+  padding: 12px 5px 12px 43px;
+  counter-increment: steps;
+}
+.advance-checklist li::before {
+  content: counter(steps, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 30px;
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--al-red);
+}
+.advance-checklist h3 { font-size: clamp(17px,2vw,25px); line-height: 1.1; }
+.advance-checklist p { color: var(--al-muted); margin: 5px 0 0; font-size: 15px; }
+.advance-checklist .inside-link { min-height: 38px; }
+.advance-concept.alafin-review #catalog { background: var(--al-white); }
+.advance-ticket {
+  display: grid;
+  grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr);
+  grid-template-areas: "content image";
+  overflow: hidden;
+  border: 1px solid var(--al-line);
+  border-top: 6px solid var(--al-red);
+  border-radius: 13px;
+  background: var(--al-white);
+  margin-bottom: clamp(30px,4vw,54px);
+}
+.advance-ticket .advance-program-art { grid-area: image; align-self: stretch; }
+.advance-ticket .advance-program-art img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.advance-ticket .advance-program-copy {
+  grid-area: content;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  padding: clamp(17px, 3vw, 48px);
+}
+.advance-ticket .advance-ticket-label {
+  color: var(--al-red);
+  font-size: 13px;
+  font-weight: 720;
+  margin: 0 0 6px;
+}
+.advance-ticket h3 { margin: 0; font-size: clamp(28px,4.4vw,64px); line-height: .99; letter-spacing: -.065em; }
+.advance-program-numbers {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 0;
+  padding: 10px 0;
+  margin: 4px 0;
+  border-block: 1px solid var(--al-line);
+}
+.advance-program-numbers dd {
+  color: var(--al-red);
+  margin: 0;
+  font-size: clamp(25px,3.6vw,53px);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  font-weight: 755;
+}
+.advance-program-numbers dt { color: var(--al-muted); font-size: 13px; }
+.advance-ticket .advance-program-copy .advance-terms-note {
+  font-size: 13px;
+  margin: 4px 0 11px;
+}
+.advance-ticket .advance-actions { gap: 6px; }
+.advance-ticket .advance-actions > * { min-height: 44px; text-align: center; }
+
+.advance-concept .advance-offers-head { margin-top: 10px; }
+.advance-concept .advance-offers-head h3 { font-size: clamp(23px,3vw,41px); line-height: 1.05; }
+.advance-quotes { margin: 0; padding: 0; list-style: none; border-block: 1px solid var(--al-line); }
+.advance-quotes > li + li { border-top: 1px solid var(--al-line); }
+.advance-quote {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px clamp(9px,2vw,28px);
+  padding: 8px clamp(3px,1.1vw,14px);
+}
+.advance-quotes > li:nth-child(2n) { background: var(--al-wash); }
+.advance-quote-model {
+  display: grid;
+  grid-template-columns: minmax(58px, .36fr) minmax(0,1fr);
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(14px,1.55vw,22px);
+  font-weight: 740;
+  line-height: 1.16;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+.advance-quote-model:hover { color: var(--al-red); }
+.advance-quote-model img { width: 100%; height: auto; object-fit: contain; aspect-ratio: 1.53; border-radius: 7px; }
+.advance-quote-model small { display: block; font-weight: 510; font-size: 12px; color: var(--al-muted); margin-top: 3px; }
+.advance-quote dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, .54fr);
+  gap: 5px 13px;
+  margin: 0;
+}
+.advance-quote dt { font-size: 12px; color: var(--al-muted); }
+.advance-quote dd { margin: 0; font-weight: 700; font-size: 14px; }
+.advance-quote-link { white-space: nowrap; }
+
+.advance-partner-routes {
+  display: grid;
+  grid-template-columns: minmax(0,1.34fr) minmax(0,.66fr);
+  align-items: stretch;
+  gap: clamp(8px,1.3vw,18px);
+}
+.advance-partner-routes h3 {
+  font-size: clamp(24px,3.4vw,45px);
+  line-height: 1.02;
+  letter-spacing: -.054em;
+}
+.advance-own {
+  display: grid;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr);
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid var(--al-line);
+  background: var(--al-white);
+}
+.advance-own > div,
+.advance-join { padding: clamp(18px,3.4vw,45px); }
+.advance-own p,
+.advance-join p { margin: 9px 0 16px; }
+.advance-own p { color: var(--al-muted); }
+.advance-showroom { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.advance-join {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 13px;
+  color: var(--al-white);
+  background: var(--al-red);
+}
+.advance-join .inside-button { margin-top: auto; }
+.advance-directory { margin-top: 16px; }
+
+@media (max-width: 830px) {
+  .advance-own { grid-template-columns: minmax(0,1fr); }
+  .advance-showroom { max-height: 130px; }
+}
+@media (max-width: 650px) {
+  .advance-instruction, .advance-partner-routes { grid-template-columns: minmax(0,1fr); }
+  .advance-brief { min-height: 0; padding: 17px; gap: 8px; }
+  .advance-brief h3 { max-width: 17ch; }
+  .advance-ticket { grid-template-columns: minmax(0,1fr); grid-template-areas: "content" "image"; margin-bottom: 25px; }
+  .advance-ticket .advance-program-art img { height: auto; aspect-ratio: 1.9; object-fit: cover; }
+  .advance-ticket .advance-program-copy p { font-size: 14px; }
+  .advance-quote { grid-template-columns: minmax(0,1fr) auto; padding: 7px 3px; align-items: center; }
+  .advance-quote-model { grid-column: 1/-1; grid-template-columns: 70px minmax(0,1fr); }
+  .advance-quote dl { gap: 2px 7px; }
+  .advance-quote dl dd { font-size: 12px; }
+  .advance-quote dt { font-size: 11px; }
+  .advance-quote .inside-link { font-size: 13px; }
+  .advance-own { grid-template-columns: minmax(0,1fr); }
+  .advance-showroom { max-height: 155px; }
+  .advance-directory { margin-top: 9px; }
+}

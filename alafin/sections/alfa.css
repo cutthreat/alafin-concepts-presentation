@@ -1,0 +1,214 @@
+/* Alfa. One visual language for three independent collections. */
+.alfa-workbench {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.39fr) repeat(2,minmax(0, .81fr));
+  grid-template-areas: "start application application" "start contract asset";
+  gap: 9px;
+  margin: 0;
+}
+.alfa-workbench > li {
+  border-radius: 13px;
+  min-width: 0;
+  padding: clamp(14px,2.5vw,34px);
+}
+.alfa-workbench h3 { font-size: clamp(21px,2.75vw,40px); letter-spacing: -.05em; line-height: 1.035; }
+.alfa-workbench p { font-size: 15px; margin: 9px 0 0; }
+.alfa-work-start { grid-area: start; background: var(--al-ink); color: var(--al-white); }
+.alfa-work-start h3 { max-width: 18ch; }
+.alfa-work-application { grid-area: application; background: var(--al-wash); color: var(--al-ink); }
+.alfa-work-application h3 { font-size: clamp(24px,3.4vw,46px); }
+.alfa-work-contract { grid-area: contract; background: var(--al-yellow); }
+.alfa-work-asset { grid-area: asset; background: var(--al-gray); }
+.alfa-work-paths { margin: 16px 0 10px; display: flex; flex-wrap: wrap; gap: 5px; }
+.alfa-step-path {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 42px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+.alfa-work-start :focus-visible { outline-color: var(--al-white); }
+.alfa-step-path:hover { text-decoration: underline; text-underline-offset: .22em; }
+.alfa-path-auto { background: var(--al-red); color: var(--al-white); }
+.alfa-path-construction { background: var(--al-yellow); color: var(--al-ink); }
+.alfa-path-equipment { background: var(--al-gray); color: var(--al-ink); }
+
+.alfa-portfolio.inside-home #catalog { background: var(--al-white); }
+.alfa-portfolio .alfa-selection {
+  border: 0;
+  padding-top: 0;
+}
+.alfa-portfolio .alfa-collection-lead {
+  align-items: center;
+  margin: 0 0 10px;
+  padding: clamp(15px, 3.4vw, 40px);
+  border-radius: 14px;
+  background: var(--plate);
+  color: var(--alfa-plate-ink);
+}
+.alfa-portfolio .alfa-collection-lead h3 {
+  color: inherit;
+  font-size: clamp(29px,4vw,52px);
+  margin: 0 0 5px;
+  line-height: 1.01;
+}
+.alfa-portfolio .alfa-collection-lead p,
+.alfa-portfolio .alfa-collection-lead .section-link { color: inherit; }
+.alfa-portfolio .alfa-collection-lead .section-link { text-decoration: underline; text-underline-offset: .25em; }
+.alfa-portfolio .alfa-collection-lead :focus-visible { outline-color: currentColor; }
+.alfa-portfolio .alfa-key-offer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+  grid-template-areas: "copy image";
+  overflow: hidden;
+  background: var(--al-wash);
+  border: 0;
+  border-radius: 14px;
+}
+.alfa-portfolio .alfa-key-offer .alfa-offer-copy {
+  display: flex;
+  grid-area: copy;
+  align-self: center;
+  padding: clamp(18px,3.1vw,40px);
+}
+.alfa-portfolio .alfa-key-offer :is(h4,a:not(.alfa-card-link)) { line-height: 1.095; }
+.alfa-portfolio .alfa-key-offer .alfa-offer-copy h4 {
+  font-size: clamp(25px,3.4vw,43px);
+  letter-spacing: -.052em;
+}
+.alfa-portfolio .alfa-key-offer .alfa-offer-image {
+  grid-area: image;
+  position: relative;
+  min-height: 185px;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.55;
+  background: color-mix(in srgb, var(--plate) 15%, var(--al-white));
+}
+.alfa-portfolio .alfa-key-offer .alfa-offer-image img {
+  width: 100%;
+  height: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.alfa-portfolio .alfa-key-offer .alfa-offer-image-example img { padding: 8px 8px 20px; mix-blend-mode: normal; }
+.alfa-portfolio .alfa-collection-more {
+  margin: 19px 0 8px;
+  color: var(--al-ink);
+  font-size: clamp(16px, 2vw, 25px);
+  letter-spacing: -.02em;
+}
+.alfa-portfolio .alfa-selection > .alfa-offer-grid { padding-top: 0; }
+.alfa-portfolio .alfa-selection .alfa-offer-grid > .alfa-offer {
+  border: 1px solid var(--al-line);
+  border-top: 3px solid var(--plate);
+}
+
+.alfa-join-board {
+  display: grid;
+  grid-template-columns: minmax(0,1.01fr) minmax(0,.99fr);
+  grid-template-areas: "pitch art" "categories categories";
+  background: var(--al-ink);
+  color: var(--al-white);
+  border-radius: 17px;
+  overflow: hidden;
+}
+.alfa-join-copy {
+  grid-area: pitch;
+  align-self: center;
+  padding: clamp(20px,4.5vw,60px);
+}
+.alfa-join-copy h2 {
+  line-height: .99;
+  font-size: clamp(34px,5vw,65px);
+  margin: 0;
+}
+.alfa-join-copy p { margin: 10px 0 16px; max-width: 38ch; color: #EFEFEF; }
+.alfa-join-copy :focus-visible { outline-color: var(--al-white); }
+.alfa-join-art { grid-area: art; display: grid; min-width: 0; place-items: center; }
+.alfa-join-art img {
+  width: min(100%, 510px);
+  height: clamp(170px,27vw,360px);
+  object-fit: contain;
+  margin: 0;
+  padding: 14px;
+}
+.alfa-industries {
+  grid-area: categories;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.alfa-industries > li {
+  display: grid;
+  gap: 4px;
+  padding: clamp(13px,2.4vw,29px);
+  min-width: 0;
+}
+.alfa-industry-auto { background: var(--al-red); color: var(--al-white); }
+.alfa-industry-construction { background: var(--al-yellow); color: var(--al-ink); }
+.alfa-industry-equipment { background: var(--al-gray); color: var(--al-ink); }
+.alfa-industries strong { font-size: clamp(18px,2.2vw,30px); letter-spacing: -.04em; line-height: 1.05; }
+.alfa-industries span { font-size: 14px; }
+.alfa-partner-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px 20px;
+  margin-top: 18px;
+}
+.alfa-partner-footer h3 { font-size: clamp(21px,2.7vw,33px); letter-spacing: -.04em; }
+.alfa-directory { margin-top: 8px; }
+
+@media(max-width: 680px) {
+  .alfa-workbench {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-areas: "start start" "application application" "contract asset";
+  }
+  .alfa-workbench h3 { font-size: 21px; }
+  .alfa-work-start { padding: 15px; }
+  .alfa-work-paths { margin: 11px 0 4px; }
+  .alfa-step-path { padding-inline: 7px; }
+  .alfa-portfolio .alfa-key-offer {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "image" "copy";
+    gap: 0;
+    padding: 0;
+  }
+  .alfa-portfolio .alfa-key-offer .alfa-offer-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.9;
+    min-height: 0;
+    border-radius: 0;
+  }
+  .alfa-portfolio .alfa-key-offer .alfa-offer-image img { max-height: 175px; }
+  .alfa-portfolio .alfa-key-offer .alfa-offer-copy { padding: 13px; }
+  .alfa-portfolio .alfa-key-offer dl { margin: 8px 0; }
+  .alfa-join-board {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "pitch" "art" "categories";
+  }
+  .alfa-join-copy { padding: 17px 17px 6px; }
+  .alfa-join-art img { max-height: 172px; padding: 10px 18px 14px; }
+  .alfa-industries { grid-template-columns: minmax(0,1fr); }
+  .alfa-industries > li {
+    display: grid;
+    grid-template-columns: minmax(0,.38fr) minmax(0,.62fr);
+    gap: 8px;
+    padding: 11px;
+    align-items: start;
+  }
+  .alfa-industries span { line-height: 1.2; }
+}
